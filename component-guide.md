@@ -71,12 +71,12 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_lamp-LED-module_ruggedized/component_lamp-LED-module_ruggedized_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_lamp-LED-module_ruggedized/component_lamp-LED-module_ruggedized_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_LED_replacable">LED Replaceable</a></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_LED_replacable#smt-header">LED SMT Header</a></td>
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_LED_replacable/component_LED_replacable_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_LED_replacable/component_LED_replacable_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_LED_THT">LED THT</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/component_LED_THT/component_LED_THT_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_LED_THT/component_LED_THT_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_LED_replacable#precision-socket">LED Precision Socket</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/component_LED_replacable/precision/component_LED_replacable_precision_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_LED_replacable/precision/component_LED_replacable_precision_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_motor-with-propeller">Motor With Propeller</a></td>

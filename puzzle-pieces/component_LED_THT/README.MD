@@ -1,5 +1,6 @@
+# LED (THT, retired)
 
-# LED (THT)
+For new builds, use the [combined LED board](../component_LED_replacable#direct-soldering). It also accepts a directly soldered LED. The files here are for existing boards.
 
 An LED (light-emitting diode) produces light when a current flows in the forward direction. LEDs are efficient and durable, but must be used with current limiting to avoid damage.
 
@@ -21,6 +22,3 @@ An LED (light-emitting diode) produces light when a current flows in the forward
 \[R = \frac{V_{\text{supply}} - V_{\text{forward}}}{I_{\text{desired}}}\]
 
 - Typical 5 mm THT LEDs are used at 10–20 mA; choose resistor values and supply voltages appropriate for the chosen LED.
-
-## Mounting variant
-- This README covers the soldered THT variant. For easy swapping of LEDs see the replacable SMT/pass-through variation in the project.

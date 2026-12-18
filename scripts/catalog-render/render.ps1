@@ -103,7 +103,16 @@ try {
         $name = $example.name
         $renderBoard = Join-Path $workDir "$name-render-only.kicad_pcb"
         $board = [IO.File]::ReadAllText($source)
-        # Preserve every source model, including alternative assembly parts.
+        # J2 has mutually exclusive assemblies. Only change the preview copy.
+        if ($example.led_precision_socket) {
+            $smt = '${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CONN-SMD_HC-PM254-5.0H-2X3PS-02A.wrl'
+            if (-not $board.Contains($smt) -or -not $board.Contains('(xyz 0 -1.27 0.4)')) {
+                throw 'LED socket models changed. Check the precision assembly offsets.'
+            }
+            $board = $board.Replace($smt, '${KIPRJMOD}/../../assets/3dmodels/LED_precision_1x02.wrl')
+            $board = $board.Replace('(xyz 0 0 0.5)', '(xyz 0 0 -1.6)').Replace('(xyz -0 -0 180)', '(xyz 180 0 0)')
+            $board = $board.Replace('(xyz 0 -1.27 0.4)', '(xyz 0 -1.27 -5.7)')
+        }
         # Normalize render-only stackup layers regardless of their source colors.
         $board = [regex]::Replace($board, '(?ms)^\t\t\t\(layer "([^"]+)".*?^\t\t\t\)', [Text.RegularExpressions.MatchEvaluator]{
             param($match)

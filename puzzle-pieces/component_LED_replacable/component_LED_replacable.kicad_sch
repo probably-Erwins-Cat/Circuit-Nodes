@@ -984,7 +984,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:CONN-SMD_HC-PM254-5.0H-2X3PS-02A"
+		(property "Footprint" "LED_Combo:LED_Socket_SMT_2x03_THT_1x02_P2.54mm"
 			(at 50.8 39.37 0)
 			(hide yes)
 			(show_name no)

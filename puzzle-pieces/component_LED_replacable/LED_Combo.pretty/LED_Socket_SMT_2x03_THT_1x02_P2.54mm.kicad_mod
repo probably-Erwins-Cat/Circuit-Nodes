@@ -1,0 +1,265 @@
+(footprint "LED_Socket_SMT_2x03_THT_1x02_P2.54mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -6.7 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "81d0c113-44fd-4df7-ae1d-25dbaa024187")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_Socket_SMT_2x03_THT_1x02_P2.54mm"
+		(at 0 6.7 180)
+		(layer "F.Fab")
+		(uuid "1ca5daa7-70e1-47de-bd30-5b171b549382")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d14d1a8c-ff8b-449d-b47c-b09124d94d6b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f77970e-bf83-47c3-9bbc-f3f335579879")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Connector*:*_2x??_*")
+	(sheetname "/")
+	(sheetfile "component_LED_replacable.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4 -2.5)
+		(end -3.28 -2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5e3e865b-11c0-4ba3-83b5-54bd198cc0f8")
+	)
+	(fp_line
+		(start -4 2.5)
+		(end -4 -2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ae909ee5-f6fe-454a-a39d-2f8eb00b6744")
+	)
+	(fp_line
+		(start -3.3 2.5)
+		(end -4 2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "edb99427-bf22-454c-9075-5ab0619fff95")
+	)
+	(fp_line
+		(start -3.28 2.5)
+		(end -3.5 2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a2061fd7-adcc-4004-85b1-6d5e4d55c1b0")
+	)
+	(fp_line
+		(start -1.8 -2.5)
+		(end -0.8 -2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "54cd60eb-ce1c-4726-bdf2-9612dbbe68a4")
+	)
+	(fp_line
+		(start -0.8 2.5)
+		(end -1.8 2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "60397218-ce7c-41ef-98c7-9cca55f41cca")
+	)
+	(fp_line
+		(start 0.8 -2.5)
+		(end 1.8 -2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6341ff7f-f072-44af-ae82-d9f81ecd8dd3")
+	)
+	(fp_line
+		(start 1.8 2.5)
+		(end 0.8 2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "75e07ef3-a42e-44a4-b0ba-79a75be4c15f")
+	)
+	(fp_line
+		(start 3.28 -2.5)
+		(end 4 -2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb93e246-4d7a-445a-8b19-2c6fb875b932")
+	)
+	(fp_line
+		(start 4 -2.5)
+		(end 4 2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "399c6f9d-ea44-44fd-b28c-66ee2cea5320")
+	)
+	(fp_line
+		(start 4 2.5)
+		(end 3.28 2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0f98309d-4606-45f8-ab40-081f76a5c72f")
+	)
+	(fp_circle
+		(center -4.01 -3.55)
+		(end -3.98 -3.55)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "75e7c9de-aafd-49f1-bbcf-eee6eb93c376")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "79d55e73-32fb-4d1b-b28c-7da43a1ea1b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.54 -2.7)
+		(size 1.02 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4c01a351-f5b1-4f78-9457-42dc7ec040dd")
+	)
+	(pad "2" smd rect
+		(at -2.54 2.7)
+		(size 1.02 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0820c673-dbfa-4ef8-a819-ba5d56bee6e0")
+	)
+	(pad "3" smd rect
+		(at 0 -3.15 180)
+		(size 1.2 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bdf6dcf3-bbba-41b6-9ec3-76f20e9ac3b4")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -1.27 180)
+		(size 1.6 1.6)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b8c62fb7-753d-4acf-8860-dd7dd2c0ce14")
+	)
+	(pad "4" thru_hole circle
+		(at 0 1.27 180)
+		(size 1.6 1.6)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9668a94e-929e-494b-b536-4f1736f7e0c0")
+	)
+	(pad "4" smd rect
+		(at 0 3.15 180)
+		(size 1.2 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e7673c38-18f7-4e4a-a507-bc91613f5727")
+	)
+	(pad "5" smd rect
+		(at 2.54 -2.7)
+		(size 1.02 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dd2824d7-a7dc-4948-a0d3-75cd3c5cebcd")
+	)
+	(pad "6" smd rect
+		(at 2.54 2.7)
+		(size 1.02 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9507c72e-101c-42a4-849d-6c20529f428c")
+	)
+	(embedded_fonts no)
+	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CONN-SMD_HC-PM254-5.0H-2X3PS-02A.wrl"
+		(offset
+			(xyz 0 0 0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 180)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm.step"
+		(offset
+			(xyz 0 -1.27 0.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 0 -90)
+		)
+	)
+)

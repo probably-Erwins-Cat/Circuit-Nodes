@@ -113,6 +113,11 @@ silkscreen, correct orientation, sufficient margins, and size relative to the
 same-aspect-ratio reference. Correct any per-board rotation or KiCad zoom in
 the config.
 
+For the two LED assemblies, render `component_LED_replacable` and
+`component_LED_replacable_precision`. Both use the same PCB. The second preview
+uses an illustrative low-profile socket from `assets/3dmodels` on the symbol
+face. Publish its image pair in the board folder's `precision/` subfolder.
+
 The current checkout has PCB sources for 25 puzzle-piece folders. The other
 28 folders, including the end-node and wire pieces, have images but no
 `.kicad_pcb` source here. They cannot be regenerated until their PCB files
