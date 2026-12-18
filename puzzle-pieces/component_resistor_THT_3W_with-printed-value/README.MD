@@ -1,19 +1,15 @@
+# Resistor (THT, 3 W)
 
-# Resistor (THT, printed value set)
+Both versions use a 20.32 mm lead spacing and 1.2 mm holes. Choose a resistor rated above the expected power dissipation (`P = I²R`). Allow it to cool before handling.
 
-This set provides THT resistors with values printed on the silkscreen for easy identification in classroom kits. Use these when learners should quickly identify component values without reading small SMD markings.
+## Individual boards
 
-<img src="component_resistor_THT_3W_with-printed-value_TOP.png" alt="Resistor printed top view" width="400"> <img src="component_resistor_THT_3W_with-printed-value_BOTTOM.png" alt="Resistor printed bottom view" width="400">
+For a printed value, choose the [individual ZIP](production) that matches the resistor. The E6 set covers 100 Ω to 1 MΩ. For example, `4k7.zip` is for 4.7 kΩ.
 
-## Typical uses in circuits
-- The same uses as standard resistors: current limiting, voltage division, signal conditioning, and power-dissipation demonstrations.
+<img src="component_resistor_THT_3W_with-printed-value_TOP.png" alt="Printed resistance value on the symbol face" width="360"> <img src="component_resistor_THT_3W_with-printed-value_BOTTOM.png" alt="Resistor on the connector face" width="360">
 
-## Practical and safety notes
-- Power dissipation: calculate with
-	\[P = U \cdot I = I^2 \cdot R = \dfrac{U^2}{R}\]
-	Ensure the chosen resistor wattage (e.g., 3 W) is adequate for the experiment.
+For a board without a printed resistance value, use [unlabelled.zip](production/unlabelled.zip).
 
-## E-series and kit recommendations
-- Prefer standard E-series values (E3/E6) when planning kits. Keep a selection that spans from a hundred ohms to 1 MΩ for diverse classroom experiments.
+## Complete E6 panel
 
-
+Use [whole_panel.zip](E-6-series/production/whole_panel.zip) to order all 25 printed values together. Each 5 × 5 panel contains one board per value. The [KiCad panel project](E-6-series) includes V-cut markings for separation.

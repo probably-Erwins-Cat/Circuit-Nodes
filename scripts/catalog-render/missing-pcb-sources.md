@@ -1,16 +1,14 @@
 # Puzzle pieces without PCB sources
 
-These 28 immediate `puzzle-pieces` folders had `_TOP.png` and `_BOTTOM.png`
+These 26 immediate `puzzle-pieces` folders had `_TOP.png` and `_BOTTOM.png`
 images but no `.kicad_pcb` file during the October 2026 catalog migration. Their
 existing images were left unchanged. Add the matching PCB sources before asking
 the renderer to replace them.
 
-## Components (9)
+## Components (7)
 
 - `component_inductance_THT`
-- `component_LED_THT`
 - `component_resistor_SMT`
-- `component_resistor_THT_3W`
 - `component_switch-micro-Normally-Closed_THT`
 - `component_switch-micro-Normally-Open_THT`
 - `component_switch-On-OFF_THT`

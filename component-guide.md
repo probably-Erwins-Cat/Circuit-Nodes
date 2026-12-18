@@ -107,11 +107,7 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_SMT_with-printed-value/component_resistor_SMT_with-printed-value_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_SMT_with-printed-value/component_resistor_SMT_with-printed-value_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_resistor_THT_3W">Resistor THT 3W</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_THT_3W/component_resistor_THT_3W_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_THT_3W/component_resistor_THT_3W_BOTTOM.png" width="210"/></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_resistor_THT_3W_with-printed-value">Resistor THT 3W With Printed Value</a></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_resistor_THT_3W_with-printed-value">Resistor THT 3W</a></td>
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_THT_3W_with-printed-value/component_resistor_THT_3W_with-printed-value_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_THT_3W_with-printed-value/component_resistor_THT_3W_with-printed-value_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
