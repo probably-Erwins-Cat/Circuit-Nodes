@@ -1579,7 +1579,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 45.72 62.23 0)
 			(effects
 				(font
@@ -1994,7 +1994,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 41.91 0)
 			(effects
 				(font
@@ -4404,7 +4404,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 15.24 0)
 			(effects
 				(font
@@ -6676,7 +6676,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 24.13 0)
 			(effects
 				(font
@@ -6740,7 +6740,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 45.72 49.53 0)
 			(effects
 				(font
@@ -7706,7 +7706,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 45.72 38.1 0)
 			(effects
 				(font
@@ -9915,7 +9915,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 45.72 25.4 0)
 			(effects
 				(font
@@ -10399,7 +10399,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 33.02 0)
 			(effects
 				(font

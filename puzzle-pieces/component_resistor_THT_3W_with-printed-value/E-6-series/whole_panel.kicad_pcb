@@ -517,7 +517,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "070d92b2-7e62-46c1-9d30-930cf4751602")
 		(at 5.4875 60 180)
@@ -827,7 +827,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "075bdaee-4413-425e-bd60-19b05d0ce83d")
 		(at 125.4875 140 180)
@@ -1495,7 +1495,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "091bb341-6d5e-423b-aa19-4838b731df04")
 		(at 194.5125 60)
@@ -2551,7 +2551,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "17753ec9-69cc-4906-acb7-a9ab8669aa9b")
 		(at 154.5125 140)
@@ -3771,7 +3771,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "1a4f77cd-650d-4c0a-9b00-8e8c3bca7eb2")
 		(at 194.5125 180)
@@ -4539,7 +4539,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "20b5330a-d823-4115-b9f4-af240b911bbf")
 		(at 74.5125 140)
@@ -5625,7 +5625,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "2d4c240f-6459-4d34-954d-e87f5468cc25")
 		(at 85.4875 180 180)
@@ -6032,7 +6032,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "2f04cdc6-118b-4f38-9abf-863c99e14389")
 		(at 114.5125 140)
@@ -6991,7 +6991,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "3d2653a9-96ff-4019-b210-cb55f7a1b091")
 		(at 125.4875 60 180)
@@ -7760,7 +7760,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "3f1a0296-0cc5-475a-b2ac-449086e2679c")
 		(at 114.5125 60)
@@ -8816,7 +8816,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4caa8078-eb6e-4395-86f8-7e1ec8cecc67")
 		(at 74.5125 60)
@@ -9387,7 +9387,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "562299ea-36f5-474e-b107-4c4a9c7531e9")
 		(at 125.4875 100 180)
@@ -10055,7 +10055,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "60b4154c-5e9c-4613-bc3a-c151e71e8254")
 		(at 154.5125 180)
@@ -10365,7 +10365,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "611aa0ce-0251-45a9-ade2-4f98e8f4cf80")
 		(at 154.5125 20)
@@ -11160,7 +11160,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "69b6f7fe-c8d0-419d-8671-0b308c549546")
 		(at 45.4875 140 180)
@@ -11761,7 +11761,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7149ab0e-8c4d-4bcc-b170-d595bf3690c3")
 		(at 34.5125 20)
@@ -12332,7 +12332,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "715ece84-0d01-42fd-86cd-36620f3ce574")
 		(at 194.5125 140)
@@ -12739,7 +12739,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "739109ec-ed4c-4756-b89b-27ad734ccb61")
 		(at 74.5125 100)
@@ -13146,7 +13146,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "76fb0cc5-feb9-412d-82eb-9713eb37f008")
 		(at 114.5125 20)
@@ -14724,7 +14724,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "84b3da5b-c260-4c93-b97e-17fcdf8f3260")
 		(at 85.4875 60 180)
@@ -15489,7 +15489,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "8a665831-4653-42aa-9c20-491b22c6bb3a")
 		(at 5.4875 180 180)
@@ -16060,7 +16060,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "8c206b0a-4893-40e6-9ee8-b3653c62c7b9")
 		(at 5.4875 20 180)
@@ -16661,7 +16661,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "92275776-182e-480b-bc5c-65fdc28957c5")
 		(at 154.5125 100)
@@ -17359,7 +17359,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "980f2d58-8849-41ef-8eca-9fea25bf8ad1")
 		(at 34.5125 100)
@@ -18221,7 +18221,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a193962d-11b3-47b3-8cbe-09eaca10af73")
 		(at 45.4875 60 180)
@@ -18628,7 +18628,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a28837e2-df7b-46aa-a56f-d6916e9a7a22")
 		(at 34.5125 60)
@@ -19229,7 +19229,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a5275855-a814-4ebd-b5cc-4f5d01d314da")
 		(at 45.4875 20 180)
@@ -21322,7 +21322,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c5ddc515-b336-45db-afef-590948e04ae8")
 		(at 114.5125 100)
@@ -21632,7 +21632,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c6c62c01-d2df-447a-8910-4b2a0324ee3f")
 		(at 5.4875 140 180)
@@ -21942,7 +21942,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c74578fe-e893-4fa5-a266-34f7a560bd2e")
 		(at 45.4875 100 180)
@@ -22252,7 +22252,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c7c03b98-7cb5-4994-ad12-2875c31712a7")
 		(at 154.5125 60)
@@ -23278,7 +23278,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "cc6fdad7-8a5f-4a5c-a43e-4cfcdc9d8a1c")
 		(at 165.4875 100 180)
@@ -23588,7 +23588,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "cdada568-0e59-421d-a132-70bd30888479")
 		(at 165.4875 60 180)
@@ -23898,7 +23898,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "cdc2e89a-d63c-418e-843c-8a8f02ff8aaa")
 		(at 125.4875 20 180)
@@ -24208,7 +24208,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "cdddd238-8e6e-47dc-b927-d2928db43111")
 		(at 165.4875 180 180)
@@ -24715,7 +24715,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "cfc28f5c-111d-4d45-bb33-896e5301b816")
 		(at 5.4875 100 180)
@@ -25122,7 +25122,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d20680a2-13e8-4bbd-a035-66931ccc57c3")
 		(at 74.5125 180)
@@ -25529,7 +25529,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d637cf48-bd2d-4926-b261-35251b51e93a")
 		(at 114.5125 180)
@@ -26033,7 +26033,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d8b556a9-6c50-4478-b24f-2df3a7c5e248")
 		(at 85.4875 100 180)
@@ -26537,7 +26537,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "daf76b6c-d65a-4980-ad44-721f49d45d46")
 		(at 34.5125 180)
@@ -26847,7 +26847,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "db8bc84d-4270-4375-9216-8b2bc33f520b")
 		(at 85.4875 140 180)
@@ -27157,7 +27157,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "df715eac-c9c9-4d1f-9ca6-50c0cbe56228")
 		(at 34.5125 140)
@@ -27758,7 +27758,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e6e733f7-3d40-45b4-83e1-a71248dcbe22")
 		(at 165.4875 20 180)
@@ -28523,7 +28523,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "eb5adc1d-a4b9-4f00-aef4-c88e862ff856")
 		(at 165.4875 140 180)
@@ -28930,7 +28930,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "eba5bc00-9f63-4fc3-8d62-f018487bf204")
 		(at 45.4875 180 180)
@@ -29240,7 +29240,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ec742d97-61a5-4dd0-85d8-b0c72ddf2108")
 		(at 194.5125 100)
@@ -29908,7 +29908,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f0ff1fe8-fa0d-497f-9bed-b3008fa3797d")
 		(at 125.4875 180 180)
@@ -30218,7 +30218,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f2abd205-80a9-41be-b8b4-2dd40bc35f67")
 		(at 194.5125 20)
@@ -30528,7 +30528,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f491a3c6-79e1-4949-8ede-0bf3fe49dc36")
 		(at 85.4875 20 180)
@@ -30838,7 +30838,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f7384441-af9c-4575-84ed-bf8f6a5144d0")
 		(at 74.5125 20)

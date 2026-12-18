@@ -590,7 +590,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 41.91 0)
 			(effects
 				(font
@@ -654,7 +654,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 15.24 0)
 			(effects
 				(font
@@ -715,7 +715,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 25.4 0)
 			(effects
 				(font
@@ -782,7 +782,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 24.13 0)
 			(effects
 				(font
@@ -846,7 +846,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 49.53 44.45 0)
 			(effects
 				(font
@@ -916,7 +916,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 49.53 31.75 0)
 			(effects
 				(font
@@ -986,7 +986,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 33.02 0)
 			(effects
 				(font

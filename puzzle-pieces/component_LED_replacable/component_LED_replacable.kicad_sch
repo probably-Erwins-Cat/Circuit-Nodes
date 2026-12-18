@@ -751,7 +751,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -827,7 +827,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -902,7 +902,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 52.07 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -984,7 +984,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:CONN-SMD_HC-PM254-5.0H-2X3PS-02A"
+		(property "Footprint" "easyeda2kicad:CONN-SMD_HC-PM254-5.0H-2X3PS-02A"
 			(at 50.8 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -1078,7 +1078,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -1154,7 +1154,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 49.53 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -1236,7 +1236,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 33.02 0)
 			(hide yes)
 			(show_name no)

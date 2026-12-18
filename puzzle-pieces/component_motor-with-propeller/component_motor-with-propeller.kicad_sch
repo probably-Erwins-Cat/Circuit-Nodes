@@ -590,7 +590,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 41.91 0)
 			(effects
 				(font
@@ -654,7 +654,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 19.05 0)
 			(effects
 				(font
@@ -718,7 +718,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 15.24 0)
 			(effects
 				(font
@@ -782,7 +782,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 36.83 0)
 			(effects
 				(font
@@ -846,7 +846,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 45.72 0)
 			(effects
 				(font
@@ -909,7 +909,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+		(property "Footprint" "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 			(at 31.75 30.48 0)
 			(effects
 				(font
@@ -979,7 +979,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 24.13 0)
 			(effects
 				(font
@@ -1043,7 +1043,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+		(property "Footprint" "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 			(at 31.75 48.26 0)
 			(effects
 				(font
@@ -1113,7 +1113,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:motor-with-propeller"
+		(property "Footprint" "easyeda2kicad:motor-with-propeller"
 			(at 49.53 41.656 0)
 			(effects
 				(font
@@ -1183,7 +1183,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 27.94 0)
 			(effects
 				(font
@@ -1247,7 +1247,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 33.02 0)
 			(effects
 				(font

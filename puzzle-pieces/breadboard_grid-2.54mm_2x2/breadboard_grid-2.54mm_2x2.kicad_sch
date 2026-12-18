@@ -3154,7 +3154,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 44.45 0)
 			(effects
 				(font
@@ -3220,7 +3220,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 163.83 0)
 			(effects
 				(font
@@ -3286,7 +3286,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 44.45 0)
 			(effects
 				(font
@@ -3352,7 +3352,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 44.45 0)
 			(effects
 				(font
@@ -3418,7 +3418,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 124.46 0)
 			(effects
 				(font
@@ -3484,7 +3484,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 157.48 0)
 			(effects
 				(font
@@ -3550,7 +3550,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 38.1 0)
 			(effects
 				(font
@@ -3616,7 +3616,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 130.81 0)
 			(effects
 				(font
@@ -3682,7 +3682,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 143.51 0)
 			(effects
 				(font
@@ -3748,7 +3748,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 44.45 0)
 			(effects
 				(font
@@ -3814,7 +3814,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 50.8 0)
 			(effects
 				(font
@@ -3880,7 +3880,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 91.44 0)
 			(effects
 				(font
@@ -3947,7 +3947,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 36.83 95.25 0)
 			(effects
 				(font
@@ -4016,7 +4016,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 116.84 0)
 			(effects
 				(font
@@ -4082,7 +4082,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 50.8 0)
 			(effects
 				(font
@@ -4148,7 +4148,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 97.79 0)
 			(effects
 				(font
@@ -4214,7 +4214,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 38.1 0)
 			(effects
 				(font
@@ -4280,7 +4280,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 116.84 0)
 			(effects
 				(font
@@ -4346,7 +4346,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 83.82 0)
 			(effects
 				(font
@@ -4412,7 +4412,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 97.79 0)
 			(effects
 				(font
@@ -4478,7 +4478,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 124.46 0)
 			(effects
 				(font
@@ -4544,7 +4544,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 44.45 0)
 			(effects
 				(font
@@ -4610,7 +4610,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 182.88 0)
 			(effects
 				(font
@@ -4676,7 +4676,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 163.83 0)
 			(effects
 				(font
@@ -4742,7 +4742,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 157.48 0)
 			(effects
 				(font
@@ -4808,7 +4808,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 77.47 0)
 			(effects
 				(font
@@ -4874,7 +4874,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 91.44 0)
 			(effects
 				(font
@@ -4940,7 +4940,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 25.4 0)
 			(effects
 				(font
@@ -5006,7 +5006,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 83.82 0)
 			(effects
 				(font
@@ -5072,7 +5072,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 91.44 0)
 			(effects
 				(font
@@ -5138,7 +5138,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 176.53 0)
 			(effects
 				(font
@@ -5204,7 +5204,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 110.49 0)
 			(effects
 				(font
@@ -5270,7 +5270,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 38.1 0)
 			(effects
 				(font
@@ -5336,7 +5336,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 44.45 0)
 			(effects
 				(font
@@ -5403,7 +5403,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 41.91 0)
 			(effects
 				(font
@@ -5466,7 +5466,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 157.48 0)
 			(effects
 				(font
@@ -5532,7 +5532,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 182.88 0)
 			(effects
 				(font
@@ -5598,7 +5598,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 58.42 0)
 			(effects
 				(font
@@ -5664,7 +5664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 91.44 0)
 			(effects
 				(font
@@ -5730,7 +5730,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 176.53 0)
 			(effects
 				(font
@@ -5796,7 +5796,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 25.4 0)
 			(effects
 				(font
@@ -5862,7 +5862,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 110.49 0)
 			(effects
 				(font
@@ -5928,7 +5928,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 104.14 0)
 			(effects
 				(font
@@ -5994,7 +5994,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 25.4 0)
 			(effects
 				(font
@@ -6060,7 +6060,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 91.44 0)
 			(effects
 				(font
@@ -6126,7 +6126,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 58.42 0)
 			(effects
 				(font
@@ -6192,7 +6192,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 97.79 0)
 			(effects
 				(font
@@ -6258,7 +6258,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 124.46 0)
 			(effects
 				(font
@@ -6324,7 +6324,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 83.82 0)
 			(effects
 				(font
@@ -6390,7 +6390,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 97.79 0)
 			(effects
 				(font
@@ -6456,7 +6456,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 163.83 0)
 			(effects
 				(font
@@ -6522,7 +6522,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 116.84 0)
 			(effects
 				(font
@@ -6588,7 +6588,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 58.42 0)
 			(effects
 				(font
@@ -6654,7 +6654,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 130.81 0)
 			(effects
 				(font
@@ -6720,7 +6720,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 110.49 0)
 			(effects
 				(font
@@ -6786,7 +6786,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 77.47 0)
 			(effects
 				(font
@@ -6852,7 +6852,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 104.14 0)
 			(effects
 				(font
@@ -6918,7 +6918,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 97.79 0)
 			(effects
 				(font
@@ -6984,7 +6984,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 97.79 0)
 			(effects
 				(font
@@ -7050,7 +7050,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 83.82 0)
 			(effects
 				(font
@@ -7116,7 +7116,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 149.86 0)
 			(effects
 				(font
@@ -7182,7 +7182,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 124.46 0)
 			(effects
 				(font
@@ -7248,7 +7248,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 104.14 0)
 			(effects
 				(font
@@ -7314,7 +7314,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 116.84 0)
 			(effects
 				(font
@@ -7380,7 +7380,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 137.16 0)
 			(effects
 				(font
@@ -7446,7 +7446,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 58.42 0)
 			(effects
 				(font
@@ -7512,7 +7512,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 77.47 0)
 			(effects
 				(font
@@ -7578,7 +7578,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 50.8 0)
 			(effects
 				(font
@@ -7644,7 +7644,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 182.88 0)
 			(effects
 				(font
@@ -7710,7 +7710,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 25.4 0)
 			(effects
 				(font
@@ -7776,7 +7776,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 182.88 0)
 			(effects
 				(font
@@ -7842,7 +7842,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 50.8 0)
 			(effects
 				(font
@@ -7908,7 +7908,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 77.47 0)
 			(effects
 				(font
@@ -7974,7 +7974,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 64.77 0)
 			(effects
 				(font
@@ -8040,7 +8040,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 25.4 0)
 			(effects
 				(font
@@ -8106,7 +8106,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 170.18 0)
 			(effects
 				(font
@@ -8172,7 +8172,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 157.48 0)
 			(effects
 				(font
@@ -8238,7 +8238,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 104.14 0)
 			(effects
 				(font
@@ -8304,7 +8304,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 83.82 0)
 			(effects
 				(font
@@ -8370,7 +8370,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 182.88 0)
 			(effects
 				(font
@@ -8436,7 +8436,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 71.12 0)
 			(effects
 				(font
@@ -8502,7 +8502,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 182.88 0)
 			(effects
 				(font
@@ -8568,7 +8568,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 182.88 0)
 			(effects
 				(font
@@ -8634,7 +8634,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 149.86 0)
 			(effects
 				(font
@@ -8700,7 +8700,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 143.51 0)
 			(effects
 				(font
@@ -8766,7 +8766,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 25.4 0)
 			(effects
 				(font
@@ -8832,7 +8832,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 137.16 0)
 			(effects
 				(font
@@ -8898,7 +8898,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 110.49 0)
 			(effects
 				(font
@@ -8964,7 +8964,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 58.42 0)
 			(effects
 				(font
@@ -9030,7 +9030,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 137.16 0)
 			(effects
 				(font
@@ -9096,7 +9096,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 157.48 0)
 			(effects
 				(font
@@ -9162,7 +9162,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 38.1 0)
 			(effects
 				(font
@@ -9228,7 +9228,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 149.86 0)
 			(effects
 				(font
@@ -9294,7 +9294,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 163.83 0)
 			(effects
 				(font
@@ -9360,7 +9360,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 38.1 0)
 			(effects
 				(font
@@ -9426,7 +9426,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 182.88 0)
 			(effects
 				(font
@@ -9493,7 +9493,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 36.83 57.15 0)
 			(effects
 				(font
@@ -9562,7 +9562,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 143.51 0)
 			(effects
 				(font
@@ -9628,7 +9628,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 116.84 0)
 			(effects
 				(font
@@ -9694,7 +9694,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 176.53 0)
 			(effects
 				(font
@@ -9760,7 +9760,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 116.84 0)
 			(effects
 				(font
@@ -9826,7 +9826,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 163.83 0)
 			(effects
 				(font
@@ -9892,7 +9892,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 182.88 0)
 			(effects
 				(font
@@ -9958,7 +9958,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 182.88 0)
 			(effects
 				(font
@@ -10024,7 +10024,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 58.42 0)
 			(effects
 				(font
@@ -10090,7 +10090,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 64.77 0)
 			(effects
 				(font
@@ -10156,7 +10156,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 110.49 0)
 			(effects
 				(font
@@ -10222,7 +10222,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 38.1 0)
 			(effects
 				(font
@@ -10288,7 +10288,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 104.14 0)
 			(effects
 				(font
@@ -10354,7 +10354,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 38.1 0)
 			(effects
 				(font
@@ -10420,7 +10420,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 71.12 0)
 			(effects
 				(font
@@ -10486,7 +10486,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 31.75 0)
 			(effects
 				(font
@@ -10552,7 +10552,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 83.82 0)
 			(effects
 				(font
@@ -10618,7 +10618,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 91.44 0)
 			(effects
 				(font
@@ -10684,7 +10684,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 44.45 0)
 			(effects
 				(font
@@ -10750,7 +10750,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 157.48 0)
 			(effects
 				(font
@@ -10816,7 +10816,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 31.75 0)
 			(effects
 				(font
@@ -10882,7 +10882,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 110.49 0)
 			(effects
 				(font
@@ -10948,7 +10948,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 182.88 0)
 			(effects
 				(font
@@ -11014,7 +11014,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 170.18 0)
 			(effects
 				(font
@@ -11080,7 +11080,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 25.4 0)
 			(effects
 				(font
@@ -11146,7 +11146,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 58.42 0)
 			(effects
 				(font
@@ -11212,7 +11212,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 104.14 0)
 			(effects
 				(font
@@ -11278,7 +11278,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 71.12 0)
 			(effects
 				(font
@@ -11344,7 +11344,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 97.79 0)
 			(effects
 				(font
@@ -11410,7 +11410,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 130.81 0)
 			(effects
 				(font
@@ -11476,7 +11476,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 71.12 0)
 			(effects
 				(font
@@ -11542,7 +11542,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 182.88 0)
 			(effects
 				(font
@@ -11608,7 +11608,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 71.12 0)
 			(effects
 				(font
@@ -11674,7 +11674,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 149.86 0)
 			(effects
 				(font
@@ -11740,7 +11740,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 143.51 0)
 			(effects
 				(font
@@ -11806,7 +11806,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 116.84 0)
 			(effects
 				(font
@@ -11872,7 +11872,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 116.84 0)
 			(effects
 				(font
@@ -11938,7 +11938,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 182.88 0)
 			(effects
 				(font
@@ -12004,7 +12004,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 58.42 0)
 			(effects
 				(font
@@ -12070,7 +12070,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 71.12 0)
 			(effects
 				(font
@@ -12136,7 +12136,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 137.16 0)
 			(effects
 				(font
@@ -12202,7 +12202,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 176.53 0)
 			(effects
 				(font
@@ -12268,7 +12268,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 25.4 0)
 			(effects
 				(font
@@ -12334,7 +12334,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 64.77 0)
 			(effects
 				(font
@@ -12400,7 +12400,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 38.1 0)
 			(effects
 				(font
@@ -12466,7 +12466,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 91.44 0)
 			(effects
 				(font
@@ -12532,7 +12532,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 130.81 0)
 			(effects
 				(font
@@ -12598,7 +12598,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 149.86 0)
 			(effects
 				(font
@@ -12664,7 +12664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 25.4 0)
 			(effects
 				(font
@@ -12730,7 +12730,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 130.81 0)
 			(effects
 				(font
@@ -12796,7 +12796,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 110.49 0)
 			(effects
 				(font
@@ -12862,7 +12862,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 97.79 0)
 			(effects
 				(font
@@ -12928,7 +12928,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 176.53 0)
 			(effects
 				(font
@@ -12994,7 +12994,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 143.51 0)
 			(effects
 				(font
@@ -13060,7 +13060,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 71.12 0)
 			(effects
 				(font
@@ -13126,7 +13126,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 157.48 0)
 			(effects
 				(font
@@ -13192,7 +13192,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 124.46 0)
 			(effects
 				(font
@@ -13258,7 +13258,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 116.84 0)
 			(effects
 				(font
@@ -13324,7 +13324,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 91.44 0)
 			(effects
 				(font
@@ -13390,7 +13390,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 124.46 0)
 			(effects
 				(font
@@ -13456,7 +13456,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 50.8 0)
 			(effects
 				(font
@@ -13522,7 +13522,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 149.86 0)
 			(effects
 				(font
@@ -13588,7 +13588,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 170.18 0)
 			(effects
 				(font
@@ -13654,7 +13654,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 137.16 0)
 			(effects
 				(font
@@ -13720,7 +13720,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 143.51 0)
 			(effects
 				(font
@@ -13786,7 +13786,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 64.77 0)
 			(effects
 				(font
@@ -13852,7 +13852,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 58.42 0)
 			(effects
 				(font
@@ -13918,7 +13918,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 176.53 0)
 			(effects
 				(font
@@ -13984,7 +13984,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 170.18 0)
 			(effects
 				(font
@@ -14050,7 +14050,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 64.77 0)
 			(effects
 				(font
@@ -14116,7 +14116,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 130.81 0)
 			(effects
 				(font
@@ -14182,7 +14182,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 44.45 0)
 			(effects
 				(font
@@ -14248,7 +14248,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 176.53 0)
 			(effects
 				(font
@@ -14314,7 +14314,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 104.14 0)
 			(effects
 				(font
@@ -14380,7 +14380,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 163.83 0)
 			(effects
 				(font
@@ -14446,7 +14446,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 170.18 0)
 			(effects
 				(font
@@ -14512,7 +14512,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 157.48 0)
 			(effects
 				(font
@@ -14578,7 +14578,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 31.75 0)
 			(effects
 				(font
@@ -14644,7 +14644,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 58.42 0)
 			(effects
 				(font
@@ -14710,7 +14710,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 64.77 0)
 			(effects
 				(font
@@ -14776,7 +14776,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 91.44 0)
 			(effects
 				(font
@@ -14842,7 +14842,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 116.84 0)
 			(effects
 				(font
@@ -14908,7 +14908,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 137.16 0)
 			(effects
 				(font
@@ -14974,7 +14974,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 77.47 0)
 			(effects
 				(font
@@ -15040,7 +15040,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 163.83 0)
 			(effects
 				(font
@@ -15106,7 +15106,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 77.47 0)
 			(effects
 				(font
@@ -15172,7 +15172,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 64.77 0)
 			(effects
 				(font
@@ -15238,7 +15238,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 170.18 0)
 			(effects
 				(font
@@ -15304,7 +15304,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 124.46 0)
 			(effects
 				(font
@@ -15370,7 +15370,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 137.16 0)
 			(effects
 				(font
@@ -15436,7 +15436,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 97.79 0)
 			(effects
 				(font
@@ -15502,7 +15502,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 77.47 0)
 			(effects
 				(font
@@ -15568,7 +15568,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 104.14 0)
 			(effects
 				(font
@@ -15634,7 +15634,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 64.77 0)
 			(effects
 				(font
@@ -15700,7 +15700,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 25.4 0)
 			(effects
 				(font
@@ -15766,7 +15766,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 77.47 0)
 			(effects
 				(font
@@ -15832,7 +15832,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 157.48 0)
 			(effects
 				(font
@@ -15898,7 +15898,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 25.4 0)
 			(effects
 				(font
@@ -15964,7 +15964,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 38.1 0)
 			(effects
 				(font
@@ -16030,7 +16030,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 130.81 0)
 			(effects
 				(font
@@ -16096,7 +16096,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 64.77 0)
 			(effects
 				(font
@@ -16162,7 +16162,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 58.42 0)
 			(effects
 				(font
@@ -16228,7 +16228,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 91.44 0)
 			(effects
 				(font
@@ -16294,7 +16294,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 58.42 0)
 			(effects
 				(font
@@ -16360,7 +16360,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 31.75 0)
 			(effects
 				(font
@@ -16426,7 +16426,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 170.18 0)
 			(effects
 				(font
@@ -16492,7 +16492,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 157.48 0)
 			(effects
 				(font
@@ -16558,7 +16558,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 50.8 0)
 			(effects
 				(font
@@ -16624,7 +16624,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 77.47 0)
 			(effects
 				(font
@@ -16690,7 +16690,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 71.12 0)
 			(effects
 				(font
@@ -16756,7 +16756,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 116.84 0)
 			(effects
 				(font
@@ -16822,7 +16822,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 91.44 0)
 			(effects
 				(font
@@ -16888,7 +16888,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 110.49 0)
 			(effects
 				(font
@@ -16954,7 +16954,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 83.82 0)
 			(effects
 				(font
@@ -17020,7 +17020,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 124.46 0)
 			(effects
 				(font
@@ -17086,7 +17086,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 77.47 0)
 			(effects
 				(font
@@ -17152,7 +17152,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 176.53 0)
 			(effects
 				(font
@@ -17218,7 +17218,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 137.16 0)
 			(effects
 				(font
@@ -17284,7 +17284,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 104.14 0)
 			(effects
 				(font
@@ -17350,7 +17350,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 176.53 0)
 			(effects
 				(font
@@ -17416,7 +17416,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 124.46 0)
 			(effects
 				(font
@@ -17482,7 +17482,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 104.14 0)
 			(effects
 				(font
@@ -17548,7 +17548,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 170.18 0)
 			(effects
 				(font
@@ -17614,7 +17614,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 163.83 0)
 			(effects
 				(font
@@ -17680,7 +17680,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 50.8 0)
 			(effects
 				(font
@@ -17747,7 +17747,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 15.24 0)
 			(effects
 				(font
@@ -17810,7 +17810,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 91.44 0)
 			(effects
 				(font
@@ -17876,7 +17876,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 44.45 0)
 			(effects
 				(font
@@ -17942,7 +17942,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 91.44 0)
 			(effects
 				(font
@@ -18008,7 +18008,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 137.16 0)
 			(effects
 				(font
@@ -18074,7 +18074,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 71.12 0)
 			(effects
 				(font
@@ -18140,7 +18140,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 110.49 0)
 			(effects
 				(font
@@ -18206,7 +18206,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 157.48 0)
 			(effects
 				(font
@@ -18272,7 +18272,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 25.4 0)
 			(effects
 				(font
@@ -18338,7 +18338,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 157.48 0)
 			(effects
 				(font
@@ -18404,7 +18404,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 137.16 0)
 			(effects
 				(font
@@ -18470,7 +18470,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 25.4 0)
 			(effects
 				(font
@@ -18536,7 +18536,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 130.81 0)
 			(effects
 				(font
@@ -18602,7 +18602,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 130.81 0)
 			(effects
 				(font
@@ -18668,7 +18668,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 31.75 0)
 			(effects
 				(font
@@ -18734,7 +18734,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 157.48 0)
 			(effects
 				(font
@@ -18800,7 +18800,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 116.84 0)
 			(effects
 				(font
@@ -18866,7 +18866,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 182.88 0)
 			(effects
 				(font
@@ -18932,7 +18932,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 170.18 0)
 			(effects
 				(font
@@ -18998,7 +18998,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 110.49 0)
 			(effects
 				(font
@@ -19065,7 +19065,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 36.83 107.95 0)
 			(effects
 				(font
@@ -19134,7 +19134,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 130.81 0)
 			(effects
 				(font
@@ -19200,7 +19200,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 170.18 0)
 			(effects
 				(font
@@ -19266,7 +19266,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 157.48 0)
 			(effects
 				(font
@@ -19332,7 +19332,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 182.88 0)
 			(effects
 				(font
@@ -19398,7 +19398,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 170.18 0)
 			(effects
 				(font
@@ -19464,7 +19464,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 170.18 0)
 			(effects
 				(font
@@ -19530,7 +19530,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 157.48 0)
 			(effects
 				(font
@@ -19596,7 +19596,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 25.4 0)
 			(effects
 				(font
@@ -19662,7 +19662,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 110.49 0)
 			(effects
 				(font
@@ -19728,7 +19728,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 83.82 0)
 			(effects
 				(font
@@ -19794,7 +19794,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 50.8 0)
 			(effects
 				(font
@@ -19860,7 +19860,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 64.77 0)
 			(effects
 				(font
@@ -19926,7 +19926,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 44.45 0)
 			(effects
 				(font
@@ -19992,7 +19992,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 44.45 0)
 			(effects
 				(font
@@ -20058,7 +20058,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 116.84 0)
 			(effects
 				(font
@@ -20124,7 +20124,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 44.45 0)
 			(effects
 				(font
@@ -20190,7 +20190,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 137.16 0)
 			(effects
 				(font
@@ -20256,7 +20256,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 58.42 0)
 			(effects
 				(font
@@ -20322,7 +20322,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 163.83 0)
 			(effects
 				(font
@@ -20388,7 +20388,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 38.1 0)
 			(effects
 				(font
@@ -20454,7 +20454,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 31.75 0)
 			(effects
 				(font
@@ -20520,7 +20520,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 124.46 0)
 			(effects
 				(font
@@ -20586,7 +20586,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 157.48 0)
 			(effects
 				(font
@@ -20652,7 +20652,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 50.8 0)
 			(effects
 				(font
@@ -20718,7 +20718,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 163.83 0)
 			(effects
 				(font
@@ -20784,7 +20784,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 71.12 0)
 			(effects
 				(font
@@ -20850,7 +20850,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 91.44 0)
 			(effects
 				(font
@@ -20916,7 +20916,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 64.77 0)
 			(effects
 				(font
@@ -20982,7 +20982,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 130.81 0)
 			(effects
 				(font
@@ -21048,7 +21048,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 31.75 0)
 			(effects
 				(font
@@ -21114,7 +21114,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 38.1 0)
 			(effects
 				(font
@@ -21180,7 +21180,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 71.12 0)
 			(effects
 				(font
@@ -21246,7 +21246,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 143.51 0)
 			(effects
 				(font
@@ -21312,7 +21312,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 83.82 0)
 			(effects
 				(font
@@ -21378,7 +21378,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 157.48 0)
 			(effects
 				(font
@@ -21444,7 +21444,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 149.86 0)
 			(effects
 				(font
@@ -21510,7 +21510,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 149.86 0)
 			(effects
 				(font
@@ -21576,7 +21576,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 149.86 0)
 			(effects
 				(font
@@ -21642,7 +21642,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 77.47 0)
 			(effects
 				(font
@@ -21708,7 +21708,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 143.51 0)
 			(effects
 				(font
@@ -21774,7 +21774,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 71.12 0)
 			(effects
 				(font
@@ -21840,7 +21840,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 176.53 0)
 			(effects
 				(font
@@ -21906,7 +21906,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 31.75 0)
 			(effects
 				(font
@@ -21972,7 +21972,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 143.51 0)
 			(effects
 				(font
@@ -22038,7 +22038,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 182.88 0)
 			(effects
 				(font
@@ -22104,7 +22104,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 149.86 0)
 			(effects
 				(font
@@ -22170,7 +22170,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 44.45 0)
 			(effects
 				(font
@@ -22236,7 +22236,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 163.83 0)
 			(effects
 				(font
@@ -22302,7 +22302,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 44.45 0)
 			(effects
 				(font
@@ -22368,7 +22368,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 176.53 0)
 			(effects
 				(font
@@ -22434,7 +22434,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 170.18 0)
 			(effects
 				(font
@@ -22500,7 +22500,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 31.75 0)
 			(effects
 				(font
@@ -22566,7 +22566,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 110.49 0)
 			(effects
 				(font
@@ -22632,7 +22632,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 137.16 0)
 			(effects
 				(font
@@ -22698,7 +22698,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 58.42 0)
 			(effects
 				(font
@@ -22764,7 +22764,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 50.8 0)
 			(effects
 				(font
@@ -22830,7 +22830,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 83.82 0)
 			(effects
 				(font
@@ -22896,7 +22896,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 97.79 0)
 			(effects
 				(font
@@ -22962,7 +22962,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 44.45 0)
 			(effects
 				(font
@@ -23028,7 +23028,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 116.84 0)
 			(effects
 				(font
@@ -23094,7 +23094,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 104.14 0)
 			(effects
 				(font
@@ -23160,7 +23160,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 77.47 0)
 			(effects
 				(font
@@ -23226,7 +23226,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 149.86 0)
 			(effects
 				(font
@@ -23292,7 +23292,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 91.44 0)
 			(effects
 				(font
@@ -23358,7 +23358,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 124.46 0)
 			(effects
 				(font
@@ -23424,7 +23424,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 176.53 0)
 			(effects
 				(font
@@ -23490,7 +23490,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 83.82 0)
 			(effects
 				(font
@@ -23556,7 +23556,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 143.51 0)
 			(effects
 				(font
@@ -23622,7 +23622,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 130.81 0)
 			(effects
 				(font
@@ -23688,7 +23688,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 110.49 0)
 			(effects
 				(font
@@ -23754,7 +23754,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 104.14 0)
 			(effects
 				(font
@@ -23820,7 +23820,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 64.77 0)
 			(effects
 				(font
@@ -23886,7 +23886,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 157.48 0)
 			(effects
 				(font
@@ -23952,7 +23952,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 130.81 0)
 			(effects
 				(font
@@ -24018,7 +24018,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 64.77 0)
 			(effects
 				(font
@@ -24084,7 +24084,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 31.75 0)
 			(effects
 				(font
@@ -24150,7 +24150,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 50.8 0)
 			(effects
 				(font
@@ -24216,7 +24216,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 116.84 0)
 			(effects
 				(font
@@ -24282,7 +24282,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 163.83 0)
 			(effects
 				(font
@@ -24348,7 +24348,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 44.45 0)
 			(effects
 				(font
@@ -24414,7 +24414,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 38.1 0)
 			(effects
 				(font
@@ -24480,7 +24480,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 163.83 0)
 			(effects
 				(font
@@ -24546,7 +24546,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 130.81 0)
 			(effects
 				(font
@@ -24612,7 +24612,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 64.77 0)
 			(effects
 				(font
@@ -24678,7 +24678,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 31.75 0)
 			(effects
 				(font
@@ -24744,7 +24744,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 130.81 0)
 			(effects
 				(font
@@ -24810,7 +24810,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 143.51 0)
 			(effects
 				(font
@@ -24876,7 +24876,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 50.8 0)
 			(effects
 				(font
@@ -24942,7 +24942,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 83.82 0)
 			(effects
 				(font
@@ -25008,7 +25008,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 97.79 0)
 			(effects
 				(font
@@ -25074,7 +25074,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 170.18 0)
 			(effects
 				(font
@@ -25140,7 +25140,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 182.88 0)
 			(effects
 				(font
@@ -25206,7 +25206,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 77.47 0)
 			(effects
 				(font
@@ -25272,7 +25272,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 163.83 0)
 			(effects
 				(font
@@ -25338,7 +25338,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 163.83 0)
 			(effects
 				(font
@@ -25404,7 +25404,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 104.14 0)
 			(effects
 				(font
@@ -25470,7 +25470,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 163.83 0)
 			(effects
 				(font
@@ -25536,7 +25536,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 38.1 0)
 			(effects
 				(font
@@ -25602,7 +25602,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 130.81 0)
 			(effects
 				(font
@@ -25668,7 +25668,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 124.46 0)
 			(effects
 				(font
@@ -25734,7 +25734,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 97.79 0)
 			(effects
 				(font
@@ -25800,7 +25800,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 71.12 0)
 			(effects
 				(font
@@ -25866,7 +25866,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 38.1 0)
 			(effects
 				(font
@@ -25932,7 +25932,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 25.4 0)
 			(effects
 				(font
@@ -25998,7 +25998,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 91.44 0)
 			(effects
 				(font
@@ -26064,7 +26064,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 124.46 0)
 			(effects
 				(font
@@ -26130,7 +26130,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 143.51 0)
 			(effects
 				(font
@@ -26196,7 +26196,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 170.18 0)
 			(effects
 				(font
@@ -26262,7 +26262,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 25.4 0)
 			(effects
 				(font
@@ -26328,7 +26328,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 149.86 0)
 			(effects
 				(font
@@ -26394,7 +26394,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 91.44 0)
 			(effects
 				(font
@@ -26460,7 +26460,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 58.42 0)
 			(effects
 				(font
@@ -26526,7 +26526,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 31.75 0)
 			(effects
 				(font
@@ -26592,7 +26592,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 38.1 0)
 			(effects
 				(font
@@ -26658,7 +26658,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 157.48 0)
 			(effects
 				(font
@@ -26724,7 +26724,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 83.82 0)
 			(effects
 				(font
@@ -26790,7 +26790,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 64.77 0)
 			(effects
 				(font
@@ -26856,7 +26856,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 163.83 0)
 			(effects
 				(font
@@ -26922,7 +26922,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 97.79 0)
 			(effects
 				(font
@@ -26988,7 +26988,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 110.49 0)
 			(effects
 				(font
@@ -27054,7 +27054,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 130.81 0)
 			(effects
 				(font
@@ -27120,7 +27120,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 143.51 0)
 			(effects
 				(font
@@ -27186,7 +27186,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 143.51 0)
 			(effects
 				(font
@@ -27252,7 +27252,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 157.48 0)
 			(effects
 				(font
@@ -27318,7 +27318,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 83.82 0)
 			(effects
 				(font
@@ -27384,7 +27384,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 97.79 0)
 			(effects
 				(font
@@ -27450,7 +27450,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 137.16 0)
 			(effects
 				(font
@@ -27516,7 +27516,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 50.8 0)
 			(effects
 				(font
@@ -27582,7 +27582,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 83.82 0)
 			(effects
 				(font
@@ -27648,7 +27648,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 44.45 0)
 			(effects
 				(font
@@ -27715,7 +27715,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 24.13 0)
 			(effects
 				(font
@@ -27778,7 +27778,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 182.88 0)
 			(effects
 				(font
@@ -27844,7 +27844,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 124.46 0)
 			(effects
 				(font
@@ -27910,7 +27910,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 97.79 0)
 			(effects
 				(font
@@ -27976,7 +27976,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 97.79 0)
 			(effects
 				(font
@@ -28042,7 +28042,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 77.47 0)
 			(effects
 				(font
@@ -28108,7 +28108,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 104.14 0)
 			(effects
 				(font
@@ -28175,7 +28175,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 36.83 82.55 0)
 			(effects
 				(font
@@ -28244,7 +28244,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 64.77 0)
 			(effects
 				(font
@@ -28310,7 +28310,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 31.75 0)
 			(effects
 				(font
@@ -28376,7 +28376,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 91.44 0)
 			(effects
 				(font
@@ -28442,7 +28442,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 50.8 0)
 			(effects
 				(font
@@ -28508,7 +28508,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 176.53 0)
 			(effects
 				(font
@@ -28574,7 +28574,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 163.83 0)
 			(effects
 				(font
@@ -28640,7 +28640,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 91.44 0)
 			(effects
 				(font
@@ -28706,7 +28706,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 137.16 0)
 			(effects
 				(font
@@ -28772,7 +28772,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 130.81 0)
 			(effects
 				(font
@@ -28838,7 +28838,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 104.14 0)
 			(effects
 				(font
@@ -28904,7 +28904,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 104.14 0)
 			(effects
 				(font
@@ -28970,7 +28970,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 38.1 0)
 			(effects
 				(font
@@ -29036,7 +29036,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 31.75 0)
 			(effects
 				(font
@@ -29102,7 +29102,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 137.16 0)
 			(effects
 				(font
@@ -29168,7 +29168,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 25.4 0)
 			(effects
 				(font
@@ -29234,7 +29234,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 50.8 0)
 			(effects
 				(font
@@ -29300,7 +29300,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 176.53 0)
 			(effects
 				(font
@@ -29366,7 +29366,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 71.12 0)
 			(effects
 				(font
@@ -29432,7 +29432,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 124.46 0)
 			(effects
 				(font
@@ -29498,7 +29498,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 44.45 0)
 			(effects
 				(font
@@ -29564,7 +29564,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 110.49 0)
 			(effects
 				(font
@@ -29630,7 +29630,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 50.8 0)
 			(effects
 				(font
@@ -29696,7 +29696,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 71.12 0)
 			(effects
 				(font
@@ -29762,7 +29762,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 25.4 0)
 			(effects
 				(font
@@ -29828,7 +29828,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 50.8 0)
 			(effects
 				(font
@@ -29894,7 +29894,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 71.12 0)
 			(effects
 				(font
@@ -29960,7 +29960,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 170.18 0)
 			(effects
 				(font
@@ -30026,7 +30026,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 77.47 0)
 			(effects
 				(font
@@ -30092,7 +30092,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 176.53 0)
 			(effects
 				(font
@@ -30158,7 +30158,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 97.79 0)
 			(effects
 				(font
@@ -30224,7 +30224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 38.1 0)
 			(effects
 				(font
@@ -30290,7 +30290,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 44.45 0)
 			(effects
 				(font
@@ -30356,7 +30356,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 77.47 0)
 			(effects
 				(font
@@ -30422,7 +30422,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 91.44 0)
 			(effects
 				(font
@@ -30488,7 +30488,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 25.4 0)
 			(effects
 				(font
@@ -30554,7 +30554,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 170.18 0)
 			(effects
 				(font
@@ -30621,7 +30621,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 36.83 44.45 0)
 			(effects
 				(font
@@ -30690,7 +30690,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 44.45 0)
 			(effects
 				(font
@@ -30756,7 +30756,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 38.1 0)
 			(effects
 				(font
@@ -30822,7 +30822,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 97.79 0)
 			(effects
 				(font
@@ -30888,7 +30888,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 71.12 0)
 			(effects
 				(font
@@ -30954,7 +30954,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 143.51 0)
 			(effects
 				(font
@@ -31020,7 +31020,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 58.42 0)
 			(effects
 				(font
@@ -31086,7 +31086,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 149.86 0)
 			(effects
 				(font
@@ -31152,7 +31152,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 44.45 0)
 			(effects
 				(font
@@ -31218,7 +31218,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 110.49 0)
 			(effects
 				(font
@@ -31284,7 +31284,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 83.82 0)
 			(effects
 				(font
@@ -31350,7 +31350,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 44.45 0)
 			(effects
 				(font
@@ -31416,7 +31416,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 143.51 0)
 			(effects
 				(font
@@ -31482,7 +31482,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 83.82 0)
 			(effects
 				(font
@@ -31548,7 +31548,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 137.16 0)
 			(effects
 				(font
@@ -31614,7 +31614,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 130.81 0)
 			(effects
 				(font
@@ -31680,7 +31680,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 31.75 0)
 			(effects
 				(font
@@ -31746,7 +31746,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 149.86 0)
 			(effects
 				(font
@@ -31812,7 +31812,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 77.47 0)
 			(effects
 				(font
@@ -31878,7 +31878,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 104.14 0)
 			(effects
 				(font
@@ -31944,7 +31944,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 182.88 0)
 			(effects
 				(font
@@ -32010,7 +32010,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 176.53 0)
 			(effects
 				(font
@@ -32076,7 +32076,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 124.46 0)
 			(effects
 				(font
@@ -32142,7 +32142,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 50.8 0)
 			(effects
 				(font
@@ -32208,7 +32208,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 143.51 0)
 			(effects
 				(font
@@ -32274,7 +32274,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 116.84 0)
 			(effects
 				(font
@@ -32340,7 +32340,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 170.18 0)
 			(effects
 				(font
@@ -32406,7 +32406,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 137.16 0)
 			(effects
 				(font
@@ -32472,7 +32472,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 58.42 0)
 			(effects
 				(font
@@ -32538,7 +32538,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 110.49 0)
 			(effects
 				(font
@@ -32604,7 +32604,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 182.88 0)
 			(effects
 				(font
@@ -32670,7 +32670,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 143.51 0)
 			(effects
 				(font
@@ -32736,7 +32736,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 149.86 0)
 			(effects
 				(font
@@ -32802,7 +32802,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 25.4 0)
 			(effects
 				(font
@@ -32868,7 +32868,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 110.49 0)
 			(effects
 				(font
@@ -32934,7 +32934,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 110.49 0)
 			(effects
 				(font
@@ -33000,7 +33000,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 176.53 0)
 			(effects
 				(font
@@ -33066,7 +33066,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 25.4 0)
 			(effects
 				(font
@@ -33132,7 +33132,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 38.1 0)
 			(effects
 				(font
@@ -33198,7 +33198,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 163.83 0)
 			(effects
 				(font
@@ -33264,7 +33264,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 44.45 0)
 			(effects
 				(font
@@ -33330,7 +33330,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 31.75 0)
 			(effects
 				(font
@@ -33396,7 +33396,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 71.12 0)
 			(effects
 				(font
@@ -33462,7 +33462,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 83.82 0)
 			(effects
 				(font
@@ -33528,7 +33528,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 64.77 0)
 			(effects
 				(font
@@ -33594,7 +33594,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 143.51 0)
 			(effects
 				(font
@@ -33660,7 +33660,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 176.53 0)
 			(effects
 				(font
@@ -33726,7 +33726,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 91.44 0)
 			(effects
 				(font
@@ -33792,7 +33792,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 130.81 0)
 			(effects
 				(font
@@ -33858,7 +33858,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 137.16 0)
 			(effects
 				(font
@@ -33924,7 +33924,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 58.42 0)
 			(effects
 				(font
@@ -33990,7 +33990,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 97.79 0)
 			(effects
 				(font
@@ -34056,7 +34056,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 50.8 0)
 			(effects
 				(font
@@ -34122,7 +34122,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 130.81 0)
 			(effects
 				(font
@@ -34188,7 +34188,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 64.77 0)
 			(effects
 				(font
@@ -34254,7 +34254,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 38.1 0)
 			(effects
 				(font
@@ -34320,7 +34320,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 170.18 0)
 			(effects
 				(font
@@ -34386,7 +34386,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 77.47 0)
 			(effects
 				(font
@@ -34452,7 +34452,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 149.86 0)
 			(effects
 				(font
@@ -34518,7 +34518,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 64.77 0)
 			(effects
 				(font
@@ -34584,7 +34584,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 170.18 0)
 			(effects
 				(font
@@ -34650,7 +34650,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 137.16 0)
 			(effects
 				(font
@@ -34716,7 +34716,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 64.77 0)
 			(effects
 				(font
@@ -34782,7 +34782,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 71.12 0)
 			(effects
 				(font
@@ -34848,7 +34848,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 104.14 0)
 			(effects
 				(font
@@ -34914,7 +34914,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 31.75 0)
 			(effects
 				(font
@@ -34980,7 +34980,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 64.77 0)
 			(effects
 				(font
@@ -35046,7 +35046,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 64.77 0)
 			(effects
 				(font
@@ -35112,7 +35112,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 25.4 0)
 			(effects
 				(font
@@ -35178,7 +35178,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 124.46 0)
 			(effects
 				(font
@@ -35244,7 +35244,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 77.47 0)
 			(effects
 				(font
@@ -35310,7 +35310,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 176.53 0)
 			(effects
 				(font
@@ -35376,7 +35376,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 130.81 0)
 			(effects
 				(font
@@ -35442,7 +35442,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 31.75 0)
 			(effects
 				(font
@@ -35508,7 +35508,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 149.86 0)
 			(effects
 				(font
@@ -35574,7 +35574,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 77.47 0)
 			(effects
 				(font
@@ -35640,7 +35640,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 149.86 0)
 			(effects
 				(font
@@ -35706,7 +35706,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 25.4 0)
 			(effects
 				(font
@@ -35772,7 +35772,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 143.51 0)
 			(effects
 				(font
@@ -35838,7 +35838,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 149.86 0)
 			(effects
 				(font
@@ -35904,7 +35904,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 176.53 0)
 			(effects
 				(font
@@ -35970,7 +35970,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 58.42 0)
 			(effects
 				(font
@@ -36036,7 +36036,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 170.18 0)
 			(effects
 				(font
@@ -36102,7 +36102,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 104.14 0)
 			(effects
 				(font
@@ -36168,7 +36168,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 97.79 0)
 			(effects
 				(font
@@ -36234,7 +36234,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 83.82 0)
 			(effects
 				(font
@@ -36300,7 +36300,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 149.86 0)
 			(effects
 				(font
@@ -36366,7 +36366,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 124.46 0)
 			(effects
 				(font
@@ -36432,7 +36432,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 104.14 0)
 			(effects
 				(font
@@ -36498,7 +36498,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 71.12 0)
 			(effects
 				(font
@@ -36564,7 +36564,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 83.82 0)
 			(effects
 				(font
@@ -36630,7 +36630,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 64.77 0)
 			(effects
 				(font
@@ -36696,7 +36696,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 91.44 0)
 			(effects
 				(font
@@ -36762,7 +36762,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 116.84 0)
 			(effects
 				(font
@@ -36828,7 +36828,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 116.84 0)
 			(effects
 				(font
@@ -36894,7 +36894,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 143.51 0)
 			(effects
 				(font
@@ -36960,7 +36960,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 176.53 0)
 			(effects
 				(font
@@ -37026,7 +37026,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 124.46 0)
 			(effects
 				(font
@@ -37092,7 +37092,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 124.46 0)
 			(effects
 				(font
@@ -37158,7 +37158,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 110.49 0)
 			(effects
 				(font
@@ -37224,7 +37224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 83.82 0)
 			(effects
 				(font
@@ -37290,7 +37290,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 50.8 0)
 			(effects
 				(font
@@ -37356,7 +37356,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 124.46 0)
 			(effects
 				(font
@@ -37422,7 +37422,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 97.79 0)
 			(effects
 				(font
@@ -37489,7 +37489,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 36.83 120.65 0)
 			(effects
 				(font
@@ -37558,7 +37558,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 124.46 0)
 			(effects
 				(font
@@ -37624,7 +37624,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 130.81 0)
 			(effects
 				(font
@@ -37690,7 +37690,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 44.45 0)
 			(effects
 				(font
@@ -37756,7 +37756,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 149.86 0)
 			(effects
 				(font
@@ -37822,7 +37822,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 110.49 0)
 			(effects
 				(font
@@ -37888,7 +37888,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 50.8 0)
 			(effects
 				(font
@@ -37954,7 +37954,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 97.79 0)
 			(effects
 				(font
@@ -38020,7 +38020,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 58.42 0)
 			(effects
 				(font
@@ -38086,7 +38086,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 116.84 0)
 			(effects
 				(font
@@ -38152,7 +38152,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 50.8 0)
 			(effects
 				(font
@@ -38218,7 +38218,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 91.44 0)
 			(effects
 				(font
@@ -38284,7 +38284,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 157.48 0)
 			(effects
 				(font
@@ -38350,7 +38350,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 58.42 0)
 			(effects
 				(font
@@ -38416,7 +38416,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 91.44 0)
 			(effects
 				(font
@@ -38482,7 +38482,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 38.1 0)
 			(effects
 				(font
@@ -38548,7 +38548,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 182.88 0)
 			(effects
 				(font
@@ -38614,7 +38614,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 170.18 0)
 			(effects
 				(font
@@ -38680,7 +38680,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 149.86 0)
 			(effects
 				(font
@@ -38746,7 +38746,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 77.47 0)
 			(effects
 				(font
@@ -38812,7 +38812,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 92.71 110.49 0)
 			(effects
 				(font
@@ -38878,7 +38878,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 163.83 0)
 			(effects
 				(font
@@ -38944,7 +38944,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 176.53 0)
 			(effects
 				(font
@@ -39010,7 +39010,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 71.12 0)
 			(effects
 				(font
@@ -39076,7 +39076,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 25.4 0)
 			(effects
 				(font
@@ -39142,7 +39142,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 143.51 0)
 			(effects
 				(font
@@ -39208,7 +39208,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 83.82 0)
 			(effects
 				(font
@@ -39274,7 +39274,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 44.45 0)
 			(effects
 				(font
@@ -39340,7 +39340,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 116.84 0)
 			(effects
 				(font
@@ -39406,7 +39406,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 100.33 137.16 0)
 			(effects
 				(font
@@ -39472,7 +39472,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 25.4 0)
 			(effects
 				(font
@@ -39539,7 +39539,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 36.83 31.75 0)
 			(effects
 				(font
@@ -39608,7 +39608,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 77.47 0)
 			(effects
 				(font
@@ -39674,7 +39674,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 83.82 0)
 			(effects
 				(font
@@ -39740,7 +39740,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 116.84 0)
 			(effects
 				(font
@@ -39806,7 +39806,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 31.75 0)
 			(effects
 				(font
@@ -39872,7 +39872,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 116.84 0)
 			(effects
 				(font
@@ -39938,7 +39938,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 163.83 0)
 			(effects
 				(font
@@ -40004,7 +40004,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 77.47 0)
 			(effects
 				(font
@@ -40070,7 +40070,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 182.88 0)
 			(effects
 				(font
@@ -40136,7 +40136,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 58.42 0)
 			(effects
 				(font
@@ -40202,7 +40202,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 83.82 0)
 			(effects
 				(font
@@ -40268,7 +40268,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 176.53 0)
 			(effects
 				(font
@@ -40334,7 +40334,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 170.18 0)
 			(effects
 				(font
@@ -40400,7 +40400,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 104.14 0)
 			(effects
 				(font
@@ -40466,7 +40466,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 31.75 0)
 			(effects
 				(font
@@ -40532,7 +40532,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 71.12 0)
 			(effects
 				(font
@@ -40598,7 +40598,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 64.77 0)
 			(effects
 				(font
@@ -40664,7 +40664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 83.82 0)
 			(effects
 				(font
@@ -40730,7 +40730,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 110.49 0)
 			(effects
 				(font
@@ -40796,7 +40796,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 149.86 0)
 			(effects
 				(font
@@ -40862,7 +40862,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 31.75 0)
 			(effects
 				(font
@@ -40928,7 +40928,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 106.68 71.12 0)
 			(effects
 				(font
@@ -40994,7 +40994,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 149.86 0)
 			(effects
 				(font
@@ -41060,7 +41060,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 38.1 0)
 			(effects
 				(font
@@ -41126,7 +41126,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 104.14 0)
 			(effects
 				(font
@@ -41192,7 +41192,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 143.51 0)
 			(effects
 				(font
@@ -41258,7 +41258,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 77.47 0)
 			(effects
 				(font
@@ -41324,7 +41324,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 157.48 0)
 			(effects
 				(font
@@ -41390,7 +41390,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 163.83 0)
 			(effects
 				(font
@@ -41456,7 +41456,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 91.44 110.49 0)
 			(effects
 				(font
@@ -41522,7 +41522,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 104.14 0)
 			(effects
 				(font
@@ -41589,7 +41589,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 33.02 0)
 			(effects
 				(font
@@ -41652,7 +41652,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 113.03 31.75 0)
 			(effects
 				(font
@@ -41718,7 +41718,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 50.8 0)
 			(effects
 				(font
@@ -41784,7 +41784,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 137.16 0)
 			(effects
 				(font
@@ -41850,7 +41850,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 71.12 0)
 			(effects
 				(font
@@ -41916,7 +41916,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 104.14 0)
 			(effects
 				(font
@@ -41982,7 +41982,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 176.53 0)
 			(effects
 				(font
@@ -42048,7 +42048,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 77.47 0)
 			(effects
 				(font
@@ -42114,7 +42114,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 116.84 0)
 			(effects
 				(font
@@ -42180,7 +42180,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 104.14 116.84 0)
 			(effects
 				(font
@@ -42246,7 +42246,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 38.1 0)
 			(effects
 				(font
@@ -42312,7 +42312,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 137.16 0)
 			(effects
 				(font
@@ -42378,7 +42378,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 182.88 0)
 			(effects
 				(font
@@ -42444,7 +42444,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 137.16 0)
 			(effects
 				(font
@@ -42510,7 +42510,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 130.81 0)
 			(effects
 				(font
@@ -42576,7 +42576,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 163.83 0)
 			(effects
 				(font
@@ -42642,7 +42642,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 163.83 0)
 			(effects
 				(font
@@ -42708,7 +42708,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 91.44 0)
 			(effects
 				(font
@@ -42774,7 +42774,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 137.16 0)
 			(effects
 				(font
@@ -42840,7 +42840,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 97.79 0)
 			(effects
 				(font
@@ -42906,7 +42906,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 182.88 0)
 			(effects
 				(font
@@ -42972,7 +42972,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 105.41 130.81 0)
 			(effects
 				(font
@@ -43038,7 +43038,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 157.48 0)
 			(effects
 				(font
@@ -43104,7 +43104,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 58.42 0)
 			(effects
 				(font
@@ -43170,7 +43170,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 97.79 0)
 			(effects
 				(font
@@ -43236,7 +43236,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 71.12 0)
 			(effects
 				(font
@@ -43302,7 +43302,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 109.22 97.79 0)
 			(effects
 				(font
@@ -43368,7 +43368,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 182.88 0)
 			(effects
 				(font
@@ -43434,7 +43434,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 31.75 0)
 			(effects
 				(font
@@ -43500,7 +43500,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 137.16 0)
 			(effects
 				(font
@@ -43566,7 +43566,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 170.18 0)
 			(effects
 				(font
@@ -43632,7 +43632,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 124.46 0)
 			(effects
 				(font
@@ -43698,7 +43698,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 121.92 143.51 0)
 			(effects
 				(font
@@ -43764,7 +43764,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 107.95 124.46 0)
 			(effects
 				(font
@@ -43831,7 +43831,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 36.83 69.85 0)
 			(effects
 				(font
@@ -43900,7 +43900,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 143.51 0)
 			(effects
 				(font
@@ -43966,7 +43966,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 157.48 0)
 			(effects
 				(font
@@ -44032,7 +44032,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 123.19 58.42 0)
 			(effects
 				(font
@@ -44098,7 +44098,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 90.17 163.83 0)
 			(effects
 				(font
@@ -44164,7 +44164,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 124.46 0)
 			(effects
 				(font
@@ -44230,7 +44230,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 111.76 38.1 0)
 			(effects
 				(font
@@ -44296,7 +44296,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 119.38 116.84 0)
 			(effects
 				(font
@@ -44362,7 +44362,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 96.52 104.14 0)
 			(effects
 				(font
@@ -44428,7 +44428,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 99.06 31.75 0)
 			(effects
 				(font
@@ -44494,7 +44494,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 101.6 110.49 0)
 			(effects
 				(font
@@ -44560,7 +44560,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 64.77 0)
 			(effects
 				(font
@@ -44626,7 +44626,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 88.9 157.48 0)
 			(effects
 				(font
@@ -44692,7 +44692,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 114.3 58.42 0)
 			(effects
 				(font
@@ -44758,7 +44758,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 176.53 0)
 			(effects
 				(font
@@ -44824,7 +44824,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 116.84 149.86 0)
 			(effects
 				(font
@@ -44890,7 +44890,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 115.57 170.18 0)
 			(effects
 				(font
@@ -44956,7 +44956,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 120.65 50.8 0)
 			(effects
 				(font
@@ -45022,7 +45022,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 93.98 31.75 0)
 			(effects
 				(font
@@ -45088,7 +45088,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 97.79 50.8 0)
 			(effects
 				(font
@@ -45154,7 +45154,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+		(property "Footprint" "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 			(at 124.46 38.1 0)
 			(effects
 				(font

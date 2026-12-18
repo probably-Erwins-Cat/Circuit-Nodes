@@ -32,6 +32,7 @@ This switch acts as a **low-side transistor driver**:
   - 1N4148 diode from Source → Gate clamps negative gate swings.  
   - 220 Ω series resistor slows transient injection into the gate.  
   - 100 kΩ pulldown to ground keeps the MOSFET off when control is floating.
+  - C1, a 47 nF gate–source capacitor, filters brief gate disturbances together with the series resistor and slows switching.
 
 - **Drain-Source clamp:**  
   - 24 V zener across Drain → Source absorbs spikes or wrong wiring stress.  
@@ -46,6 +47,7 @@ This combination allows the MOSFET to survive common wiring mistakes (e.g., swap
 | Q1      | Main N-MOSFET                    | NDT3055L (SOT-223)               |
 | R1      | Gate series resistor             | 220 Ω, 1206                      |
 | R2      | Gate pulldown                    | 100 kΩ, 1206                     |
+| C1      | Gate–source filter capacitor      | 47 nF, 1206                     |
 | D_GS_Z  | Gate positive zener              | 5.1 V, SOD-123                   |
 | D_GS_D  | Gate negative clamp              | 1N4148W, SOD-123                 |
 | D_DS_Z  | Drain-Source clamp (rugged)      | 24 V zener, SMA (1 W)            |

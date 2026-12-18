@@ -138,7 +138,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "EASYEDA2KICAD:SOD-123FL_L2.8-W1.8-LS3.8-RD"
+	(footprint "easyeda2kicad:SOD-123FL_L2.8-W1.8-LS3.8-RD"
 		(layer "F.Cu")
 		(uuid "063b1cea-0e20-4f90-bc85-be72154f0046")
 		(at 42.5 21.5)
@@ -403,7 +403,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "2288e628-16fc-42a9-a15c-55a135d3bb1e")
 		(at 48.5 48.5 -90)
@@ -513,7 +513,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:LED-SMD_L3.2-W2.8-LS5.9_GT-6028W-1023"
+	(footprint "easyeda2kicad:LED-SMD_L3.2-W2.8-LS5.9_GT-6028W-1023"
 		(layer "F.Cu")
 		(uuid "279944a2-0240-4f2d-b3a5-661c183ff9fc")
 		(at 37.5 32.5 90)
@@ -726,7 +726,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:LED-SMD_L3.2-W2.8-LS5.9_GT-6028W-1023"
+	(footprint "easyeda2kicad:LED-SMD_L3.2-W2.8-LS5.9_GT-6028W-1023"
 		(layer "F.Cu")
 		(uuid "3d2a4de6-3308-4639-99a1-01bc88113254")
 		(at 27.5 32.5 90)
@@ -939,7 +939,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+	(footprint "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 		(layer "F.Cu")
 		(uuid "535bfc54-1ed4-4307-8b66-f11e917421eb")
 		(at 47.0125 32.5)
@@ -1261,7 +1261,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "596a2653-49bf-47c9-af3c-2f7aeced7910")
 		(at 48.5 16.5 -90)
@@ -1371,7 +1371,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:SOD-123FL_L2.8-W1.8-LS3.8-RD"
+	(footprint "easyeda2kicad:SOD-123FL_L2.8-W1.8-LS3.8-RD"
 		(layer "F.Cu")
 		(uuid "6c86cab6-0fea-438a-a067-65e6b10ab417")
 		(at 23 42 45)
@@ -1636,7 +1636,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "816cc407-5a24-40a0-ace6-e7ab06c9b3d7")
 		(at 16.5 48.5 -90)
@@ -2040,7 +2040,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:SOD-123FL_L2.8-W1.8-LS3.8-RD"
+	(footprint "easyeda2kicad:SOD-123FL_L2.8-W1.8-LS3.8-RD"
 		(layer "F.Cu")
 		(uuid "b1b584d1-4787-41c9-a974-89cd24b7f79b")
 		(at 22.5 21.5 180)
@@ -2305,7 +2305,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+	(footprint "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 		(layer "F.Cu")
 		(uuid "b752a916-5f91-40e6-8d1a-32c07c9c14a1")
 		(at 17.9875 32.5 180)
@@ -2627,7 +2627,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "bca0e30f-ba88-4539-8cd8-f7917f842ad5")
 		(at 16.5 16.5 -90)
@@ -3151,7 +3151,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:SOD-123FL_L2.8-W1.8-LS3.8-RD"
+	(footprint "easyeda2kicad:SOD-123FL_L2.8-W1.8-LS3.8-RD"
 		(layer "F.Cu")
 		(uuid "ee059e80-4edf-43a6-a238-26a6cac1d912")
 		(at 42 42 135)

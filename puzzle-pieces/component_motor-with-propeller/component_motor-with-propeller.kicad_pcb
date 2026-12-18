@@ -134,7 +134,7 @@
 	(net 0 "")
 	(net 1 "Net-(J1-Pin_1)")
 	(net 2 "Net-(J2-Pin_1)")
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "1201173c-1908-4598-9654-891e5c7f74a0")
 		(at 57 17)
@@ -237,7 +237,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "2288e628-16fc-42a9-a15c-55a135d3bb1e")
 		(at 49 49 -90)
@@ -340,7 +340,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "32c2d854-f266-4ac4-85c6-74b32f424b27")
 		(at 33 18.5 90)
@@ -653,7 +653,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "596a2653-49bf-47c9-af3c-2f7aeced7910")
 		(at 49 17 -90)
@@ -756,7 +756,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magentic_Connector_1x02_P2.5mm_Horizontal"
+	(footprint "easyeda2kicad:Magentic_Connector_1x02_P2.5mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "6c819cb5-b9ac-44e3-94f8-b7eaca4ee058")
 		(at 33 47.5 -90)
@@ -1069,7 +1069,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "72d59f61-05a1-47d2-bcf3-52b5c06bed2e")
 		(at 89 17)
@@ -1172,7 +1172,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "7517c5db-e53e-41b7-b1a7-5bd78bcbeff4")
 		(at 89 49)
@@ -1275,7 +1275,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "816cc407-5a24-40a0-ace6-e7ab06c9b3d7")
 		(at 17 49 -90)
@@ -1378,7 +1378,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "bca0e30f-ba88-4539-8cd8-f7917f842ad5")
 		(at 17 17 -90)
@@ -1481,7 +1481,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "ced9cbdd-ddca-41ec-98f5-56048e0f91fb")
 		(at 57 49)
@@ -1584,7 +1584,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:motor-with-propeller"
+	(footprint "easyeda2kicad:motor-with-propeller"
 		(layer "B.Cu")
 		(uuid "cc261f8a-f2cc-408f-b537-0e130acffedf")
 		(at 93 33)

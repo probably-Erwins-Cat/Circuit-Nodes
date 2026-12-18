@@ -431,7 +431,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EASYEDA2KICAD:AO3401A_C5224202"
+		(symbol "easyeda2kicad:AO3401A_C5224202"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -451,7 +451,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EASYEDA2KICAD:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+			(property "Footprint" "easyeda2kicad:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
 				(at 0 -12.7 0)
 				(effects
 					(font
@@ -703,7 +703,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EASYEDA2KICAD:SMF6.0CA_C2836402"
+		(symbol "easyeda2kicad:SMF6.0CA_C2836402"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -723,7 +723,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EASYEDA2KICAD:SOD-123FL_L2.8-W1.8-LS3.7-BI"
+			(property "Footprint" "easyeda2kicad:SOD-123FL_L2.8-W1.8-LS3.7-BI"
 				(at 0 -7.62 0)
 				(effects
 					(font
@@ -1954,7 +1954,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 33.02 0)
 			(effects
 				(font
@@ -2018,7 +2018,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 15.24 0)
 			(effects
 				(font
@@ -2055,7 +2055,7 @@
 		)
 	)
 	(symbol
-		(lib_id "EASYEDA2KICAD:AO3401A_C5224202")
+		(lib_id "easyeda2kicad:AO3401A_C5224202")
 		(at 76.2 41.91 270)
 		(mirror x)
 		(unit 1)
@@ -2080,7 +2080,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+		(property "Footprint" "easyeda2kicad:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
 			(at 63.5 41.91 0)
 			(effects
 				(font
@@ -2241,7 +2241,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 137.16 81.28 0)
 			(effects
 				(font
@@ -2379,7 +2379,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 41.91 0)
 			(effects
 				(font
@@ -2442,7 +2442,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 50.8 40.64 0)
 			(effects
 				(font
@@ -2511,7 +2511,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+		(property "Footprint" "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 			(at 175.26 43.18 0)
 			(effects
 				(font
@@ -2554,7 +2554,7 @@
 		)
 	)
 	(symbol
-		(lib_id "EASYEDA2KICAD:SMF6.0CA_C2836402")
+		(lib_id "easyeda2kicad:SMF6.0CA_C2836402")
 		(at 101.6 53.34 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2581,7 +2581,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:SOD-123FL_L2.8-W1.8-LS3.7-BI"
+		(property "Footprint" "easyeda2kicad:SOD-123FL_L2.8-W1.8-LS3.7-BI"
 			(at 109.22 53.34 0)
 			(effects
 				(font
@@ -2818,7 +2818,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+		(property "Footprint" "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 			(at 15.24 24.13 0)
 			(effects
 				(font

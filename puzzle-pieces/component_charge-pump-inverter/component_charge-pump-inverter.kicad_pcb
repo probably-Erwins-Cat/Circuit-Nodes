@@ -136,7 +136,7 @@
 	(net 5 "Net-(J2-Pin_1)")
 	(net 6 "Net-(JP1-B)")
 	(net 7 "Net-(Q1-G)")
-	(footprint "EASYEDA2KICAD:SOD-123FL_L2.8-W1.8-LS3.7-BI"
+	(footprint "easyeda2kicad:SOD-123FL_L2.8-W1.8-LS3.7-BI"
 		(layer "F.Cu")
 		(uuid "023acbef-3aa3-477d-85ae-fcacffed9ce4")
 		(at 27.24 31 -90)
@@ -365,7 +365,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+	(footprint "easyeda2kicad:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
 		(layer "F.Cu")
 		(uuid "0b4ff4d3-ff05-4ad5-b895-cbf53ee351c7")
 		(at 26 36.5 180)
@@ -1435,7 +1435,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+	(footprint "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 		(layer "F.Cu")
 		(uuid "30cea588-560e-44ca-9b98-cc0e933ff12d")
 		(at 32.5 47 -90)
@@ -1750,7 +1750,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+	(footprint "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 		(layer "F.Cu")
 		(uuid "32bc1452-8fd8-48b2-b8d0-d328000a3e28")
 		(at 47 32.5)
@@ -2570,7 +2570,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+	(footprint "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 		(layer "F.Cu")
 		(uuid "b78d1a14-06da-4c56-9417-37dfab5db0d9")
 		(at 32.5 18 90)
@@ -3120,7 +3120,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "B.Cu")
 		(uuid "10e0648a-414d-409e-ae25-e230b71484b5")
 		(at 48.5125 16.5 180)
@@ -3228,7 +3228,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "B.Cu")
 		(uuid "a1ab2b96-b275-4f7b-ac12-b6931096344c")
 		(at 16.5125 48.5 180)
@@ -3336,7 +3336,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "B.Cu")
 		(uuid "ebece17b-a8c9-4220-abf9-b03c5a5256b0")
 		(at 16.5125 16.5 180)
@@ -3444,7 +3444,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "B.Cu")
 		(uuid "ed22bb1f-6996-4493-9ba5-a99d15359575")
 		(at 48.5125 48.5 180)

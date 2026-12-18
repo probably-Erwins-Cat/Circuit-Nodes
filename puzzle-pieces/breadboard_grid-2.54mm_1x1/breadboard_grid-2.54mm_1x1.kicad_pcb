@@ -257,7 +257,7 @@
 	(net 126 "Net-(J4-Pin_1)")
 	(net 127 "Net-(J10-Pin_1)")
 	(net 128 "Net-(J139-Pin_1)")
-	(footprint "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+	(footprint "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 		(layer "F.Cu")
 		(uuid "0589ebe1-fb7a-4726-9581-5876bdc2afd2")
 		(at 32.5125 18 90)
@@ -550,7 +550,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "2288e628-16fc-42a9-a15c-55a135d3bb1e")
 		(at 48.5125 48.5 -90)
@@ -653,7 +653,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+	(footprint "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 		(layer "F.Cu")
 		(uuid "30cea588-560e-44ca-9b98-cc0e933ff12d")
 		(at 47.0125 32.5)
@@ -946,7 +946,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "596a2653-49bf-47c9-af3c-2f7aeced7910")
 		(at 48.5125 16.5 -90)
@@ -1049,7 +1049,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "816cc407-5a24-40a0-ace6-e7ab06c9b3d7")
 		(at 16.5125 48.5 -90)
@@ -1152,7 +1152,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+	(footprint "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 		(layer "F.Cu")
 		(uuid "b752a916-5f91-40e6-8d1a-32c07c9c14a1")
 		(at 18 32.5 180)
@@ -1445,7 +1445,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:MountingHole_3.0mm_M3_tight"
+	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
 		(layer "F.Cu")
 		(uuid "bca0e30f-ba88-4539-8cd8-f7917f842ad5")
 		(at 16.5125 16.5 -90)
@@ -1548,7 +1548,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
+	(footprint "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 		(layer "F.Cu")
 		(uuid "cedb94b9-acb7-4ba9-9af0-39a8cbc28d3a")
 		(at 32.5125 47 -90)
@@ -1841,7 +1841,7 @@
 			)
 		)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "0609ad75-94ce-470f-afeb-5ca65fa6b4b3")
 		(at 38.8625 43.93 180)
@@ -1942,7 +1942,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "092d067e-bc57-40ed-a51d-ab16e2035410")
 		(at 28.7025 31.23 180)
@@ -2043,7 +2043,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "0a4101ca-99f6-43de-ad3e-cb7ddacfcfed")
 		(at 21.0825 21.07 180)
@@ -2144,7 +2144,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "0e4676b2-ea36-4825-8436-9e9f3d7a96ed")
 		(at 28.7025 21.07 180)
@@ -2245,7 +2245,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "155b0b6f-b738-45db-bbc8-ee0359b24f4e")
 		(at 43.9425 38.85 180)
@@ -2346,7 +2346,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "1aa52010-677d-4ee8-99df-3a54a24d1904")
 		(at 23.6225 38.85 180)
@@ -2447,7 +2447,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "1ad9bf60-16ba-448c-9674-337dfb98838e")
 		(at 36.3225 46.47 180)
@@ -2548,7 +2548,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "1c455f84-a53c-4eef-9eba-b029ced8740b")
 		(at 31.2425 26.15 180)
@@ -2649,7 +2649,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "1e7e6f05-f7c5-43bb-b065-19032550657c")
 		(at 36.3225 21.07 180)
@@ -2750,7 +2750,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "1e829737-a013-4b5a-a90b-90ea4bb72602")
 		(at 38.8625 36.31 180)
@@ -2851,7 +2851,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "1ecb3ec2-13d2-49bf-9513-ffe1dcde3df0")
 		(at 43.9425 23.61 180)
@@ -2952,7 +2952,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "2021e208-4a73-4d06-be72-7141d944a4ac")
 		(at 41.4025 23.61 180)
@@ -3053,7 +3053,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "20791a75-82e7-4001-99e9-c4b9870641ea")
 		(at 38.8625 23.61 180)
@@ -3154,7 +3154,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "23f9e503-1baa-4491-b6ac-a18211e8dd26")
 		(at 18.5425 28.69 180)
@@ -3255,7 +3255,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "24ed8830-a21f-40df-b0c0-ab19c42008bc")
 		(at 26.1625 21.07 180)
@@ -3356,7 +3356,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "2527100b-dcd6-46e4-b67b-b069141c2e32")
 		(at 21.0825 41.39 180)
@@ -3457,7 +3457,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "276ac475-bfde-4e34-a8e4-2896e443b382")
 		(at 36.3225 23.61 180)
@@ -3558,7 +3558,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "2ab27fc9-908d-45e8-8b24-039510481b7d")
 		(at 46.4825 23.61 180)
@@ -3659,7 +3659,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "2ad390dd-91c9-44a9-91ba-2bbc8c96aae8")
 		(at 33.7825 41.39 180)
@@ -3760,7 +3760,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "2ea51260-432a-45bc-9d53-09d6189b2c56")
 		(at 38.8625 33.77 180)
@@ -3861,7 +3861,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "2eb628d0-f1ed-4b70-b7a1-39adb527761b")
 		(at 38.8625 18.53 180)
@@ -3962,7 +3962,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "2ed1f82b-a652-4213-98e4-4d43885cef40")
 		(at 23.6225 43.93 180)
@@ -4063,7 +4063,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "320e68d4-b734-4561-b4bc-17ebce992ef9")
 		(at 36.3225 28.69 180)
@@ -4164,7 +4164,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "35d5a14d-d67e-43e3-bd48-82746cad99ed")
 		(at 31.2425 33.77 180)
@@ -4265,7 +4265,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "38a5593f-6cff-4ba6-9ab7-8978f7ec703e")
 		(at 23.6225 28.69 180)
@@ -4366,7 +4366,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "39574bf2-12f6-496f-882f-cf216801bdc0")
 		(at 21.0825 43.93 180)
@@ -4467,7 +4467,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "39f70fcb-d657-4744-9ff8-2174e4832cc5")
 		(at 28.7025 28.69 180)
@@ -4568,7 +4568,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "42dfe9b7-7596-43c4-9399-c9445d3524bd")
 		(at 43.9425 43.93 180)
@@ -4669,7 +4669,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "44ba31bf-96cd-47f0-bc55-977b4d93b7a0")
 		(at 36.3225 26.15 180)
@@ -4770,7 +4770,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "49d418c6-9cca-4b50-82f7-88c370dcf41f")
 		(at 41.4025 36.31 180)
@@ -4871,7 +4871,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "4b8ecfc6-b365-4b37-bfdf-b0e316ebb86f")
 		(at 46.4825 38.85 180)
@@ -4972,7 +4972,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "4c0e6f72-27ca-47bf-87c5-77809dd2b061")
 		(at 18.5425 21.07 180)
@@ -5073,7 +5073,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "4c2448f6-750d-4696-bf91-a4a7dfbe82c4")
 		(at 31.2425 31.23 180)
@@ -5174,7 +5174,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "4d3ac2d4-563c-46be-9c6f-69b695dbe84a")
 		(at 26.1625 33.77 180)
@@ -5275,7 +5275,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "4e804848-9178-4002-9050-f50ff95f70f6")
 		(at 26.1625 23.61 180)
@@ -5376,7 +5376,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "4fbf10ce-6b8e-4852-92ac-5dbe92874f0e")
 		(at 31.2425 43.93 180)
@@ -5477,7 +5477,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "4ff09fbf-9e4c-428a-9627-d50ffd17028b")
 		(at 31.2425 38.85 180)
@@ -5578,7 +5578,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "50c4ab4b-e261-4c56-9c3c-90648e307d8f")
 		(at 23.6225 46.47 180)
@@ -5679,7 +5679,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "51810e08-2356-47f9-992a-a156a3eda4f8")
 		(at 38.8625 46.47 180)
@@ -5780,7 +5780,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "55272566-0adb-4b3c-94fd-f90283d947d5")
 		(at 28.7025 23.61 180)
@@ -5881,7 +5881,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "57ba8779-a9d9-4bab-b14d-3cd9adc990fb")
 		(at 21.0825 18.53 180)
@@ -5982,7 +5982,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "596a8c80-9fb5-4412-b337-01395dd14eab")
 		(at 41.4025 18.53 180)
@@ -6083,7 +6083,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "5a6a0b38-1d4b-4ecd-9736-ab663b7828af")
 		(at 41.4025 28.69 180)
@@ -6184,7 +6184,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "5bfa52b4-22bd-441a-81bb-fd539737672c")
 		(at 21.0825 46.47 180)
@@ -6285,7 +6285,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "5dc49686-14d0-4d11-a206-1bc2bc20daeb")
 		(at 26.1625 46.47 180)
@@ -6386,7 +6386,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "5ddd222b-3c8c-4940-ad8f-eddce7959d0b")
 		(at 21.0825 36.31 180)
@@ -6487,7 +6487,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "600a1ed0-417b-45d7-a587-998c53e2bad2")
 		(at 18.5425 26.15 180)
@@ -6588,7 +6588,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "63dcd75e-fc33-44ff-bdf4-9f68b5e512e6")
 		(at 43.9425 33.77 180)
@@ -6689,7 +6689,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "654e1ac1-bb9a-4dc0-a4c6-7b321dd440a2")
 		(at 26.1625 26.15 180)
@@ -6790,7 +6790,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "65758856-976a-4ee5-b443-b3e5befc554d")
 		(at 36.3225 41.39 180)
@@ -6891,7 +6891,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "67c604a1-3d67-45dc-acd5-e9a277507062")
 		(at 26.1625 36.31 180)
@@ -6992,7 +6992,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "6c709483-1f5c-424b-b5a4-ac91a6995d22")
 		(at 21.0825 23.61 180)
@@ -7093,7 +7093,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "6c92c05f-80d7-4bb7-84da-6e8af32fa5c5")
 		(at 23.6225 36.31 180)
@@ -7194,7 +7194,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "6d96a061-671c-46e8-b76c-a85bc7251bde")
 		(at 18.5425 36.31 180)
@@ -7295,7 +7295,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "6e1fa525-f30f-4713-b577-21412a2c3dcd")
 		(at 21.0825 26.15 180)
@@ -7396,7 +7396,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "74cdc0b3-6fd3-48c5-9ee7-2c2580691dfe")
 		(at 43.9425 46.47 180)
@@ -7497,7 +7497,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "74ff255c-eb1c-469c-ada1-12a98a2535b5")
 		(at 33.7825 21.07 180)
@@ -7598,7 +7598,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "778e4d19-99a7-41aa-92fc-e0f116fa6d55")
 		(at 26.1625 28.69 180)
@@ -7699,7 +7699,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "77ac102d-4506-4f8d-8158-54a62abe8e51")
 		(at 38.8625 26.15 180)
@@ -7800,7 +7800,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "795c4f41-c29e-458d-8fb7-f5c5c839187b")
 		(at 46.4825 26.15 180)
@@ -7901,7 +7901,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "7a2a7204-d9d1-417d-a8a5-3642c67c8897")
 		(at 26.1625 31.23 180)
@@ -8002,7 +8002,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "7dbc9b7f-9b6e-40eb-bd79-7cf68e33387a")
 		(at 43.9425 21.07 180)
@@ -8103,7 +8103,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "812911b0-a4b4-4250-8c4d-2c495237e3a2")
 		(at 38.8625 21.07 180)
@@ -8204,7 +8204,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "812a65ea-909e-4682-9928-7fc95c4dbf9f")
 		(at 43.9425 28.69 180)
@@ -8305,7 +8305,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "81b945fb-b022-40a9-b38f-c06fcbe3a6a8")
 		(at 28.7025 33.77 180)
@@ -8406,7 +8406,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "83d4c296-ccc8-4b43-86f1-82c7920306e0")
 		(at 26.1625 43.93 180)
@@ -8507,7 +8507,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "86ac2401-8117-4656-8646-f7699ccce778")
 		(at 43.9425 18.53 180)
@@ -8608,7 +8608,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "8720ded5-56a1-4c1c-a1e5-70da8eabb1a0")
 		(at 41.4025 46.47 180)
@@ -8709,7 +8709,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "872f44d3-b5b7-4e12-972e-be7dfe5dc0e5")
 		(at 46.4825 36.31 180)
@@ -8810,7 +8810,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "88457e95-83d0-47bc-aff2-6db5175cb288")
 		(at 28.7025 38.85 180)
@@ -8911,7 +8911,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "891edc54-a9f0-487c-9c98-5b4b20dbfcd8")
 		(at 41.4025 43.93 180)
@@ -9012,7 +9012,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "898fd6fa-ac20-4632-ad91-75d3b51f2e70")
 		(at 33.7825 26.15 180)
@@ -9113,7 +9113,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "8a788ee5-9a56-48a0-84ab-4840a39e6ab5")
 		(at 21.0825 31.23 180)
@@ -9214,7 +9214,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "8c4f3302-0944-4189-8fb2-a9178edc3157")
 		(at 31.2425 21.07 180)
@@ -9315,7 +9315,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "8da3ce82-439b-4107-8354-31ca6d70b1fe")
 		(at 23.6225 18.53 180)
@@ -9416,7 +9416,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "8df948a2-d121-47a7-b005-fc6b400677c6")
 		(at 31.2425 36.31 180)
@@ -9517,7 +9517,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "92b30927-b7d3-4e65-ac79-6c94466e8746")
 		(at 33.7825 31.23 180)
@@ -9618,7 +9618,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "941e7f55-4898-4475-a11e-0580ece0c779")
 		(at 28.7025 26.15 180)
@@ -9719,7 +9719,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "959ff5ec-d1a5-4296-9768-cd43dd7e36a5")
 		(at 18.5425 43.93 180)
@@ -9820,7 +9820,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "9a261886-85fb-459a-bc7d-d1779840b61d")
 		(at 21.0825 28.69 180)
@@ -9921,7 +9921,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "9b9c0c89-f008-4f6f-b6af-da61b259ab18")
 		(at 41.4025 38.85 180)
@@ -10022,7 +10022,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "9fe0dd90-a390-4368-bf34-514dcd66d961")
 		(at 23.6225 21.07 180)
@@ -10123,7 +10123,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "a1c2460c-69d2-4785-8a82-f63c277b28fd")
 		(at 43.9425 41.39 180)
@@ -10224,7 +10224,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "a288160f-ec2b-4c36-b6ff-0704c0134c60")
 		(at 43.9425 26.15 180)
@@ -10325,7 +10325,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "a3e73e61-5ffd-477a-8617-6e4c0e364cc5")
 		(at 38.8625 31.23 180)
@@ -10426,7 +10426,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "a47a5bde-bb44-406e-b6cb-de346a27c3ed")
 		(at 23.6225 31.23 180)
@@ -10527,7 +10527,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "a5ea3c55-ec45-484c-ad56-7a0711ca9263")
 		(at 28.7025 18.53 180)
@@ -10628,7 +10628,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "a6299e00-036f-4464-82c2-6b1e315b1bf7")
 		(at 21.0825 38.85 180)
@@ -10729,7 +10729,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "a8aa2ead-485e-4540-a3fc-668a44165ecb")
 		(at 33.7825 36.31 180)
@@ -10830,7 +10830,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "a9b7a322-a518-402c-998c-e64731f65fb4")
 		(at 46.4825 43.93 180)
@@ -10931,7 +10931,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "a9c165b1-9215-4f7d-8290-532f58d24caa")
 		(at 23.6225 26.15 180)
@@ -11032,7 +11032,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "aa47f120-7bc4-4af7-a1df-9c72cf6608a5")
 		(at 18.5425 23.61 180)
@@ -11133,7 +11133,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "aac8a25b-1d3c-4c9a-bd1f-112debafebf7")
 		(at 41.4025 41.39 180)
@@ -11234,7 +11234,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "ad0a7ff6-2e21-4a19-b6c9-b9dd64726fd0")
 		(at 43.9425 31.23 180)
@@ -11335,7 +11335,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "af801392-243f-4fd6-bb69-385ab5159ab0")
 		(at 23.6225 33.77 180)
@@ -11436,7 +11436,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "b2bded05-d88c-4f38-8c10-20846890da37")
 		(at 18.5425 41.39 180)
@@ -11537,7 +11537,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "b8f8b7b3-46ef-48df-a632-9167ff4f8593")
 		(at 36.3225 31.23 180)
@@ -11638,7 +11638,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "bafb8911-c87f-42ef-9d42-f4cd356e7129")
 		(at 33.7825 23.61 180)
@@ -11739,7 +11739,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "bbf1c1ba-281c-475c-8786-9a1aed21cf5f")
 		(at 23.6225 23.61 180)
@@ -11840,7 +11840,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "bc424a40-20b9-4971-89ff-1d42db708e6d")
 		(at 28.7025 46.47 180)
@@ -11941,7 +11941,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "bca997e5-9b35-484d-a792-deeecd2cdaa2")
 		(at 26.1625 18.53 180)
@@ -12042,7 +12042,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "bdbfcd72-7c9d-4b2c-9430-a280d12ce27b")
 		(at 33.7825 33.77 180)
@@ -12143,7 +12143,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "be14524d-5f66-4924-ae11-dbe98c843a06")
 		(at 36.3225 38.85 180)
@@ -12244,7 +12244,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "c0e60be5-a176-467e-9ca9-f51899b0eae3")
 		(at 38.8625 38.85 180)
@@ -12345,7 +12345,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "c25dad2a-5a99-4913-b170-f65ea781f3df")
 		(at 41.4025 26.15 180)
@@ -12446,7 +12446,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "c41dd4bd-dded-4d51-a28e-68fe816f1351")
 		(at 31.2425 28.69 180)
@@ -12547,7 +12547,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "c643ce92-7d9f-4316-a31f-a7eb846e0230")
 		(at 41.4025 31.23 180)
@@ -12648,7 +12648,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "c76bc2f3-c63c-426e-8cfa-cda764be1e96")
 		(at 21.0825 33.77 180)
@@ -12749,7 +12749,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "c7869476-3e4c-49a4-8f25-55c4dcf58645")
 		(at 23.6225 41.39 180)
@@ -12850,7 +12850,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "c9290979-6fb0-4513-b4f7-439195df1471")
 		(at 41.4025 33.77 180)
@@ -12951,7 +12951,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "c96764a9-cca0-4c99-afb1-149812776849")
 		(at 36.3225 36.31 180)
@@ -13052,7 +13052,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "d1578405-4b2e-4cd4-8eb5-4bb8afd8befc")
 		(at 36.3225 33.77 180)
@@ -13153,7 +13153,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "d28812c0-4e76-4012-ac1e-d846b5d5d449")
 		(at 26.1625 38.85 180)
@@ -13254,7 +13254,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "d6b752e3-1f5c-4d77-aa75-3307d7f37314")
 		(at 38.8625 41.39 180)
@@ -13355,7 +13355,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "d985eb01-5ea3-4dd5-981f-0e4c98f70ca7")
 		(at 38.8625 28.69 180)
@@ -13456,7 +13456,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "dbd5aaa4-72e7-42f1-8395-ddb272cf4f96")
 		(at 28.7025 41.39 180)
@@ -13557,7 +13557,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "dcf268f3-7ce1-4179-94ba-ae8be0526f9a")
 		(at 33.7825 38.85 180)
@@ -13658,7 +13658,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "e3af9d54-7a46-4863-a146-3a7d7a0104d8")
 		(at 46.4825 28.69 180)
@@ -13759,7 +13759,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "e4560f5c-5269-4489-806e-ced01488db32")
 		(at 36.3225 18.53 180)
@@ -13860,7 +13860,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "e6ebb564-030d-4058-bf9e-dfd81f28bed7")
 		(at 46.4825 41.39 180)
@@ -13961,7 +13961,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "ebb1c5cd-727e-4d45-82b4-bd54235c49a6")
 		(at 36.3225 43.93 180)
@@ -14062,7 +14062,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "edce7416-6a45-4c38-9533-cb7dfef42bb7")
 		(at 31.2425 23.61 180)
@@ -14163,7 +14163,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "ee00f0e0-1367-46cb-a198-c5bb9fb975d0")
 		(at 46.4825 21.07 180)
@@ -14264,7 +14264,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "ee056866-35dc-4079-a337-a7309fa3ad33")
 		(at 28.7025 36.31 180)
@@ -14365,7 +14365,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "f103eb4c-fd68-4e5b-b9da-a831a6fa2725")
 		(at 28.7025 43.93 180)
@@ -14466,7 +14466,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "f20ed000-8999-44d2-b8b5-f7eccda94cb5")
 		(at 43.9425 36.31 180)
@@ -14567,7 +14567,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "f364c74b-ecdd-421c-9b92-ff8bae17d961")
 		(at 33.7825 28.69 180)
@@ -14668,7 +14668,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "f94472dc-b27b-4fd9-a956-10cf2da80f66")
 		(at 26.1625 41.39 180)
@@ -14769,7 +14769,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "f9f767e7-2484-4ec2-bcb5-ffee478f3be5")
 		(at 18.5425 38.85 180)
@@ -14870,7 +14870,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "fa88cb26-0ab1-462b-b02f-327208c58283")
 		(at 41.4025 21.07 180)
@@ -14971,7 +14971,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "faff8fd5-9915-4ac3-824d-ccdae6925aa2")
 		(at 31.2425 41.39 180)
@@ -15072,7 +15072,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "EASYEDA2KICAD:THTPad_for-2.54mm-breadboard"
+	(footprint "easyeda2kicad:THTPad_for-2.54mm-breadboard"
 		(layer "B.Cu")
 		(uuid "fed97ae6-edc7-42bc-b236-7f16397b70b3")
 		(at 33.7825 43.93 180)
