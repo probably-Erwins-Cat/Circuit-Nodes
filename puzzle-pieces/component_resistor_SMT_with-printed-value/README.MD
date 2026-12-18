@@ -1,19 +1,13 @@
+# Resistor (SMT, bottom-mounted)
 
-# Resistor (SMT) — printed value set
+Fit **one resistor per board** on the magnetic connector face. Choose the matching pads for 0805, 1206, 1210, 2010 or 2512. Check that the resistor is rated for the expected power dissipation (`P = I²R`).
 
-This set provides SMT resistor footprints with the resistance value printed on the silkscreen. It is convenient for classroom kits where students should quickly identify the mounted value without reading tiny SMD markings.
+<img src="component_resistor_SMT_with-printed-value_TOP.png" alt="Resistor symbol and printed value" width="360"> <img src="component_resistor_SMT_with-printed-value_BOTTOM.png" alt="Five alternative resistor footprints on the connector face" width="360">
 
-<img src="component_resistor_SMT_with-printed-value_TOP.png" alt="Resistor printed value top view" width="400"> <img src="component_resistor_SMT_with-printed-value_BOTTOM.png" alt="Resistor printed value bottom view" width="400">
+## Individual boards
 
-## Typical uses in circuits
-- The same as other resistors: current limiting, voltage division, and basic signal conditioning. The printed values simply make identification easier in teaching contexts.
+Choose the [production ZIP](production) that matches the resistor. For example, [4k7.zip](production/4k7.zip) prints 4.7 kΩ. For other values or measurement exercises, use [unlabelled.zip](production/unlabelled.zip).
 
-## Practical and safety notes
-- Power dissipation: calculate with
-	\[P = U \cdot I = I^2 \cdot R = \dfrac{U^2}{R}.\]
-	Check that the selected package and resistor power rating suit your experiment.
+## Complete E6 panel
 
-## E-series and kit guidance
-- Use E-series preferred values (E12/E24) to plan a compact kit. Keep a selection of common values such as 100 Ω, 330 Ω, 1 kΩ, 10 kΩ to support typical classroom activities.
-
-See Wikipedia for more on E-series: https://en.wikipedia.org/wiki/E_series_of_preferred_numbers
+Use [whole_panel.zip](E-6-series/production/whole_panel.zip) for one board per value from 100 Ω to 1 MΩ. The [panel project](E-6-series) contains all 25 boards.

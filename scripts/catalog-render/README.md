@@ -119,7 +119,7 @@ uses an illustrative low-profile socket from `assets/3dmodels` on the symbol
 face. Publish its image pair in the board folder's `precision/` subfolder.
 
 The current checkout has PCB sources for 25 puzzle-piece folders. The other
-26 folders, including the end-node and wire pieces, have images but no
+25 folders, including the end-node and wire pieces, have images but no
 `.kicad_pcb` source here. They cannot be regenerated until their PCB files
 and any external 3D model libraries are available. Existing published images
 are only replaced during an explicit migration, never by the missing-image

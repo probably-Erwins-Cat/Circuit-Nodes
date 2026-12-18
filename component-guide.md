@@ -95,15 +95,11 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_potentiometer_slider_THT/component_potentiometer_slider_THT_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_potentiometer_slider_THT/component_potentiometer_slider_THT_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_resistor_SMT">Resistor SMT</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_SMT/component_resistor_SMT_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_SMT/component_resistor_SMT_BOTTOM.png" width="210"/></td>
-    </tr>
-    <tr>
       <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_resistor_SMT_top-mount">Resistor SMT Top Mount</a></td>
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_SMT_top-mount/component_resistor_SMT_top-mount_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_SMT_top-mount/component_resistor_SMT_top-mount_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_resistor_SMT_with-printed-value">Resistor SMT With Printed Value</a></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_resistor_SMT_with-printed-value">Resistor SMT Bottom Mount</a></td>
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_SMT_with-printed-value/component_resistor_SMT_with-printed-value_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_SMT_with-printed-value/component_resistor_SMT_with-printed-value_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
