@@ -212,6 +212,24 @@
       "board_height_mm": 40
     },
     {
+      "name": "component_switch-micro-Normally-Closed_THT",
+      "board_file": "puzzle-pieces/component_switch-micro-Normally-Closed_THT/component_switch-micro-Normally-Closed_THT.kicad_pcb",
+      "board_width_mm": 40,
+      "board_height_mm": 40
+    },
+    {
+      "name": "component_switch-micro-Normally-Open_THT",
+      "board_file": "puzzle-pieces/component_switch-micro-Normally-Open_THT/component_switch-micro-Normally-Open_THT.kicad_pcb",
+      "board_width_mm": 40,
+      "board_height_mm": 40
+    },
+    {
+      "name": "component_switch-micro-SPDT_THT",
+      "board_file": "puzzle-pieces/component_switch-micro-SPDT_THT/component_switch-micro-SPDT_THT.kicad_pcb",
+      "board_width_mm": 40,
+      "board_height_mm": 40
+    },
+    {
       "name": "component_switch-tactile-Normally-Open_THT",
       "board_file": "puzzle-pieces/component_switch-tactile-Normally-Open_THT/component_switch-tactile-Normally-Open_THT.kicad_pcb",
       "board_width_mm": 40,

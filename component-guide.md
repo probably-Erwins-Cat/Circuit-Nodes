@@ -107,12 +107,16 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_THT_3W_with-printed-value/component_resistor_THT_3W_with-printed-value_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_resistor_THT_3W_with-printed-value/component_resistor_THT_3W_with-printed-value_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_switch-micro-Normally-Closed_THT">Switch Micro Normally Closed THT</a></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_switch-micro-Normally-Closed_THT">Microswitch Normally Closed (THT)</a></td>
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_switch-micro-Normally-Closed_THT/component_switch-micro-Normally-Closed_THT_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_switch-micro-Normally-Closed_THT/component_switch-micro-Normally-Closed_THT_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_switch-micro-Normally-Open_THT">Switch Micro Normally Open THT</a></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_switch-micro-Normally-Open_THT">Microswitch Normally Open (THT)</a></td>
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_switch-micro-Normally-Open_THT/component_switch-micro-Normally-Open_THT_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_switch-micro-Normally-Open_THT/component_switch-micro-Normally-Open_THT_BOTTOM.png" width="210"/></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_switch-micro-SPDT_THT">Momentary SPDT Microswitch (THT)</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/component_switch-micro-SPDT_THT/component_switch-micro-SPDT_THT_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_switch-micro-SPDT_THT/component_switch-micro-SPDT_THT_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_switch-On-OFF_THT">Switch ON OFF THT</a></td>
