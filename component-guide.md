@@ -123,7 +123,7 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_switch-On-OFF_THT/component_switch-On-OFF_THT_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_switch-On-OFF_THT/component_switch-On-OFF_THT_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_switch-On1-OFF-On2_THT">Switch On1 OFF On2 THT</a></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_switch-On1-OFF-On2_THT">ON-OFF-ON Toggle Switch (THT)</a></td>
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_switch-On1-OFF-On2_THT/component_switch-On1-OFF-On2_THT_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_switch-On1-OFF-On2_THT/component_switch-On1-OFF-On2_THT_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>

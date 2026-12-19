@@ -51,7 +51,8 @@ GitHub Actions trigger.
 
 The visible outputs are two PNGs per configured board, named `_TOP.png` and
 `_BOTTOM.png`. In `style.json`, `camera.sides` maps those catalog labels to
-KiCad's camera sides; the printed diagram face is currently `_TOP.png`.
+KiCad's camera sides. Set `symbol_on_front` to `true` for boards with the
+printed diagram on F.SilkS so it remains the `_TOP.png` view.
 Temporary board copies,
 transparent renders, and the isolated KiCad configuration live in `scripts/catalog-render/.work/`
 and are ignored by Git. The renderer does not modify the PCB source files or
@@ -118,8 +119,8 @@ For the two LED assemblies, render `component_LED_replacable` and
 uses an illustrative low-profile socket from `assets/3dmodels` on the symbol
 face. Publish its image pair in the board folder's `precision/` subfolder.
 
-The current checkout has PCB sources for 28 puzzle-piece folders. The other
-23 folders, including the end-node and wire pieces, have images but no
+The current checkout has PCB sources for 29 puzzle-piece folders. The other
+22 folders, including the end-node and wire pieces, have images but no
 `.kicad_pcb` source here. They cannot be regenerated until their PCB files
 and any external 3D model libraries are available. Existing published images
 are only replaced during an explicit migration, never by the missing-image

@@ -1,15 +1,13 @@
+# ON-OFF-ON toggle switch (THT)
 
-# Switch — On1 / Off / On2 (THT)
-
-A three-position switch (On1, Off, On2) useful for selecting between two circuits or disconnecting the circuit entirely. The footprint accommodates common larger switches suitable for heavier classroom loads.
+The bottom port is common. Move the lever to either side to select one of the two side ports. In the centre position, both paths are open.
 
 <img src="component_switch-On1-OFF-On2_THT_TOP.png" alt="On1-Off-On2 switch top view" width="400"> <img src="component_switch-On1-OFF-On2_THT_BOTTOM.png" alt="On1-Off-On2 switch bottom view" width="400">
 
-## Typical uses in circuits
-- Selecting between two outputs while providing an explicit off position for safe testing and measurement.
+## Classroom experiment
 
-## Didactical notes
-- Use this switch when teaching the effect of open circuits and for stepwise comparison between two configurations.
+Connect a different lamp to each side port and the supply to the common port. Complete both return paths. Ask students to predict which lamp will light in each position, then test all three.
 
-## Practical notes
-- Ensure the switch's mechanical and electrical ratings suit the intended classroom loads.
+## Assembly
+
+Fit a Yuen Fung ST-0-103-C03-N003-RS (LCSC C1788490) on the symbol face. The shared ST-0-102 footprint and model show the mounting arrangement. Use the **103** version for centre-off operation.

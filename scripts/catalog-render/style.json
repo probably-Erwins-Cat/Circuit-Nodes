@@ -230,6 +230,13 @@
       "board_height_mm": 40
     },
     {
+      "name": "component_switch-On1-OFF-On2_THT",
+      "board_file": "puzzle-pieces/component_switch-On1-OFF-On2_THT/component_switch-On1-OFF-On2_THT.kicad_pcb",
+      "board_width_mm": 40,
+      "board_height_mm": 40,
+      "symbol_on_front": true
+    },
+    {
       "name": "component_switch-tactile-Normally-Open_THT",
       "board_file": "puzzle-pieces/component_switch-tactile-Normally-Open_THT/component_switch-tactile-Normally-Open_THT.kicad_pcb",
       "board_width_mm": 40,

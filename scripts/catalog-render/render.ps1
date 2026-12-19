@@ -166,8 +166,9 @@ try {
         if ($width -le 0 -or $height -le 0) { throw "Invalid canvas dimensions for $name" }
         foreach ($face in $Faces) {
             $side = [string]$style.camera.sides.$face
+            if ($example.symbol_on_front) { $side = if ($face -eq 'TOP') { 'top' } else { 'bottom' } }
             if ($side -notin @('top', 'bottom')) { throw "Invalid KiCad side '$side' for $face" }
-            $faceRotation = if ($face -eq 'BOTTOM') { -$edgeRoll } else { $edgeRoll }
+            $faceRotation = if ($side -eq 'top') { -$edgeRoll } else { $edgeRoll }
             $boardRotation = [double]$example.board_rotation_degrees
             if ($face -eq 'BOTTOM') { $boardRotation += [double]$example.bottom_rotation_degrees }
             $rotation = '{0},{1},{2}' -f $xDegrees, $yDegrees, ($faceRotation + $boardRotation)
