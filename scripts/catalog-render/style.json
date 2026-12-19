@@ -149,6 +149,12 @@
       "bottom_rotation_degrees": 180
     },
     {
+      "name": "component_inductance_THT",
+      "board_file": "puzzle-pieces/component_inductance_THT/component_inductance_THT.kicad_pcb",
+      "board_width_mm": 40,
+      "board_height_mm": 40
+    },
+    {
       "name": "component_lamp-E10_screw-socket",
       "board_file": "puzzle-pieces/component_lamp-E10_screw-socket/component_lamp-E10_screw-socket.kicad_pcb",
       "board_width_mm": 40,

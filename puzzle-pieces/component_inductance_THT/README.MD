@@ -1,19 +1,15 @@
+# Inductor 100 mH (THT)
 
-# Inductance (THT)
+The coil stores energy in a magnetic field and opposes changes in current.
 
-An inductance (coil) stores energy in a magnetic field when current flows and produces a voltage opposing changes in current. In classroom demonstrations it is useful to show transient responses and the behaviour of RL or RLC circuits.
+<img src="component_inductance_THT_TOP.png" alt="Inductor top view" width="400"> <img src="component_inductance_THT_BOTTOM.png" alt="Inductor bottom view" width="400">
 
-<img src="component_inductance_THT_TOP.png" alt="Inductance top view" width="400"> <img src="component_inductance_THT_BOTTOM.png" alt="Inductance bottom view" width="400">
+## Assembly
 
-## Typical uses in circuits
-- Demonstrating inductive kick, RL time-constants, and filtering when paired with capacitors.
+Fit the XR XRNMJ1208DM-104MV0L6 (LCSC C53436114) upright on the symbol side. The leads are 9 mm apart. Either orientation works. Solder and trim the leads on the connector side.
 
-## School-level description
-- The basic relation is
-	\[U(t) = L \frac{\mathrm{d}I(t)}{\mathrm{d}t},\]
-	which you can describe qualitatively as: a sudden change in current creates a voltage across the coil that opposes that change.
+## Classroom experiment
 
-## Practical and safety notes
-- Inductors have current limits because of wire heating; do not exceed the rated current for the part.
-- Significant inductive effects (fast transients) often require oscilloscopes or fast measurement tools; for beginner labs choose larger inductances or slower changes so a multimeter can show average effects.
+Connect the coil, a 100 nF capacitor and a 100 Ω resistor in series. Sweep a low-amplitude sine wave through 1.6 kHz and measure the AC voltage across the resistor. It peaks near resonance. Try doubling the capacitance and observe how the peak shifts.
 
+The manufacturer specifies 100 mH at 1 kHz and 0.25 V. Inductance can change with DC current. Use a current-limiting resistor for DC experiments.

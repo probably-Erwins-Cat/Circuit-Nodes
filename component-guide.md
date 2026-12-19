@@ -55,7 +55,7 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_fuse-PolyFuse/component_fuse-PolyFuse_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_fuse-PolyFuse/component_fuse-PolyFuse_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_inductance_THT">Inductance THT</a></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/component_inductance_THT">Inductor 100 mH (THT)</a></td>
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_inductance_THT/component_inductance_THT_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_inductance_THT/component_inductance_THT_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>

@@ -1,13 +1,9 @@
 # Puzzle pieces without PCB sources
 
-These 20 immediate `puzzle-pieces` folders had `_TOP.png` and `_BOTTOM.png`
+These 19 immediate `puzzle-pieces` folders had `_TOP.png` and `_BOTTOM.png`
 images but no `.kicad_pcb` file during the October 2026 catalog migration. Their
 existing images were left unchanged. Add the matching PCB sources before asking
 the renderer to replace them.
-
-## Components (1)
-
-- `component_inductance_THT`
 
 ## End nodes (9)
 
