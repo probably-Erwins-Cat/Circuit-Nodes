@@ -44,6 +44,13 @@
   },
   "examples": [
     {
+      "board_file": "puzzle-pieces/component_AC_generator_triangle/component_AC_generator_triangle.kicad_pcb",
+      "board_width_mm": 80,
+      "name": "component_AC_generator_triangle",
+      "board_height_mm": 40,
+      "zoom_multiplier": 2.14
+    },
+    {
       "name": "component_transistor_bjt_npn_TO-92_replacable",
       "board_file": "puzzle-pieces/component_transistor_bjt_npn_TO-92_replacable/component_transistor_bjt_npn_TO-92_replacable.kicad_pcb",
       "board_width_mm": 40,
