@@ -54,8 +54,4 @@ Mount the rotary switch on the dial face and the other components on the undersi
 - **Polyfuses** (default) — 0805L001/36XR, 10 mA hold, 30 mA trip. The amplifier may limit current before a fuse trips.
 - **0 Ω jumpers** — bypass the polyfuses. Avoid short circuits with either option.
 
-## Before classroom use
 
-RC1 awaits bench verification. Check all nine settings, waveform symmetry, startup at 5 V and switching transients at 20 V.
-
-**Fabrication:** The [Gerber ZIP](production/component_AC_generator_triangle.zip) includes a SUM via with a 0.10 mm annular ring. Check this against the fabricator’s limits before ordering. The project minimum is 0.15 mm.

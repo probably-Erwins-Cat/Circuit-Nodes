@@ -44,6 +44,13 @@
   },
   "examples": [
     {
+      "board_file": "puzzle-pieces/component_AC_generator_square/component_AC_generator_square.kicad_pcb",
+      "board_width_mm": 80,
+      "name": "component_AC_generator_square",
+      "board_height_mm": 40,
+      "zoom_multiplier": 2.14
+    },
+    {
       "board_file": "puzzle-pieces/component_AC_generator_triangle/component_AC_generator_triangle.kicad_pcb",
       "board_width_mm": 80,
       "name": "component_AC_generator_triangle",
