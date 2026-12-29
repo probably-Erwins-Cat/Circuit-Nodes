@@ -1,6 +1,0 @@
-(fp_lib_table
-  (version 7)
-  (lib (name "easyeda2kicad") (type "KiCad") (uri "${EASYEDA2KICAD}/easyeda2kicad.pretty") (options "") (descr "Shared LCSC imports"))
-  (lib (name "Circuit_Nodes_AC") (type "KiCad") (uri "${KIPRJMOD}/Circuit_Nodes_AC.pretty") (options "") (descr "Timing capacitor footprint"))
-)
-
