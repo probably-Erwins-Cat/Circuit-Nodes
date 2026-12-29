@@ -34,17 +34,15 @@ Fit **R20 (3.3 kΩ) in both versions**. At RV1, install **either the trimmer or 
 |---|---|
 | ![Trimmer soldered to the three outer pads](component_AC_generator_triangle_E6-low-frequency_RV1-trimmer.png) | ![Two 0805 resistors on separate rows](component_AC_generator_triangle_E6-low-frequency_RV1-fixed.png) |
 
-The solder joints are illustrative. This footprint still needs a physical fit test.
+The solder joints are illustrative.
 
 All nine dial settings still work. The divider approximates a centered trimmer. C7 tolerance still affects the frequency.
 
 **Adjustable dial** — Fit the 1 kΩ trimmer on the three outer pads. Leave both inner pads free of solder.
 
-Set the dial to **1 Hz** and start with RV1 halfway through its travel. Adjust RV1 on the underside until **10 complete cycles take 10 seconds**. Check the two ends of the dial afterwards.
+Set the dial to **1 Hz** and start with RV1 halfway through its travel. Adjust RV1 on the underside until **10 complete cycles take 10 seconds**.
 
 RV1 changes the charging current for all nine positions while leaving the triangle switching thresholds fixed. At 1 Hz the calculated adjustment range is about **0.87–1.14 Hz** with nominal components. Calibration compensates for a common timing error such as C7 tolerance. Individual resistor errors remain.
-
-The frequency estimates have not been bench-tested.
 
 ## Assembly
 
@@ -71,7 +69,7 @@ The [KiCad schematic](component_AC_generator_triangle_E6-low-frequency.kicad_sch
 
 For R1–R20, use 0805 resistors rated for at least 125 mW, ±1% or better (R3 specified at ±0.5%).
 
-Mount the rotary switch on the dial face and the other components on the underside. Fit the knob ([STL](Knob_SRBQ490100.stl) or [STEP](Circuit_Nodes_AC.pretty/Knob_SRBQ490100.step)) and check that its pointer indicates 0.1 Hz at the 10-second period.
+Mount the rotary switch on the dial face and the other components on the underside. Fit the knob ([STL](Knob_SRBQ490100.stl) or [STEP](Circuit_Nodes_AC.pretty/Knob_SRBQ490100.step)) with the pointer aligned to 0.1 Hz at the 10-second period.
 
 **F1 and F2 — choose one option for both 0805 positions.**
 
