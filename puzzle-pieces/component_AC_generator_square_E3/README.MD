@@ -1,8 +1,8 @@
-# Square wave generator · Prototype A
+﻿# Square wave generator · E3 · Prototype A
 
 Use this node to watch a capacitor charge and discharge through a resistor. The output alternates between positive and negative voltage with a target duty cycle of 50%. Start at **0.1 Hz** to follow one complete cycle in about 10 seconds.
 
-![Dial face](component_AC_generator_square_TOP.png)
+![Dial face](component_AC_generator_square_E3_TOP.png)
 
 ## Classroom setup
 
@@ -30,9 +30,9 @@ At the same peak voltage, a symmetric square wave delivers **three times the ave
 
 ## Assembly
 
-![Component side](component_AC_generator_square_BOTTOM.png)
+![Component side](component_AC_generator_square_E3_BOTTOM.png)
 
-The [KiCad schematic](component_AC_generator_square.kicad_sch) gives recommended LCSC parts. For substitute resistors and capacitors, match the package, value and tolerance. Use equal or higher voltage ratings.
+The [KiCad schematic](component_AC_generator_square_E3.kicad_sch) gives recommended LCSC parts. For substitute resistors and capacitors, match the package, value and tolerance. Use equal or higher voltage ratings.
 
 | Position | Part |
 |---|---|
@@ -60,4 +60,4 @@ Mount the rotary switch on the dial face and the other components on the undersi
 
 Avoid shorts with either option. The fuse rating does not specify the generator’s continuous output current.
 
-[Manufacturing ZIP](production/component_AC_generator_square.zip)
+[Manufacturing ZIP](production/component_AC_generator_square_E3.zip)

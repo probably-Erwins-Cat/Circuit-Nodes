@@ -1,14 +1,14 @@
-﻿# Triangle wave generator · RC1
+﻿# Triangle wave generator · E6 low frequency · RC1
 
 Use this node to explore capacitor charging and phase shifts in RC circuits. Start at **0.1 Hz** to follow one complete cycle in about 10 seconds.
 
-![Dial face](component_AC_generator_triangle_TOP.png)
+![Dial face](component_AC_generator_triangle_E6-low-frequency_TOP.png)
 
 ## Classroom setup
 
 1. Connect **12 V DC** to the **+** and **−** ports on the left. The design targets 5–20 V DC. **Do not exceed 20 V.**
 2. Connect the experiment between **±V** (upper right, J3) and **COM** (lower right, J4).
-3. Select **0.1, 0.2, 0.5, 1, 2, 5, 10, 20 or 50 Hz**.
+3. Select **0.1, 0.15, 0.22, 0.33, 0.47, 0.68, 1, 1.5 or 2.2 Hz**.
 
 **COM is the local 0 V for the experiment.** At 12 V input it sits about 6 V above the input negative terminal. The outputs are not isolated. Keep both output ports separate from input negative and grounded oscilloscope clips. Use a differential probe across J3 and J4 to view the waveform.
 
@@ -24,17 +24,19 @@ Use this node to explore capacitor charging and phase shifts in RC circuits. Sta
 
 These are calculated values for a high-impedance load, assuming a 0.3 V diode drop and a gain of 1.82. Actual levels depend on the load and amplifier headroom.
 
+The dial shows nominal E6 frequencies. The 2.2 µF timing capacitor and resistor tolerances affect the actual period.
+
 ## Assembly
 
-![Component side](component_AC_generator_triangle_BOTTOM.png)
+![Component side](component_AC_generator_triangle_E6-low-frequency_BOTTOM.png)
 
-The [KiCad schematic](component_AC_generator_triangle.kicad_sch) gives recommended LCSC parts. For substitute resistors and capacitors, match the package, value and tolerance. Use equal or higher voltage ratings.
+The [KiCad schematic](component_AC_generator_triangle_E6-low-frequency.kicad_sch) gives recommended LCSC parts. For substitute resistors and capacitors, match the package, value and tolerance. Use equal or higher voltage ratings.
 
 | Position | Part |
 |---|---|
-| R1–R3 | 2.2 MΩ, 1.1 MΩ, 453 kΩ respectively |
-| R4–R6 | 220 kΩ, 113 kΩ, 45.3 kΩ respectively |
-| R7–R9 | 22.6 kΩ, 11.3 kΩ, 4.53 kΩ respectively |
+| R1–R3 | 2.2 MΩ, 1.5 MΩ, 1.02 MΩ respectively |
+| R4–R6 | 681 kΩ, 487 kΩ, 332 kΩ respectively |
+| R7–R9 | 226 kΩ, 150 kΩ, 102 kΩ respectively |
 | R10, R14, R15, R19 | 10 kΩ each |
 | R11, R18 | 20 kΩ and 8.2 kΩ respectively |
 | C2, C6 | 10 µF ceramic each, 50 V (1206) and 25 V (0805) respectively |

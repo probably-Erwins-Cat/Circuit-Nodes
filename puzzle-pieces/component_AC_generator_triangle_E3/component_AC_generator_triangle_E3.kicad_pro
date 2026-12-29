@@ -523,7 +523,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "component_AC_generator_square.kicad_pro",
+    "filename": "component_AC_generator_triangle_E3.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -678,8 +678,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "component_AC_generator_square.kicad_sch",
-        "name": "component_AC_generator_square",
+        "filename": "component_AC_generator_triangle_E3.kicad_sch",
+        "name": "component_AC_generator_triangle_E3",
         "uuid": "7bbe6534-eab8-5d12-acc8-9d09e2e55965"
       }
     ],
@@ -689,7 +689,7 @@
   "sheets": [
     [
       "7bbe6534-eab8-5d12-acc8-9d09e2e55965",
-      "component_AC_generator_square"
+      "component_AC_generator_triangle_E3"
     ]
   ],
   "text_variables": {},

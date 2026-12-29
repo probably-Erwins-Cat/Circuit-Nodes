@@ -44,16 +44,30 @@
   },
   "examples": [
     {
-      "board_file": "puzzle-pieces/component_AC_generator_square/component_AC_generator_square.kicad_pcb",
+      "board_file": "puzzle-pieces/component_AC_generator_square_E3/component_AC_generator_square_E3.kicad_pcb",
       "board_width_mm": 80,
-      "name": "component_AC_generator_square",
+      "name": "component_AC_generator_square_E3",
+      "board_height_mm": 40,
+      "zoom_multiplier": 2.14
+    },
+      {
+      "board_file": "puzzle-pieces/component_AC_generator_square_E6-low-frequency/component_AC_generator_square_E6-low-frequency.kicad_pcb",
+      "board_width_mm": 80,
+      "name": "component_AC_generator_square_E6-low-frequency",
       "board_height_mm": 40,
       "zoom_multiplier": 2.14
     },
     {
-      "board_file": "puzzle-pieces/component_AC_generator_triangle/component_AC_generator_triangle.kicad_pcb",
+      "board_file": "puzzle-pieces/component_AC_generator_triangle_E3/component_AC_generator_triangle_E3.kicad_pcb",
       "board_width_mm": 80,
-      "name": "component_AC_generator_triangle",
+      "name": "component_AC_generator_triangle_E3",
+      "board_height_mm": 40,
+      "zoom_multiplier": 2.14
+    },
+      {
+      "board_file": "puzzle-pieces/component_AC_generator_triangle_E6-low-frequency/component_AC_generator_triangle_E6-low-frequency.kicad_pcb",
+      "board_width_mm": 80,
+      "name": "component_AC_generator_triangle_E6-low-frequency",
       "board_height_mm": 40,
       "zoom_multiplier": 2.14
     },

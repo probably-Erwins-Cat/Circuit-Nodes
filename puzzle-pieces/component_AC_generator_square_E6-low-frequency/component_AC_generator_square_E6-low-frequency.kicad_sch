@@ -5,8 +5,8 @@
 	(uuid "7bbe6534-eab8-5d12-acc8-9d09e2e55965")
 	(paper "A3")
 	(title_block
-		(title "Triangle wave generator")
-		(rev "D")
+		(title "Square wave generator - E6, 0.1 to 2.2 Hz")
+		(rev "A")
 		(company "Circuit Nodes")
 	)
 	(lib_symbols
@@ -2065,7 +2065,7 @@
 		)
 		(uuid "0b8930ec-9161-5006-83f2-87b29af8ee9a")
 	)
-	(text "2 Hz"
+	(text "0.47 Hz"
 		(exclude_from_sim no)
 		(at 95.25 146.05 0)
 		(effects
@@ -2076,7 +2076,7 @@
 		)
 		(uuid "0d1e3664-a2f4-599e-9539-3ccf3d94f517")
 	)
-	(text "06   /   Buffered differential output"
+	(text "06   /   Square output (inverting, gain 0.91)"
 		(exclude_from_sim no)
 		(at 17.78 220.98 0)
 		(effects
@@ -2109,7 +2109,7 @@
 		)
 		(uuid "245d14dc-be4e-5bf6-b24f-b03211d850a3")
 	)
-	(text "1 Hz"
+	(text "0.33 Hz"
 		(exclude_from_sim no)
 		(at 162.56 149.86 0)
 		(effects
@@ -2142,7 +2142,7 @@
 		)
 		(uuid "303736ce-4957-5d5a-9c45-0ba1fbceb4c5")
 	)
-	(text "5 Hz"
+	(text "0.68 Hz"
 		(exclude_from_sim no)
 		(at 95.25 137.16 0)
 		(effects
@@ -2164,7 +2164,7 @@
 		)
 		(uuid "8482170b-b3f7-5006-b6c5-eaa8762306b7")
 	)
-	(text "0.5 Hz"
+	(text "0.22 Hz"
 		(exclude_from_sim no)
 		(at 162.56 139.7 0)
 		(effects
@@ -2208,7 +2208,7 @@
 		)
 		(uuid "d2f41adf-dd35-581e-ba68-fbf6c2a3db3d")
 	)
-	(text "0.2 Hz"
+	(text "0.15 Hz"
 		(exclude_from_sim no)
 		(at 162.56 129.54 0)
 		(effects
@@ -2241,7 +2241,7 @@
 		)
 		(uuid "f12bd5c0-cb3b-5f5e-a245-caa858e20077")
 	)
-	(text "R1–R9 select the ramp rate."
+	(text "R1–R9 (Hz): 0.1, 0.15, 0.22, 0.33, 0.47, 0.68, 1, 1.5, 2.2"
 		(exclude_from_sim no)
 		(at 231.14 102.87 0)
 		(effects
@@ -3786,7 +3786,7 @@
 		)
 		(uuid "dcb32dd9-5c82-54c7-b54e-c08832b87071")
 	)
-	(label "BUF"
+	(label "RAW"
 		(at 50.8 252.73 0)
 		(effects
 			(font
@@ -3836,7 +3836,7 @@
 		)
 		(uuid "e7025b07-f04f-46bd-8038-ef75a49ae430")
 	)
-	(label "TRI"
+	(label "BUF"
 		(at 59.69 242.57 0)
 		(effects
 			(font
@@ -3946,7 +3946,7 @@
 			)
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "H3")
 					(unit 1)
@@ -4024,7 +4024,7 @@
 			)
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "H4")
 					(unit 1)
@@ -4120,7 +4120,7 @@
 			(uuid "262571da-0056-5484-9c3e-b7744c943697")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "C7")
 					(unit 1)
@@ -4216,7 +4216,7 @@
 			(uuid "923fe2b5-6611-5e92-b819-927b36fa6f93")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "C6")
 					(unit 1)
@@ -4294,7 +4294,7 @@
 			)
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "H5")
 					(unit 1)
@@ -4390,7 +4390,7 @@
 			(uuid "b3b127ae-90d5-462f-8948-9cc5ab7c3916")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "C8")
 					(unit 1)
@@ -4420,7 +4420,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11.3k"
+		(property "Value" "150k"
 			(at 88.9 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4467,7 +4467,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Part" "C204166"
+		(property "LCSC Part" "C17470"
 			(at 88.9 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -4486,7 +4486,7 @@
 			(uuid "61ba3bba-c240-4b9c-81ed-5d6e50d32eb3")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R8")
 					(unit 1)
@@ -4582,7 +4582,7 @@
 			(uuid "28f023ab-7c14-5470-9520-2b28d7388be0")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "D1")
 					(unit 1)
@@ -4660,7 +4660,7 @@
 			)
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "H8")
 					(unit 1)
@@ -4690,7 +4690,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "8.2k"
+		(property "Value" "9.1k"
 			(at 91.44 255.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4737,7 +4737,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Part" "C17828"
+		(property "LCSC Part" "C17855"
 			(at 86.36 252.73 90)
 			(hide yes)
 			(show_name no)
@@ -4756,7 +4756,7 @@
 			(uuid "1851c81a-0bdf-4b08-b7cb-d942817ce580")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R18")
 					(unit 1)
@@ -4852,7 +4852,7 @@
 			(uuid "234e17fc-a1d3-5edb-a367-607021e2ed3f")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R11")
 					(unit 1)
@@ -4966,7 +4966,7 @@
 			(uuid "1335c367-0d46-40ec-8e82-57acf21b3e36")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "U2")
 					(unit 3)
@@ -5080,7 +5080,7 @@
 			(uuid "84095197-1ae8-4034-a0b1-0357239de213")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "U3")
 					(unit 1)
@@ -5164,7 +5164,7 @@
 			(uuid "8642b7ff-1819-5235-a95c-70526abd13cb")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "J3")
 					(unit 1)
@@ -5278,7 +5278,7 @@
 			(uuid "8e13659b-2f5a-4188-ab9a-750c5a15dd1a")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "U2")
 					(unit 1)
@@ -5308,7 +5308,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "polyfuse or 0Ω"
+		(property "Value" "20mA PTC or 0Ω"
 			(at 133.35 265.43 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5355,7 +5355,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Part" "C53405287"
+		(property "LCSC Part" "C53405288"
 			(at 133.35 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -5374,7 +5374,7 @@
 			(uuid "436e64bb-8560-4ee5-941b-ad06620bc4aa")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "F2")
 					(unit 1)
@@ -5404,7 +5404,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.53k"
+		(property "Value" "102k"
 			(at 88.9 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5451,7 +5451,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Part" "C17670"
+		(property "LCSC Part" "C137600"
 			(at 88.9 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -5470,7 +5470,7 @@
 			(uuid "a0f6b543-5fe0-4f3e-bc0a-c9d074aeee5d")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R9")
 					(unit 1)
@@ -5500,7 +5500,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.1M"
+		(property "Value" "1.5M"
 			(at 176.53 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5547,7 +5547,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Part" "C2933287"
+		(property "LCSC Part" "C26110"
 			(at 176.53 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -5566,7 +5566,7 @@
 			(uuid "4abe5ac4-1c99-5300-b934-580029d7e842")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R2")
 					(unit 1)
@@ -5650,7 +5650,7 @@
 			(uuid "1a5df633-0b99-531f-9f17-80f1849b1cd5")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "J4")
 					(unit 1)
@@ -5680,7 +5680,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220k"
+		(property "Value" "681k"
 			(at 176.53 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5727,7 +5727,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Part" "C17556"
+		(property "LCSC Part" "C3000736"
 			(at 176.53 153.67 90)
 			(hide yes)
 			(show_name no)
@@ -5746,7 +5746,7 @@
 			(uuid "70f9c36e-d0eb-526f-b355-1ed131ee2a1c")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R4")
 					(unit 1)
@@ -5824,7 +5824,7 @@
 			)
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "H7")
 					(unit 1)
@@ -5938,7 +5938,7 @@
 			(uuid "8afaa0e9-8600-40a7-80f6-a63833324ef5")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "U2")
 					(unit 2)
@@ -6023,7 +6023,7 @@
 			(uuid "4a6cdcd4-f175-5cf5-84ba-dd55e1bd4035")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "J1")
 					(unit 1)
@@ -6119,7 +6119,7 @@
 			(uuid "bb2a56b4-1226-5306-a8ed-700408c58a1d")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "C2")
 					(unit 1)
@@ -6215,7 +6215,7 @@
 			(uuid "7c71b19f-f485-53c0-8e8a-ba85f80b2d0b")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "C3")
 					(unit 1)
@@ -6311,7 +6311,7 @@
 			(uuid "81feb425-0f1e-57bb-95f5-676c08062b31")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R10")
 					(unit 1)
@@ -6407,7 +6407,7 @@
 			(uuid "80099189-6b21-57b4-9d18-9ad7e6b71c44")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R15")
 					(unit 1)
@@ -6481,7 +6481,7 @@
 			(uuid "b1472ffe-cb07-5d70-82a9-e15fecbd5a72")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "#FLG02")
 					(unit 1)
@@ -6559,7 +6559,7 @@
 			)
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "H6")
 					(unit 1)
@@ -6589,7 +6589,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "453k"
+		(property "Value" "1.02M"
 			(at 176.53 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6636,7 +6636,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Part" "C17702"
+		(property "LCSC Part" "C57821"
 			(at 176.53 143.51 90)
 			(hide yes)
 			(show_name no)
@@ -6655,7 +6655,7 @@
 			(uuid "b986dad7-323a-50e1-a868-4aa0037b817b")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R3")
 					(unit 1)
@@ -6740,7 +6740,7 @@
 			(uuid "40f6d267-7767-5fbb-9716-6204d05f9952")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "J2")
 					(unit 1)
@@ -6818,7 +6818,7 @@
 			)
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "H1")
 					(unit 1)
@@ -6914,7 +6914,7 @@
 			(uuid "beb9d7ed-ee96-5d46-9af2-f745b562de1e")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R1")
 					(unit 1)
@@ -7028,7 +7028,7 @@
 			(uuid "66cecee2-4459-4030-a4b8-c27dced73849")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "U3")
 					(unit 2)
@@ -7124,7 +7124,7 @@
 			(uuid "b2cb811d-2476-4490-abd7-ef824ee797b6")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R19")
 					(unit 1)
@@ -7154,7 +7154,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "113k"
+		(property "Value" "487k"
 			(at 88.9 147.32 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7201,7 +7201,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Part" "C17424"
+		(property "LCSC Part" "C54102375"
 			(at 88.9 149.86 90)
 			(hide yes)
 			(show_name no)
@@ -7220,7 +7220,7 @@
 			(uuid "0683b30e-bced-5f60-9805-88519d58e54e")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R5")
 					(unit 1)
@@ -7316,7 +7316,7 @@
 			(uuid "1e1c8695-0f11-56a7-aa6d-bc2797159255")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R14")
 					(unit 1)
@@ -7390,7 +7390,7 @@
 			(uuid "86434d4c-a68a-537d-9a9b-fcdbb2a6bc38")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "#FLG01")
 					(unit 1)
@@ -7504,7 +7504,7 @@
 			(uuid "cb112b91-f96a-44d0-b4a6-a4ed997b5579")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "U3")
 					(unit 3)
@@ -7534,7 +7534,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "polyfuse or 0Ω"
+		(property "Value" "20mA PTC or 0Ω"
 			(at 133.35 242.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7581,7 +7581,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Part" "C53405287"
+		(property "LCSC Part" "C53405288"
 			(at 133.35 245.11 90)
 			(hide yes)
 			(show_name no)
@@ -7600,7 +7600,7 @@
 			(uuid "91aff997-2f4b-4fd8-8f66-261c8e905922")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "F1")
 					(unit 1)
@@ -7744,7 +7744,7 @@
 			(uuid "c2d2fac6-9000-56c0-97de-b33ddc97585a")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "SW1")
 					(unit 1)
@@ -7774,7 +7774,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22.6k"
+		(property "Value" "226k"
 			(at 88.9 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7821,7 +7821,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Part" "C12825"
+		(property "LCSC Part" "C5121534"
 			(at 88.9 102.87 90)
 			(hide yes)
 			(show_name no)
@@ -7840,7 +7840,7 @@
 			(uuid "58002e4f-8c83-477f-a7ae-2f1f2959c064")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R7")
 					(unit 1)
@@ -7870,7 +7870,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "45.3k"
+		(property "Value" "332k"
 			(at 88.9 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7917,7 +7917,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC Part" "C2933446"
+		(property "LCSC Part" "C137544"
 			(at 88.9 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -7936,7 +7936,7 @@
 			(uuid "baa922ee-dd71-55c4-93d1-8607f92c2785")
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "R6")
 					(unit 1)
@@ -8014,7 +8014,7 @@
 			)
 		)
 		(instances
-			(project "component_AC_generator_triangle"
+			(project "component_AC_generator_square_E6-low-frequency"
 				(path "/7bbe6534-eab8-5d12-acc8-9d09e2e55965"
 					(reference "H2")
 					(unit 1)
