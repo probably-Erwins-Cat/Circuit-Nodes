@@ -6,7 +6,7 @@ the KiCad raytracer settings. Review renders go to the ignored
 `scripts/catalog-render/.work/batch-review/` directory.
 
 The standard background uses [pcb-background.svg](pcb-background.svg) tilted
-parallel to the board, blurred by 5 px and blended at 43% over `#506B5A`.
+parallel to the board, blurred by 7 px and blended at 43% over `#506B5A`.
 The prepared [PNG](pcb-background.png) includes a horizontally mirrored extension
 for 1×2 boards. Both 1×1 and 2×2 use a single unmirrored square crop.
 The renderer adds the board and logos after the blur.
