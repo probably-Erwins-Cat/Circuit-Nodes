@@ -183,8 +183,8 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-protection/end-node-double_plus-minus_with-protection_TOP.png" alt="DC supply with red and black sockets" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-protection/end-node-double_plus-minus_with-protection_BOTTOM.png" alt="DC supply end node with polyfuse" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-double_plus-minus_with-USB-PD">End Node Double Plus Minus With USB PD</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-USB-PD/end-node-double_plus-minus_with-USB-PD_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-USB-PD/end-node-double_plus-minus_with-USB-PD_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-double_plus-minus_with-USB-PD">USB-C PD Supply (5–20 V)</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-USB-PD/end-node-double_plus-minus_with-USB-PD_TOP.png" alt="DIP switch and output polarity" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-USB-PD/end-node-double_plus-minus_with-USB-PD_BOTTOM.png" alt="USB-C socket and controller" width="210"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-single_blank">End Node Single Blank</a></td>
