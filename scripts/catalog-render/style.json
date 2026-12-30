@@ -20,6 +20,7 @@
   "image": {
     "pixels_per_short_side": 1200,
     "background_hex": "#506B5A",
+    "background_file": "pcb-background.png",
     "output_directory": "scripts/catalog-render/.work/batch-review"
   },
   "board": {
@@ -38,9 +39,10 @@
     "enabled": true,
     "logo_file": "logo.png",
     "logo_width_px": 240,
-    "corner_padding_px": 22,
-    "badge_padding_px": 12,
-    "badge_color_hex": "#182D26"
+    "corner_padding_px": 12,
+    "kicad_footprint": "Symbol.pretty/KiCad-Logo2_5mm_SilkScreen.kicad_mod",
+    "kicad_width_px": 213,
+    "kicad_padding_px": 22
   },
   "examples": [
     {

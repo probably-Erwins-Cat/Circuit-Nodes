@@ -5,6 +5,12 @@ human-editable design brief; `render.ps1` applies it; `kicad-viewer.json` holds
 the KiCad raytracer settings. Review renders go to the ignored
 `scripts/catalog-render/.work/batch-review/` directory.
 
+The standard background uses [pcb-background.svg](pcb-background.svg) tilted
+parallel to the board, blurred by 5 px and blended at 43% over `#506B5A`.
+The prepared [PNG](pcb-background.png) includes a horizontally mirrored extension
+for 1×2 boards. Both 1×1 and 2×2 use a single unmirrored square crop.
+The renderer adds the board and logos after the blur.
+
 See [PALETTE.md](PALETTE.md) for the shared color language. The renderer overrides
 source mask, silkscreen, and dielectric colors in its temporary copy, including
 layers without explicit colors. Every board uses the same catalog palette.
@@ -73,13 +79,15 @@ All routine decisions are in `style.json`:
 | `camera.edge_level_degrees` | Rolls the image until the long PCB edges are nearly horizontal. |
 | `camera.zoom` | Fills more or less of the canvas. |
 | `image.pixels_per_short_side` | Pixel size of the short image edge. Both square boards use the same square canvas. |
-| `image.background_hex` | Background colour. |
+| `image.background_file` | Prepared PCB background relative to the renderer folder. |
+| `image.background_hex` | Solid colour used when the background file setting is omitted. |
 | `top_fade_model` | Optional model filename. Renders that part at 75% opacity in the top view. Keep the catalog camera angles fixed when parts obscure labels. |
 | `board.solder_mask_hex_rgba` | Board mask colour and opacity; the last two hex digits set opacity. |
 | `examples[].solder_mask_thickness_mm` | Optional render-only mask thickness for boards whose thick stackup mask obscures silkscreen. The MLCC board uses 0.01 mm. |
 | `lighting` | Fixed lighting strengths and side light elevation. |
-| `branding.enabled` | Shows or hides a small logo badge in the lower-left image corner. |
-| `branding.logo_file`, `logo_width_px`, `corner_padding_px` | Logo source, size, and placement. Replace the file path when a simpler logo is available. |
+| `branding.enabled` | Shows or hides both logos. |
+| `branding.logo_file`, `logo_width_px`, `corner_padding_px` | Use the transparent root logo at 240 px wide, inset 12 px from the left and bottom. |
+| `branding.kicad_footprint`, `kicad_width_px`, `kicad_padding_px` | Draw the white “Designed with KiCad” mark at 213 px wide, inset 22 px from the top and right. Install the KiCad Symbol footprint library alongside KiCad. |
 | `examples` | Input board files and physical sizes. |
 
 The current view is `left-bottom`, matching the original image direction.

@@ -9,8 +9,9 @@ references for the shared appearance. No previous chat is needed.
 | Solder mask, both faces | `board.solder_mask_hex_rgba` | `#000000B3` — black, approximately 70% opacity |
 | PCB substrate, all dielectric layers | `board.substrate_hex_rgba` | `#454950FF` — opaque dark gray |
 | Silkscreen, both faces | `board.silkscreen_hex_rgba` | `#FFFFFFFF` — opaque white |
-| Image background | `image.background_hex` | `#506B5A` — muted green |
-| Logo badge | `branding.badge_color_hex` | `#182D26` — dark green |
+| Image background | `image.background_file` | Tilted green PCB traces over muted green `#506B5A` |
+| Circuit Nodes | `branding.logo_file` | Original colors and transparency, directly on the background |
+| Designed with KiCad | `branding.kicad_footprint` | White, directly on the background |
 
 These are material/input colors, not sampled final pixel colors: lighting,
 copper under the translucent mask, and shadows affect the visible result.

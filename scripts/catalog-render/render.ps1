@@ -23,32 +23,32 @@ function Composite-Preview([string]$Source, [string]$Destination, $Style, [bool]
     $graphics.InterpolationMode = [Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
     try {
         $graphics.Clear([Drawing.ColorTranslator]::FromHtml($Style.image.background_hex))
-        $graphics.DrawImageUnscaled($render, 0, 0)
-        if ($WithBrand) {
-            $logo = [Drawing.Image]::FromFile($LogoPath)
+        if ($Style.image.background_file) {
+            $pattern = [Drawing.Image]::FromFile((Join-Path $PSScriptRoot $Style.image.background_file))
             try {
-                $corner = [int]$Style.branding.corner_padding_px
-                $padding = [int]$Style.branding.badge_padding_px
-                $logoWidth = [Math]::Min([int]$Style.branding.logo_width_px, ($render.Width - 2 * ($corner + $padding)))
-                $logoHeight = [int][Math]::Round($logo.Height * $logoWidth / $logo.Width)
-                $badgeWidth = $logoWidth + 2 * $padding
-                $badgeHeight = $logoHeight + 2 * $padding
-                $badgeX = $corner
-                $badgeY = $render.Height - $corner - $badgeHeight
-                $brush = [Drawing.SolidBrush]::new([Drawing.ColorTranslator]::FromHtml($Style.branding.badge_color_hex))
-                try { $graphics.FillRectangle($brush, $badgeX, $badgeY, $badgeWidth, $badgeHeight) }
-                finally { $brush.Dispose() }
-                $graphics.DrawImage($logo, ($badgeX + $padding), ($badgeY + $padding), $logoWidth, $logoHeight)
-            } finally { $logo.Dispose() }
+                # Anchor the crop at the left so square boards use only the original tile.
+                $scale = [Math]::Max($canvas.Width / $pattern.Width, $canvas.Height / $pattern.Height)
+                $graphics.DrawImage($pattern, 0, 0, [int][Math]::Ceiling($pattern.Width * $scale), [int][Math]::Ceiling($pattern.Height * $scale))
+            } finally {
+                $pattern.Dispose()
+            }
+        }
+        $graphics.DrawImageUnscaled($render, 0, 0)
+    } finally {
+        $graphics.Dispose()
+        $render.Dispose()
+    }
+    try {
+        if ($WithBrand) {
+            Add-CatalogBranding $canvas $Style.branding $LogoPath $footprintPath
         }
         $canvas.Save($Destination, [Drawing.Imaging.ImageFormat]::Png)
     } finally {
-        $graphics.Dispose()
         $canvas.Dispose()
-        $render.Dispose()
     }
 }
 
+. (Join-Path $PSScriptRoot 'branding.ps1')
 $repo = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 $style = Get-Content -LiteralPath $StyleFile -Raw | ConvertFrom-Json
 $kicadCli = Resolve-RepoPath $style.kicad.executable $repo
@@ -80,6 +80,10 @@ $configVersion = Join-Path $configHome '10.0'
 New-Item -ItemType Directory -Force -Path $configVersion | Out-Null
 Copy-Item -LiteralPath $viewerSettings -Destination (Join-Path $configVersion '3d_viewer.json') -Force
 $modelRoot = Join-Path (Split-Path (Split-Path $kicadCli -Parent) -Parent) 'share/kicad/3dmodels'
+if ($style.branding.enabled) {
+    $footprintPath = Join-Path (Split-Path $modelRoot -Parent) ('footprints/' + $style.branding.kicad_footprint)
+    if (!(Test-Path -LiteralPath $footprintPath)) { throw "KiCad logo missing: $footprintPath" }
+}
 $modelRoot = $modelRoot.Replace('\', '/')
 $lighting = $style.lighting
 $direction = [string]$style.camera.tilt_direction
@@ -142,6 +146,10 @@ try {
                 param($match)
                 $match.Groups[1].Value + $maskThickness + $match.Groups[2].Value
             })
+        }
+        if ($name -eq 'component_lamp-E10_screw-socket') {
+            # The E10 socket uses two bare solder holes, not loose wire models.
+            $board = $board -replace '(?ms)^\t\t\(model "[^"]*/SolderWire-4sqmm_1x01_D3mm_OD6mm\.step".*?^\t\t\)\r?\n', ''
         }
         foreach ($version in @(8, 9, 10)) {
             $board = $board.Replace('${KICAD' + $version + '_3DMODEL_DIR}', $modelRoot)
