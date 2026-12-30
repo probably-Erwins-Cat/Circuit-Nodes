@@ -1,5 +1,7 @@
-# Wire T-Crossing with Voltage Node
+# Wire T-Junction with Voltage Tap
 
-This puzzle piece is a T-shaped wire junction that allows connections in three directions (one along a line, one perpendicular) plus an M6-sized hole for a banana plug connector to measure voltage at that node. It's perfect when you need to branch off one connection while measuring the voltage at that branch point.
+The yellow 4 mm banana socket connects to all three branches. To measure the voltage at the junction, connect one voltmeter lead here and the other to the circuit’s reference point.
 
-<img src="wire-T-crossing_node-voltage_TOP.png" alt="Circuit Diagram" width="400"> <img src="wire-T-crossing_node-voltage_BOTTOM.png" alt="Circuit Diagram" width="400"> <img src="banana-jack-4mm-colored.png" alt="Circuit Diagram" height="300">
+<img src="wire-T-crossing_node-voltage_TOP.png" alt="T-junction with yellow 4 mm banana socket" width="400"> <img src="wire-T-crossing_node-voltage_BOTTOM.png" alt="Socket nut and three magnetic connectors" width="400">
+
+[Gerbers and drill files](production/wire-T-crossing_node-voltage.zip)

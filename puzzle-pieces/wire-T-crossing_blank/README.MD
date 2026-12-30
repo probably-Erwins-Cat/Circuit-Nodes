@@ -1,5 +1,7 @@
-# Wire T-Crossing
+# Wire T-Junction
 
-This puzzle piece is a T-shaped wire junction that allows connections in three directions: along one line and perpendicular to it. Use it whenever your circuit has a branch that splits off from a main wire run.
+Use this piece to add a branch to a straight wire. The dot shows where all three magnetic connectors join.
 
-<img src="wire-T-crossing_blank_TOP.png" alt="Circuit Diagram" width="400"> <img src="wire-T-crossing_blank_BOTTOM.png" alt="Circuit Diagram" width="400">
+<img src="wire-T-crossing_blank_TOP.png" alt="T-shaped wire with a dot at the junction" width="400"> <img src="wire-T-crossing_blank_BOTTOM.png" alt="Three magnetic connectors" width="400">
+
+[Gerbers and drill files](production/wire-T-crossing_blank.zip)

@@ -360,6 +360,19 @@
       "board_height_mm": 40
     },
     {
+      "name": "wire-T-crossing_node-voltage",
+      "banana_jacks": true,
+      "board_file": "puzzle-pieces/wire-T-crossing_node-voltage/wire-T-crossing_node-voltage.kicad_pcb",
+      "board_width_mm": 40,
+      "board_height_mm": 40
+    },
+    {
+      "name": "wire-T-crossing_blank",
+      "board_file": "puzzle-pieces/wire-T-crossing_blank/wire-T-crossing_blank.kicad_pcb",
+      "board_width_mm": 40,
+      "board_height_mm": 40
+    },
+    {
       "name": "wire-straight_node-voltage",
       "banana_jacks": true,
       "board_file": "puzzle-pieces/wire-straight_node-voltage/wire-straight_node-voltage.kicad_pcb",
