@@ -1,5 +1,7 @@
-# Minus End Node
+# Negative Single End Node
 
-This puzzle piece is a labeled connector for the negative pole (ground/GND) of a power supply. It features an M6-sized hole where a black banana plug terminal is typically screwed in, following the standard convention that the minus pole is associated with ground and black indicates the negative connection.
+Use the black 4 mm banana socket to connect the negative terminal of a DC supply to the magnetic connector.
 
-<img src="end-node-single_minus_TOP.png" alt="Circuit Diagram" width="400"> <img src="end-node-single_minus_BOTTOM.png" alt="Circuit Diagram" width="400"> <img src="banana-jack-4mm-colored.png" alt="Circuit Diagram" height="300">
+<img src="end-node-single_minus_TOP.png" alt="Black banana socket and minus sign" width="400"> <img src="end-node-single_minus_BOTTOM.png" alt="Socket nut and magnetic connector" width="400">
+
+[Gerbers and drill files](production/end-node-single_minus.zip)

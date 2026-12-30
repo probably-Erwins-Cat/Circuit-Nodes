@@ -195,8 +195,8 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_blank/end-node-single_blank_TOP.png" alt="Yellow 4 mm banana socket" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_blank/end-node-single_blank_BOTTOM.png" alt="Blank single end node underside" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-single_minus">End Node Single Minus</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_minus/end-node-single_minus_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_minus/end-node-single_minus_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-single_minus">Negative Single End Node</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_minus/end-node-single_minus_TOP.png" alt="Black 4 mm banana socket and minus sign" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_minus/end-node-single_minus_BOTTOM.png" alt="Negative single end node underside" width="210"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-single_plus">End Node Single Plus</a></td>
