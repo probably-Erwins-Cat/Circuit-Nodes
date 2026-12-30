@@ -1,5 +1,11 @@
 # Blank Double End Node
 
-This puzzle piece provides two unlabeled connectors that can each serve multiple functions in a circuit. It features M6-sized holes where banana plug terminals can be screwed in, offering flexibility for custom configurations.
+Each 4 mm banana socket connects to the magnetic connector on its side. The two sockets are electrically separate, with no assigned polarity or current direction.
 
-<img src="end-node-double_blank_TOP.png" alt="Circuit Diagram" width="400"> <img src="end-node-double_blank_BOTTOM.png" alt="Circuit Diagram" width="400"> <img src="banana-jack-4mm-colored.png" alt="Circuit Diagram" height="300">
+<img src="end-node-double_blank_TOP.png" alt="Unlabeled blue and green banana sockets" width="400"> <img src="end-node-double_blank_BOTTOM.png" alt="Terminal nuts and magnetic connectors" width="400">
+
+## Assembly
+
+Fit **blue at H6 (J1)** and **green at H5 (J5)** on the face with the white circles. Secure both nuts underneath.
+
+[Gerbers and drill files](production/end-node-double_blank.zip)

@@ -289,6 +289,14 @@
       "board_height_mm": 40
     },
     {
+      "name": "end-node-double_blank",
+      "banana_jacks": true,
+      "board_file": "puzzle-pieces/end-node-double_blank/end-node-double_blank.kicad_pcb",
+      "board_width_mm": 80,
+      "board_height_mm": 40,
+      "zoom_multiplier": 2.14
+    },
+    {
       "name": "end-node-double_current",
       "banana_jacks": true,
       "board_file": "puzzle-pieces/end-node-double_current/end-node-double_current.kicad_pcb",
