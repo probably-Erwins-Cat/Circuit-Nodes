@@ -199,16 +199,16 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_minus/end-node-single_minus_TOP.png" alt="Black 4 mm banana socket and minus sign" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_minus/end-node-single_minus_BOTTOM.png" alt="Negative single end node underside" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-single_plus">End Node Single Plus</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_plus/end-node-single_plus_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_plus/end-node-single_plus_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-single_plus">Positive Single End Node</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_plus/end-node-single_plus_TOP.png" alt="Red 4 mm banana socket and plus sign" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_plus/end-node-single_plus_BOTTOM.png" alt="Positive single end node underside" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-angle_blank">Wire Angle Blank</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-angle_blank/wire-angle_blank_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-angle_blank/wire-angle_blank_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-angle_blank">Right-Angle Wire</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-angle_blank/wire-angle_blank_TOP.png" alt="Right-angle wire symbol" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-angle_blank/wire-angle_blank_BOTTOM.png" alt="Two magnetic connectors on adjacent edges" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-angle_node-voltage">Wire Angle Node Voltage</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-angle_node-voltage/wire-angle_node-voltage_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-angle_node-voltage/wire-angle_node-voltage_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-angle_node-voltage">Right-Angle Wire with Voltage Tap</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-angle_node-voltage/wire-angle_node-voltage_TOP.png" alt="Right-angle wire with yellow 4 mm banana socket" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-angle_node-voltage/wire-angle_node-voltage_BOTTOM.png" alt="Socket nut and two magnetic connectors" width="210"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-bridge_blank">Wire Bridge Blank</a></td>

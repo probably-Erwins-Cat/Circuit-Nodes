@@ -1,5 +1,7 @@
-# Plus End Node
+# Positive Single End Node
 
-This puzzle piece is a labeled connector for the positive pole (supply voltage) of a power source. It features an M6-sized hole where a red banana plug terminal is typically screwed in, following the standard convention that the plus pole is associated with supply voltage and red indicates the positive connection.
+Use the red 4 mm banana socket to connect the positive terminal of a DC supply to the magnetic connector.
 
-<img src="end-node-single_plus_TOP.png" alt="Circuit Diagram" width="400"> <img src="end-node-single_plus_BOTTOM.png" alt="Circuit Diagram" width="400"> <img src="banana-jack-4mm-colored.png" alt="Circuit Diagram" height="300">
+<img src="end-node-single_plus_TOP.png" alt="Red banana socket and plus sign" width="400"> <img src="end-node-single_plus_BOTTOM.png" alt="Socket nut and magnetic connector" width="400">
+
+[Gerbers and drill files](production/end-node-single_plus.zip)

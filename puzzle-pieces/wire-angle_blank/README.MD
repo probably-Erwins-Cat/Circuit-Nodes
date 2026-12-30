@@ -1,11 +1,7 @@
-# Wire segment — angled (blank)
+# Right-Angle Wire
 
-A simple angled wire segment with no measurement node. Use it to connect puzzle pieces where a corner in the wiring is needed.
+Connect two neighboring sides to turn a wire path by 90°.
 
-<img src="wire-angle_blank_TOP.png" alt="Wire segment top view" width="400"> <img src="wire-angle_blank_BOTTOM.png" alt="Wire segment bottom view" width="400">
+<img src="wire-angle_blank_TOP.png" alt="Right-angle wire symbol" width="400"> <img src="wire-angle_blank_BOTTOM.png" alt="Two magnetic connectors on adjacent edges" width="400">
 
-## Typical uses in circuits
-- Routing connections where a change of direction is required.
-
-## Practical notes
-- This part provides a straightforward visual and mechanical connection; it does not include measurement terminals.
+[Gerbers and drill files](production/wire-angle_blank.zip)
