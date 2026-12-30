@@ -103,6 +103,13 @@ try {
         $name = $example.name
         $renderBoard = Join-Path $workDir "$name-render-only.kicad_pcb"
         $board = [IO.File]::ReadAllText($source)
+        # Hand-mounted banana jacks are excluded from assembly files but visible in previews.
+        if ($example.banana_jacks) {
+            $board = [regex]::Replace($board, '(?ms)^\t\(footprint "[^"]+:MountingHole_6mm_Node".*?^\t\)', [Text.RegularExpressions.MatchEvaluator]{
+                param($match)
+                $match.Value -replace '\(attr (through_hole )?exclude_from_pos_files exclude_from_bom\)', '(attr through_hole)'
+            })
+        }
         # J2 has mutually exclusive assemblies. Only change the preview copy.
         if ($example.led_precision_socket) {
             $smt = '${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CONN-SMD_HC-PM254-5.0H-2X3PS-02A.wrl'
