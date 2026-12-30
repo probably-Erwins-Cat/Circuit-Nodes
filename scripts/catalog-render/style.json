@@ -354,6 +354,12 @@
       "board_height_mm": 40
     },
     {
+      "name": "wire-bridge_blank",
+      "board_file": "puzzle-pieces/wire-bridge_blank/wire-bridge_blank.kicad_pcb",
+      "board_width_mm": 40,
+      "board_height_mm": 40
+    },
+    {
       "name": "end-node-double_current",
       "banana_jacks": true,
       "board_file": "puzzle-pieces/end-node-double_current/end-node-double_current.kicad_pcb",

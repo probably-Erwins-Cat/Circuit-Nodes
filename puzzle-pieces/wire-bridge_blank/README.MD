@@ -1,5 +1,7 @@
 # Wire Bridge
 
-This puzzle piece is a special wire segment that bridges across two perpendicular wire paths, connecting horizontal and vertical nodes without crossing diagonally. While most school circuits work fine in two dimensions, some advanced circuits—like full bridge rectifiers or complex multi-switch configurations—benefit from this three-dimensional routing capability. Although you could also build a bridge using two end nodes and a straight wire, having a dedicated bridge piece simplifies construction.
+Use the bridge to cross two wires without joining them. The left connector connects to the right, and the top connector connects to the bottom. The arc marks where one path crosses the other.
 
-<img src="wire-bridge_blank_TOP.png" alt="Circuit Diagram" width="400"> <img src="wire-bridge_blank_BOTTOM.png" alt="Circuit Diagram" width="400">
+<img src="wire-bridge_blank_TOP.png" alt="Wire bridge with two separate crossing paths" width="400"> <img src="wire-bridge_blank_BOTTOM.png" alt="Four magnetic connectors and crossover vias" width="400">
+
+[Gerbers and drill files](production/wire-bridge_blank.zip)

@@ -211,8 +211,8 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-angle_node-voltage/wire-angle_node-voltage_TOP.png" alt="Right-angle wire with yellow 4 mm banana socket" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-angle_node-voltage/wire-angle_node-voltage_BOTTOM.png" alt="Socket nut and two magnetic connectors" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-bridge_blank">Wire Bridge Blank</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-bridge_blank/wire-bridge_blank_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-bridge_blank/wire-bridge_blank_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-bridge_blank">Wire Bridge</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-bridge_blank/wire-bridge_blank_TOP.png" alt="Wire bridge with two separate crossing paths" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-bridge_blank/wire-bridge_blank_BOTTOM.png" alt="Four magnetic connectors and crossover vias" width="210"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-straight_blank">Wire Straight Blank</a></td>
