@@ -171,8 +171,8 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_blank/end-node-double_blank_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_blank/end-node-double_blank_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-double_current">End Node Double Current</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_current/end-node-double_current_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_current/end-node-double_current_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-double_current">Current Measurement (Ammeter)</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_current/end-node-double_current_TOP.png" alt="Ammeter connection from blue to green" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_current/end-node-double_current_BOTTOM.png" alt="Ammeter node underside" width="210"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-double_plus-minus">End Node Double Plus Minus</a></td>

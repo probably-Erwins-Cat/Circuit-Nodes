@@ -1,5 +1,13 @@
-# Current Measurement End Node (Ammeter Connector)
+# Current Measurement End Node
 
-This puzzle piece provides two connectors designed specifically for measuring current with an ammeter. Both terminals are labeled with arrow markers to indicate current direction. Since modern ammeters typically work equally well with current flowing in either direction, the polarity is more about teaching good practice and helping students follow the conventional current flow from positive (red terminal) to negative (black terminal).
+Insert this node in series with the circuit. The two sockets are separate. Connecting an ammeter between them completes the circuit.
 
-<img src="end-node-double_current_TOP.png" alt="Circuit Diagram" height="300"> <img src="end-node-double_current_BOTTOM.png" alt="Circuit Diagram" height="300"> <img src="banana-jack-4mm-colored.png" alt="Circuit Diagram" height="300">
+<img src="end-node-double_current_TOP.png" alt="Blue and green sockets with an arrow pointing from blue to green" width="400"> <img src="end-node-double_current_BOTTOM.png" alt="Terminal nuts and magnetic connectors" width="400">
+
+For conventional current in the direction of the arrow, connect the meter’s current input to **blue (H6)** and COM to **green (H5)**.
+
+## Assembly
+
+Fit the two 4 mm banana sockets on the marked face and secure the nuts underneath.
+
+[Gerbers and drill files](production/end-node-double_current.zip)
