@@ -191,8 +191,8 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-USB-PD_rotary/end-node-double_plus-minus_with-USB-PD_rotary_TOP.png" alt="Rotary dial and output polarity" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-USB-PD_rotary/end-node-double_plus-minus_with-USB-PD_rotary_BOTTOM.png" alt="USB-C socket and controller" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-single_blank">End Node Single Blank</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_blank/end-node-single_blank_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_blank/end-node-single_blank_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-single_blank">Blank Single End Node</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_blank/end-node-single_blank_TOP.png" alt="Yellow 4 mm banana socket" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-single_blank/end-node-single_blank_BOTTOM.png" alt="Blank single end node underside" width="210"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-single_minus">End Node Single Minus</a></td>
