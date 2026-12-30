@@ -1,9 +1,13 @@
-# DC Power Supply End Node with Protection
+# DC Supply End Node with Polyfuse
 
-This puzzle piece provides two connectors for a DC power source plus integrated polyfuse protection and an indicator LED. The positive connector is red and the negative is black. The polyfuse automatically increases resistance if too much current flows through the circuit, offering protection similar to a traditional fuse but with the advantage of being self-resetting—no replacement needed after the overcurrent condition is resolved.
+Connect an external DC supply to the 4 mm banana sockets. **Red is positive (+)** and **black is negative (−)**. A resettable polyfuse sits in the black return lead.
 
-<img src="end-node-double_plus-minus_with-protection_TOP.png" alt="Circuit Diagram" width="400"> <img src="end-node-double_plus-minus_with-protection_BOTTOM.png" alt="Circuit Diagram" width="400"> <img src="banana-jack-4mm-colored.png" alt="Circuit Diagram" height="300">
+<img src="end-node-double_plus-minus_with-protection_TOP.png" alt="Red positive and black negative sockets" width="400"> <img src="end-node-double_plus-minus_with-protection_BOTTOM.png" alt="Polyfuse and terminal nuts on the underside" width="400">
 
-## Polyfuse Protection
+## Assembly
 
-A polyfuse is a positive temperature coefficient (PTC) resistor that automatically increases resistance when current exceeds a threshold. Unlike traditional fuses, it doesn't require replacement—it resets when the overcurrent condition ends. The "hold current" is the maximum current it can safely carry indefinitely. The "trip current" is where it starts to increase resistance. For school circuits with small currents (a few milliamps), any polyfuse with a hold current of ~100mA or higher will work. Note that a polyfuse may not fully protect sensitive components (like unprotected diodes) since it allows some current to flow even when tripped—always use a current-limiting resistor with sensitive parts.
+Fit the red socket at H5 and the black socket at H6 on the marked face. Secure both nuts underneath.
+
+Solder **F1** on the underside. The recommended 1206L010/30WR is a 1206 polyfuse with a 100 mA hold current and a 250 mA trip current. The PCB has no indicator LED.
+
+[Gerbers and drill files](production/end-node-double_plus-minus_with-protection.zip)

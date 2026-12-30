@@ -163,8 +163,8 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/component_transistor_mosfet_n-channel_TO-92_replacable/component_transistor_mosfet_n-channel_TO-92_replacable_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/component_transistor_mosfet_n-channel_TO-92_replacable/component_transistor_mosfet_n-channel_TO-92_replacable_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-double_AC">End Node Double AC</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_AC/end-node-double_AC_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_AC/end-node-double_AC_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-double_AC">AC Source End Node</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_AC/end-node-double_AC_TOP.png" alt="AC source with blue and green banana sockets" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_AC/end-node-double_AC_BOTTOM.png" alt="AC source end node underside" width="210"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-double_blank">Blank Double End Node</a></td>
@@ -179,8 +179,8 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus/end-node-double_plus-minus_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus/end-node-double_plus-minus_BOTTOM.png" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-double_plus-minus_with-protection">End Node Double Plus Minus With Protection</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-protection/end-node-double_plus-minus_with-protection_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-protection/end-node-double_plus-minus_with-protection_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-double_plus-minus_with-protection">DC Supply End Node with Polyfuse</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-protection/end-node-double_plus-minus_with-protection_TOP.png" alt="DC supply with red and black sockets" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/end-node-double_plus-minus_with-protection/end-node-double_plus-minus_with-protection_BOTTOM.png" alt="DC supply end node with polyfuse" width="210"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/end-node-double_plus-minus_with-USB-PD">End Node Double Plus Minus With USB PD</a></td>
