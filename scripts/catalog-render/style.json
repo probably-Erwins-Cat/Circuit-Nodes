@@ -304,6 +304,14 @@
       "zoom_multiplier": 2.14
     },
     {
+      "name": "end-node-double_plus-minus_with-USB-PD_rotary",
+      "top_fade_model": "Knob_RS-05.step",
+      "board_file": "puzzle-pieces/end-node-double_plus-minus_with-USB-PD_rotary/end-node-double_plus-minus_with-USB-PD_rotary.kicad_pcb",
+      "board_width_mm": 80,
+      "board_height_mm": 40,
+      "zoom_multiplier": 2.14
+    },
+    {
       "name": "end-node-double_blank",
       "banana_jacks": true,
       "board_file": "puzzle-pieces/end-node-double_blank/end-node-double_blank.kicad_pcb",

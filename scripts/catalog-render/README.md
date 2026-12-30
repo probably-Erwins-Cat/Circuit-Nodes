@@ -74,6 +74,7 @@ All routine decisions are in `style.json`:
 | `camera.zoom` | Fills more or less of the canvas. |
 | `image.pixels_per_short_side` | Pixel size of the short image edge. Both square boards use the same square canvas. |
 | `image.background_hex` | Background colour. |
+| `top_fade_model` | Optional model filename. Renders that part at 75% opacity in the top view. Keep the catalog camera angles fixed when parts obscure labels. |
 | `board.solder_mask_hex_rgba` | Board mask colour and opacity; the last two hex digits set opacity. |
 | `examples[].solder_mask_thickness_mm` | Optional render-only mask thickness for boards whose thick stackup mask obscures silkscreen. The MLCC board uses 0.01 mm. |
 | `lighting` | Fixed lighting strengths and side light elevation. |

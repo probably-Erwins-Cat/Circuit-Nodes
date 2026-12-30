@@ -196,6 +196,36 @@ try {
             & $kicadCli @renderArgs | Out-Null
             if ($LASTEXITCODE -ne 0) { throw "KiCad render failed for $name $face (exit $LASTEXITCODE)" }
 
+            if ($face -eq 'TOP' -and $example.top_fade_model) {
+                # Blend identical camera passes to avoid glass-like refraction.
+                $pattern = '\(model "[^"]*/' + [regex]::Escape($example.top_fade_model) + '"'
+                $hidden = [regex]::Replace($board, $pattern, '$0 (hide yes)')
+                if ($hidden -eq $board) { throw "Missing fade model for $name" }
+                $under = Join-Path $workDir "$name-under.kicad_pcb"
+                [IO.File]::WriteAllText($under, $hidden, [Text.UTF8Encoding]::new($false))
+                $renderArgs[-1] = $under
+                $renderArgs[3] = Join-Path $workDir "$name-under.png"
+                & $kicadCli @renderArgs | Out-Null
+                if ($LASTEXITCODE) { throw "Underlay render failed for $name" }
+                $base = [Drawing.Bitmap]::new($renderArgs[3])
+                $overlay = [Drawing.Image]::FromFile($transparentPath)
+                $graphics = [Drawing.Graphics]::FromImage($base)
+                $attributes = [Drawing.Imaging.ImageAttributes]::new()
+                try {
+                    $matrix = [Drawing.Imaging.ColorMatrix]::new()
+                    $matrix.Matrix33 = 0.75
+                    $attributes.SetColorMatrix($matrix)
+                    $rect = [Drawing.Rectangle]::new(0, 0, $width, $height)
+                    $graphics.DrawImage($overlay, $rect, 0, 0, $width, $height, [Drawing.GraphicsUnit]::Pixel, $attributes)
+                    $transparentPath = Join-Path $workDir "$name-blended.png"
+                    $base.Save($transparentPath, [Drawing.Imaging.ImageFormat]::Png)
+                } finally {
+                    $attributes.Dispose()
+                    $graphics.Dispose()
+                    $overlay.Dispose()
+                    $base.Dispose()
+                }
+            }
             Composite-Preview $transparentPath $imagePath $style ([bool]$style.branding.enabled) $logoPath
             Write-Output $imagePath
         }
