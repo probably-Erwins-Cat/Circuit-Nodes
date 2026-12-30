@@ -1,5 +1,7 @@
-# Wire X-Crossing with Voltage Node
+# Wire X-Junction with Voltage Tap
 
-This puzzle piece is a wire junction that allows connections in four directions (two horizontal, two vertical) plus an M6-sized hole for a banana plug connector to measure voltage at that node. It's useful when you need to take a voltage measurement at a particular point in your circuit.
+The yellow 4 mm banana socket connects to all four branches. To measure the voltage at the junction, connect one voltmeter lead here and the other to the circuit’s reference point.
 
-<img src="wire-X-crossing_node-voltage_TOP.png" alt="Circuit Diagram" width="400"> <img src="wire-X-crossing_node-voltage_BOTTOM.png" alt="Circuit Diagram" width="400"> <img src="banana-jack-4mm-colored.png" alt="Circuit Diagram" height="300">
+<img src="wire-X-crossing_node-voltage_TOP.png" alt="X-junction with yellow 4 mm banana socket" width="400"> <img src="wire-X-crossing_node-voltage_BOTTOM.png" alt="Socket nut and four magnetic connectors" width="400">
+
+[Gerbers and drill files](production/wire-X-crossing_node-voltage.zip)

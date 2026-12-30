@@ -360,6 +360,25 @@
       "board_height_mm": 40
     },
     {
+      "name": "wire-X-crossing_node-voltage",
+      "banana_jacks": true,
+      "board_file": "puzzle-pieces/wire-X-crossing_node-voltage/wire-X-crossing_node-voltage.kicad_pcb",
+      "board_width_mm": 40,
+      "board_height_mm": 40
+    },
+    {
+      "name": "wire-X-crossing_blank",
+      "board_file": "puzzle-pieces/wire-X-crossing_blank/wire-X-crossing_blank.kicad_pcb",
+      "board_width_mm": 40,
+      "board_height_mm": 40
+    },
+    {
+      "name": "wire-two-angles_blank",
+      "board_file": "puzzle-pieces/wire-two-angles_blank/wire-two-angles_blank.kicad_pcb",
+      "board_width_mm": 40,
+      "board_height_mm": 40
+    },
+    {
       "name": "wire-T-crossing_node-voltage",
       "banana_jacks": true,
       "board_file": "puzzle-pieces/wire-T-crossing_node-voltage/wire-T-crossing_node-voltage.kicad_pcb",

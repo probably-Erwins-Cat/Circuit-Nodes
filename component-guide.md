@@ -231,16 +231,16 @@ The table below lists every component currently available in the repository; cli
       <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-T-crossing_node-voltage/wire-T-crossing_node-voltage_TOP.png" alt="T-junction with yellow 4 mm banana socket" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-T-crossing_node-voltage/wire-T-crossing_node-voltage_BOTTOM.png" alt="Socket nut and three magnetic connectors" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-two-angles_blank">Wire Two Angles Blank</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-two-angles_blank/wire-two-angles_blank_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-two-angles_blank/wire-two-angles_blank_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-two-angles_blank">Two Right-Angle Wires</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-two-angles_blank/wire-two-angles_blank_TOP.png" alt="Two separate right-angle paths" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-two-angles_blank/wire-two-angles_blank_BOTTOM.png" alt="Four magnetic connectors linked in pairs" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-X-crossing_blank">Wire X Crossing Blank</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-X-crossing_blank/wire-X-crossing_blank_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-X-crossing_blank/wire-X-crossing_blank_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-X-crossing_blank">Wire X-Junction</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-X-crossing_blank/wire-X-crossing_blank_TOP.png" alt="Four wires joined at the center dot" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-X-crossing_blank/wire-X-crossing_blank_BOTTOM.png" alt="Four magnetic connectors" width="210"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-X-crossing_node-voltage">Wire X Crossing Node Voltage</a></td>
-      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-X-crossing_node-voltage/wire-X-crossing_node-voltage_TOP.png" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-X-crossing_node-voltage/wire-X-crossing_node-voltage_BOTTOM.png" width="210"/></td>
+      <td><a href="https://github.com/probably-erwins-cat/Circuit-Nodes/tree/main/puzzle-pieces/wire-X-crossing_node-voltage">Wire X-Junction with Voltage Tap</a></td>
+      <td><img src="{{ site.baseurl }}/puzzle-pieces/wire-X-crossing_node-voltage/wire-X-crossing_node-voltage_TOP.png" alt="X-junction with yellow 4 mm banana socket" width="210"/><img src="{{ site.baseurl }}/puzzle-pieces/wire-X-crossing_node-voltage/wire-X-crossing_node-voltage_BOTTOM.png" alt="Socket nut and four magnetic connectors" width="210"/></td>
     </tr>
   </tbody>
 </table>

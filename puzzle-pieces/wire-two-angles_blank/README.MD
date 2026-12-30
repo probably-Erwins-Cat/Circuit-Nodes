@@ -1,5 +1,7 @@
-# Wire with Two Angles
+# Two Right-Angle Wires
 
-This puzzle piece is a wire segment with two 90-degree bends, useful for compact circuits where you need to route connections around obstacles or in a minimal space. While not essential for most circuits, it can help reduce the overall footprint of your design when you're trying to build as compactly as possible.
+Each white curve connects two adjacent sides. The two paths are electrically separate, so you can turn two wires in the space of one piece.
 
-<img src="wire-two-angles_blank_TOP.png" alt="Circuit Diagram" width="400"> <img src="wire-two-angles_blank_BOTTOM.png" alt="Circuit Diagram" width="400">
+<img src="wire-two-angles_blank_TOP.png" alt="Two separate right-angle paths" width="400"> <img src="wire-two-angles_blank_BOTTOM.png" alt="Four magnetic connectors linked in pairs" width="400">
+
+[Gerbers and drill files](production/wire-two-angles_blank.zip)
