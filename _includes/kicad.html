@@ -1,0 +1,7 @@
+{%- assign original = include.path | relative_url -%}
+{%- assign thumb = include.path | split: '/' | last | replace: '.png', '.webp' | prepend: '/images/kicad/' -%}
+{%- assign preview = original -%}
+{%- if catalog_paths contains thumb -%}
+  {%- assign preview = thumb | relative_url -%}
+{%- endif -%}
+<a href="{{ original }}"><img loading="lazy" decoding="async" src="{{ preview }}" alt="{{ include.alt | escape }}"/></a>

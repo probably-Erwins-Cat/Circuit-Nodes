@@ -55,6 +55,11 @@ both faces already present requires no KiCad render, regardless of whether
 its images were created manually. This is an on-demand agent workflow, not a
 GitHub Actions trigger.
 
+After publishing PNGs or updating Component Guide rows, run
+`python scripts/catalog-render/thumbnails.py` with Pillow installed. Commit
+the updated 640 px WebPs in `images/kicad/`. The guide links each preview
+to the original PNG and uses that PNG as a fallback if the preview is missing.
+
 The visible outputs are two PNGs per configured board, named `_TOP.png` and
 `_BOTTOM.png`. In `style.json`, `camera.sides` maps those catalog labels to
 KiCad's camera sides. Set `symbol_on_front` to `true` for boards with the

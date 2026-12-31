@@ -173,9 +173,9 @@ body {
 }
 
 #main_content .component-table td:nth-child(2) img {
-  display: inline-block;
+  display: block;
   margin: 0;
-  width: 50%;
+  width: 100%;
   height: auto;
   vertical-align: top;
   padding: 0;
@@ -184,14 +184,13 @@ body {
   -webkit-box-shadow: none;
 }
 
-#main_content .component-table td:nth-child(2):has(> .assembled-view) > img,
-#main_content .component-table td:nth-child(2) > .assembled-view {
+#main_content .component-table td:nth-child(2) > a {
   display: inline-block;
   vertical-align: top;
-  width: calc(100% / 3);
+  width: 50%;
 }
 
-#main_content .component-table td:nth-child(2) .assembled-view img {
-  display: block;
-  width: 100%;
+#main_content .component-table td:nth-child(2) > a:first-child:nth-last-child(3),
+#main_content .component-table td:nth-child(2) > a:first-child:nth-last-child(3) ~ a {
+  width: calc(100% / 3);
 }

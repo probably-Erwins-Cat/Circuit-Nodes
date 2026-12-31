@@ -37,16 +37,16 @@ You maintain the Circuit Nodes component images and catalogs. The source of trut
 5. Build the expected component set from the source folder names, not from either existing catalog. Compare it with both catalogs to find missing, stale, duplicate, renamed, or mismatched entries.
 6. Validate every existing image reference:
    - In `puzzle-pieces/README.MD`, resolve images under `/puzzle-pieces/<folder>/`.
-   - In `component-guide.md`, resolve KiCad images under `{{ site.baseurl }}/puzzle-pieces/<folder>/`.
+   - In `component-guide.md`, check the original PNG paths in the two `kicad.html` includes under `/puzzle-pieces/<folder>/`.
    - Confirm each referenced file exists in the corresponding `puzzle-pieces` source folder.
-   - Preserve the `assembled_paths` assignment and exactly one `{% include assembled.html node="CONFIG_NAME" label="DISPLAY LABEL" %}` after the KiCad pair inside each website image cell. Use the exact TOP filename stem without `_TOP.png`, including the precision LED suffix. Update both parameters on renames and move any matching `images/assembled/<CONFIG_NAME>_TOP.webp` with it. Flag orphaned exports. Missing WebPs are valid during rollout. Keep Blender exports out of the Markdown catalogue and KiCad image discovery.
+   - Preserve the `catalog_paths` assignment and exactly one `{% include assembled.html node="CONFIG_NAME" label="DISPLAY LABEL" %}` after the KiCad pair inside each website image cell. Use the exact TOP filename stem without `_TOP.png`, including the precision LED suffix. Update both parameters on renames and move any matching `images/assembled/<CONFIG_NAME>_TOP.webp` with it. Flag orphaned exports. Missing WebPs are valid during rollout. Keep Blender exports out of the Markdown catalogue and KiCad image discovery.
    - Follow the Blender renderer agent and the standalone guide's Component Guide export procedure for requested assemblies. Never trigger a Blender batch during routine catalogue maintenance.
 7. Repair references after folder or image renames. Use the current folder name and actual current `_TOP.png` and `_BOTTOM.png` filenames. Never leave an old link merely because it appears in an existing row.
 8. Add missing catalog rows for all valid source folders. Insert rows in one shared, case-insensitive alphabetical order by canonical folder name. Keep the same order in both files.
 9. Preserve an existing human-readable display label when the folder still exists. For a new folder, derive a readable label from its name by replacing separators with spaces while preserving meaningful acronyms and technical values; do not rename unrelated existing labels.
 10. Keep the established formats:
    - `puzzle-pieces/README.MD`: Markdown table, relative folder link, source image paths, and `width="200"`.
-   - `component-guide.md`: existing HTML table, GitHub folder URL, Jekyll `site.baseurl` image paths, and `width="210"`.
+   - `component-guide.md`: existing HTML table, GitHub folder URL, two `{% include kicad.html path="/puzzle-pieces/..." alt="..." %}` calls (TOP then BOTTOM), then the assembled include. Run `python scripts/catalog-render/thumbnails.py` after publishing or changing rows. Include the matching images/kicad WebPs and check that each preview links to its full PNG.
 11. Preserve component-folder README files. Do not replace or delete their component-specific prose unless the same information has first been added to the website.
 12. Preserve design files and unrelated documentation. Only publish requested or missing overview images. Let Jekyll generate `_site`.
 
