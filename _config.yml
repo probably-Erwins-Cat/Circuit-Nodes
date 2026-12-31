@@ -10,6 +10,7 @@ exclude:
   - .jekyll-cache
   - jekyll-local.pid
   - scripts
+  - "images/bases-*/base-*.png"
   - PCB-storage-system
   - tolerance-tester
   - "**/*.FCStd"

@@ -1,0 +1,166 @@
+"""CLI for the local Circuit Nodes studio. Run from any directory."""
+
+import argparse
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+CAT = HERE.parent / "catalog-render"
+OUTPUT = HERE / "output"
+STYLE = CAT / "style.json"
+MLCC = "component_capacitor-unpolarized-MLCC_SMT"
+BASES = {
+    MLCC: "1x1",
+    **{f"breadboard_grid-2.54mm_{size}": size for size in ("1x1", "1x2", "2x2")},
+    "component_AC_generator_square_E3": "1x2",
+    "component_AC_generator_square_E6-low-frequency": "1x2",
+}
+
+
+def run(*cmd):
+    subprocess.run([str(x) for x in cmd], check=True, cwd=ROOT)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("node", nargs="?", default=MLCC)
+    parser.add_argument("--list", action="store_true")
+    parser.add_argument("--face", choices=["TOP", "BOTTOM", "BOTH"], default="TOP")
+    parser.add_argument(
+        "--pcb-only", action="store_true", help="Omit the open base and screws"
+    )
+    parser.add_argument(
+        "--device", choices=["AUTO", "CPU", "OPTIX", "CUDA", "HIP"], default="AUTO"
+    )
+    parser.add_argument(
+        "--draft", action="store_true", help="900 px short edge, 8 samples"
+    )
+    parser.add_argument(
+        "--scene", type=Path, help="Re-render a single prepared .blend instead of a PCB"
+    )
+    parser.add_argument("--blender", default=os.getenv("BLENDER_EXE"))
+    args = parser.parse_args()
+    config = json.loads(STYLE.read_text(encoding="utf-8-sig"))
+    boards = {item["name"]: item for item in config["examples"]}
+    if args.list:
+        print(*sorted(boards), sep="\n")
+        return
+    if not args.scene and args.node not in boards:
+        parser.error("Unknown node. Use --list for exact names.")
+    if args.scene and (
+        args.scene.suffix.lower() != ".blend" or not args.scene.is_file()
+    ):
+        parser.error("Expected an existing .blend file")
+    try:
+        from PIL import Image
+    except ImportError:
+        parser.error("Install Pillow with python -m pip install Pillow")
+    blender = (
+        args.blender
+        or shutil.which("blender")
+        or "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe"
+    )
+    if not shutil.which(blender):
+        parser.error("Set --blender to the Blender 5.2 executable")
+    OUTPUT.mkdir(exist_ok=True)
+    label = args.scene.stem if args.scene else args.node
+    out = Path(tempfile.mkdtemp(prefix=label + "-", dir=OUTPUT))
+    print("Output folder", out, flush=True)
+    if args.scene:
+        jobs = [(args.scene.resolve(), label)]
+    else:
+        from copper import prepare
+
+        pcb = CAT / ".work" / (args.node + "-render-only.kicad_pcb")
+        run(
+            "powershell.exe",
+            "-NoProfile",
+            "-ExecutionPolicy",
+            "Bypass",
+            "-File",
+            CAT / "render.ps1",
+            "-Only",
+            args.node,
+            "-PrepareOnly",
+        )
+        glb = out / "board.glb"
+        run(
+            config["kicad"]["executable"],
+            "pcb",
+            "export",
+            "glb",
+            "--subst-models",
+            "--include-pads",
+            "--include-tracks",
+            "--include-zones",
+            "--include-silkscreen",
+            "--include-soldermask",
+            "-o",
+            glb,
+            pcb,
+        )
+        item = boards[args.node]
+        assembly = args.node in BASES and not args.pcb_only and args.face == "TOP"
+        if assembly:
+            size = BASES[args.node]
+            python = os.getenv(
+                "FREECAD_PYTHON", "C:/Program Files/FreeCAD 1.1/bin/python.exe"
+            )
+            if not Path(python).is_file():
+                parser.error(
+                    "Set FREECAD_PYTHON to FreeCAD's python.exe or use --pcb-only"
+                )
+            run(
+                python,
+                HERE / "base_mesh.py",
+                ROOT / f"printable-bases/base_{size}/base_{size}_open_self-tapping_0.20.step",
+                out / "open.stl",
+            )
+        faces = ["TOP", "BOTTOM"] if args.face == "BOTH" else [args.face]
+        jobs = []
+        for face in faces:
+            front = (face == "TOP") == bool(item.get("symbol_on_front"))
+            data = prepare(glb, front, face)
+            data.update(
+                board=item,
+                face=face,
+                mlcc=args.node == MLCC,
+                front=front,
+                assembly=assembly,
+                base_size=size if assembly else None,
+                draft=args.draft,
+            )
+            job = out / (face + ".json")
+            job.write_text(json.dumps(data), encoding="utf8")
+            jobs.append((job, face))
+    for job, face in jobs:
+        prefix = [blender, "-b", "--factory-startup"]
+        if args.scene:
+            prefix.append(job)
+        run(
+            *prefix,
+            "--python-exit-code",
+            "1",
+            "-P",
+            HERE / "studio.py",
+            "--",
+            out,
+            face,
+            args.device,
+            "draft" if args.draft else "full",
+        )
+        target = out / (face + ".png")
+        run(sys.executable, HERE / "brand.py", out / (face + "-raw.png"), target)
+        with Image.open(target) as image:
+            image.verify()
+        print("Saved", target, flush=True)
+
+
+if __name__ == "__main__":
+    main()

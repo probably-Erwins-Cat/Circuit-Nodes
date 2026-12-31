@@ -1,7 +1,8 @@
 param(
     [string]$StyleFile = (Join-Path $PSScriptRoot 'style.json'),
     [string[]]$Only = @(),
-    [ValidateSet('TOP', 'BOTTOM')][string[]]$Faces = @('TOP', 'BOTTOM')
+    [ValidateSet('TOP', 'BOTTOM')][string[]]$Faces = @('TOP', 'BOTTOM'),
+    [switch]$PrepareOnly
 )
 $ErrorActionPreference = 'Stop'
 
@@ -82,7 +83,7 @@ Copy-Item -LiteralPath $viewerSettings -Destination (Join-Path $configVersion '3
 $modelRoot = Join-Path (Split-Path (Split-Path $kicadCli -Parent) -Parent) 'share/kicad/3dmodels'
 if ($style.branding.enabled) {
     $footprintPath = Join-Path (Split-Path $modelRoot -Parent) ('footprints/' + $style.branding.kicad_footprint)
-    if (!(Test-Path -LiteralPath $footprintPath)) { throw "KiCad logo missing: $footprintPath" }
+    if (!$PrepareOnly -and !(Test-Path -LiteralPath $footprintPath)) { throw "KiCad logo missing: $footprintPath" }
 }
 $modelRoot = $modelRoot.Replace('\', '/')
 $lighting = $style.lighting
@@ -171,6 +172,10 @@ try {
             return $match.Value
         })
         [IO.File]::WriteAllText($renderBoard, $board, [Text.UTF8Encoding]::new($false))
+        if ($PrepareOnly) {
+            Write-Output $renderBoard
+            continue
+        }
 
         $shortSideMm = [Math]::Min([double]$example.board_width_mm, [double]$example.board_height_mm)
         if ($shortSideMm -le 0) { throw "Invalid board dimensions for $name" }

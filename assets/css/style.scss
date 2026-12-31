@@ -127,6 +127,29 @@ body {
 
 
 /* Component guide table: compact names and side-by-side preview images. */
+#main_content .base-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  text-align: center;
+  font-size: 0.875em;
+
+  figure { margin: 0; }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 0 4px;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+  }
+
+  @media (max-width: 700px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 #main_content .component-table {
   width: 100%;
   table-layout: fixed;
@@ -161,12 +184,14 @@ body {
   -webkit-box-shadow: none;
 }
 
-@media (max-width: 700px) {
-  #main_content .component-table td:nth-child(2) {
-    white-space: normal;
-  }
+#main_content .component-table td:nth-child(2):has(> .assembled-view) > img,
+#main_content .component-table td:nth-child(2) > .assembled-view {
+  display: inline-block;
+  vertical-align: top;
+  width: calc(100% / 3);
+}
 
-  #main_content .component-table td:nth-child(2) img {
-    max-width: 100%;
-  }
+#main_content .component-table td:nth-child(2) .assembled-view img {
+  display: block;
+  width: 100%;
 }

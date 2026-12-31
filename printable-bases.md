@@ -7,15 +7,35 @@ title: Printable Bases
 
 The printable base provides mounting for all parts and helps aligning the puzzle pieces. The printable base weights approx. 10 grams and carries a few design details that support assembly. 
 
-![Printable base preview]({{ site.baseurl }}/images/printable-base.png){: width="800" }
+## Open and closed bases
+
+The open base stacks easily and gives you access to the underside of the PCB for repairs. The closed base covers the components and has pockets for optional magnets to mount the node on a magnetic blackboard. Select an image to see it at full resolution.
+
+{% assign sizes = "1x1,1x2,2x2" | split: "," %}
+{% assign variants = "open,closed" | split: "," %}
+{% assign faces = "TOP,BOTTOM" | split: "," %}
+{% for size in sizes %}
+<h3 id="base-{{ size }}">{{ size | replace: "x", " × " }}</h3>
+<div class="base-gallery">
+  {% for variant in variants %}
+  {% for face in faces %}
+  {% capture path %}/images/bases-{{ size }}/base-{{ size }}-{{ variant }}-{{ face }}.webp{% endcapture %}
+  <figure>
+    <a href="{{ path | relative_url }}">
+      <img src="{{ path | relative_url }}" width="1800" height="1800" loading="lazy" alt="{{ size }} {{ variant }} base, {{ face | downcase }} view"/>
+    </a>
+    <figcaption>{{ variant | capitalize }} · {{ face | downcase }}</figcaption>
+  </figure>
+  {% endfor %}
+  {% endfor %}
+</div>
+{% endfor %}
 
 ## Files & Tools
 
 - All base models are in **FreeCAD** format (`.FCStd`) in the
   `printable-bases` folder of the repository.
 - All common parts already exported as STL and STEP for immediate printing
-- The *Open* design is for easier repairability without disassembly and better stackability
-- The *Magnetic* variant is for enclosing sensitive components in the inside of the part and for optional magnet holder (blackboard use)
 
 ## Print Parameters
 

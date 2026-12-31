@@ -53,6 +53,12 @@ docs/.jekyll-cache/
 .jekyll-metadata
 .sass-cache/
 
+# Local Blender references, intermediate scenes and Python caches
+/blender-references/
+/images/bases-*/base-*.png
+/scripts/blender-render/output/
+/scripts/blender-render/__pycache__/
+
 # Local process logs
 *.log
 

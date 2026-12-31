@@ -128,9 +128,7 @@ For the two LED assemblies, render `component_LED_replacable` and
 uses an illustrative low-profile socket from `assets/3dmodels` on the symbol
 face. Publish its image pair in the board folder's `precision/` subfolder.
 
-The current checkout has PCB sources for 32 puzzle-piece folders. The other
-19 folders, including the end-node and wire pieces, have images but no
-`.kicad_pcb` source here. They cannot be regenerated until their PCB files
-and any external 3D model libraries are available. Existing published images
-are only replaced during an explicit migration, never by the missing-image
-publisher. See `missing-pcb-sources.md` for the complete folder list.
+Scan the current folders for PCB sources. The October 2026 list in
+`missing-pcb-sources.md` is historical. For an explicit refresh, inspect and
+replace the requested images directly. The missing-image publisher skips
+existing files.
