@@ -22,8 +22,8 @@ Use one full assembled TOP per exact renderer configuration, including both LED
 variants. Inspect the base fit, screws, fitted parts, framing and branding first.
 Skip unsupported assemblies and report them. Never substitute a populated PCB.
 Run `python scripts/blender-render/publish.py "<run-directory>"` after inspection.
-Only the resulting WebP belongs in the website. Keep all three views in one
-row, ordered KiCad TOP, KiCad BOTTOM, then assembled TOP on the right.
+Show the assembled TOP on the left and KiCad BOTTOM on the right. Keep
+the KiCad TOP as a fallback for rows without a Blender export.
 For batches, publish each successful node independently, record failures and
 resume missing nodes without redoing completed exports unless requested.
 Check the generated guide with the component catalogue maintainer instructions.

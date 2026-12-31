@@ -189,8 +189,3 @@ body {
   vertical-align: top;
   width: 50%;
 }
-
-#main_content .component-table td:nth-child(2) > a:first-child:nth-last-child(3),
-#main_content .component-table td:nth-child(2) > a:first-child:nth-last-child(3) ~ a {
-  width: calc(100% / 3);
-}

@@ -1,4 +1,6 @@
 {%- assign photo_path = '/images/assembled/' | append: include.node | append: '_TOP.webp' -%}
 {%- if catalog_paths contains photo_path -%}
 <a class="assembled-view" href="{{ photo_path | relative_url }}"><img loading="lazy" decoding="async" src="{{ photo_path | relative_url }}" alt="{{ include.label | escape }} assembled on its base"/></a>
+{%- else -%}
+  {% include kicad.html path=include.path alt=include.alt %}
 {%- endif -%}

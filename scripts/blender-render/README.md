@@ -25,11 +25,10 @@ checks TOP.json, rejects drafts and PCB-only runs, and writes a full-size
 quality-90 WebP to `images/assembled/<name>_TOP.webp`. Keep source PNGs,
 scenes and working files local. Commit the WebP with any catalogue changes.
 
-Each website image cell ends with an `assembled.html` include keyed by
-configuration name. Jekyll discovers available exports at build time and
-adds a lazy-loaded, clickable image to the right of the KiCad pair. All
-three images share the row equally. Missing exports
-leave the pair unchanged. Run `jekyll build` and check the matching row,
+Each website image cell starts with an `assembled.html` include keyed by
+configuration name. Jekyll shows the assembled TOP when available and
+otherwise uses the KiCad TOP. The right image is always the KiCad BOTTOM.
+Run `jekyll build` and check the matching row,
 full-size link and copied asset under `_site` before publishing.
 
 ## Setup on another PC

@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 
 def main():
     guide = (ROOT / "component-guide.md").read_text(encoding="utf-8")
-    paths = re.findall(r'include kicad.html path="/(puzzle-pieces/[^"]+\.png)"', guide)
+    paths = re.findall(r'\bpath="/(puzzle-pieces/[^"]+\.png)"', guide)
     if not paths or len(paths) != 2 * guide.count("include assembled.html"):
         raise ValueError("Expected two KiCad images per catalogue row")
     dest = ROOT / "images/kicad"
