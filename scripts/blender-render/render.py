@@ -20,6 +20,10 @@ BASES = {
     **{f"breadboard_grid-2.54mm_{size}": size for size in ("1x1", "1x2", "2x2")},
     "component_AC_generator_square_E3": "1x2",
     "component_AC_generator_square_E6-low-frequency": "1x2",
+    "component_AC_generator_triangle_E3": "1x2",
+    "component_AC_generator_triangle_E6-low-frequency": "1x2",
+    "component_capacitor-polarized_ruggedized": "1x1",
+    "component_capacitor-polarized_ruggedized_replacable": "1x1",
 }
 
 
@@ -89,6 +93,15 @@ def main():
             args.node,
             "-PrepareOnly",
         )
+        if args.node == "component_capacitor-polarized_ruggedized":
+            # The footprint contains mutually exclusive SMD and radial models.
+            # Match the SMD assembly shown in the component guide.
+            board = pcb.read_text(encoding="utf-8")
+            radial = '/CP_Radial_D8.0mm_P5.00mm.step"'
+            if board.count(radial) != 1:
+                parser.error("Check the polarized capacitor assembly models")
+            pcb = out / "smd.kicad_pcb"
+            pcb.write_text(board.replace(radial, radial + " (hide yes)"), encoding="utf-8")
         glb = out / "board.glb"
         run(
             config["kicad"]["executable"],

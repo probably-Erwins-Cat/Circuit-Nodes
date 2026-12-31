@@ -144,9 +144,11 @@ Export one 1800 × 1800 WebP per view (quality 90, method 6) under
 `images/bases-<size>/base-<size>-<open|closed>-<TOP|BOTTOM>.webp`.
 The gallery and full-size link share this file.
 
-Use the open self-tapping 0.20 STEP for each size. The MLCC and three
-breadboard grids use their matching sizes. Both square generators use
-the 1x2 base. The 1x1, 1x2 and 2x2 layouts use 4, 8 and 12 perimeter
+Use the open self-tapping 0.20 STEP for each size. The capacitors use
+1x1 bases, the three breadboard grids use their matching sizes and the
+square and triangle generators use 1x2 bases. The fixed polarized
+capacitor uses the SMD assembly. Keep the plug-in capacitor and socket
+on the replaceable variant. The 1x1, 1x2 and 2x2 layouts use 4, 8 and 12 perimeter
 screws respectively. Larger bases use automatic framing.
 The MLCC uses the 1x1 open self-tapping 0.20 STEP with a 329 mm lens
 and the established camera angle. Use matte charcoal with isotropic
@@ -166,7 +168,7 @@ board midplane to plated pads. It adds a tapered satin joint around each
 occupied lead, including switch pins and film capacitor leads. Leave empty
 grid holes, vias and mounting holes clear. Check the logged joint positions
 against the fitted parts. Missing or short STEP leads can prevent detection.
-Each square generator has ten switch joints and two capacitor joints in
+Each square or triangle generator has ten switch joints and two capacitor joints in
 addition to the magnetic contacts.
 
 On the symbol side, cover each magnetic connector's through-hole pad and
