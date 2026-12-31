@@ -16,6 +16,13 @@ OUTPUT = HERE / "output"
 STYLE = CAT / "style.json"
 MLCC = "component_capacitor-unpolarized-MLCC_SMT"
 BASES = {
+    **{name: "1x1" for name in (
+        "component_charge-pump-inverter", "component_diode_general_silicon",
+        "component_diode_zener", "component_fuse-PolyFuse", "component_inductance_THT",
+        "component_lamp-E10_screw-socket", "component_lamp-E10_THT",
+        "component_lamp-LED-module_ruggedized", "component_LED_replacable",
+        "component_LED_replacable_precision",
+    )},
     MLCC: "1x1",
     **{f"breadboard_grid-2.54mm_{size}": size for size in ("1x1", "1x2", "2x2")},
     "component_AC_generator_square_E3": "1x2",
@@ -93,15 +100,19 @@ def main():
             args.node,
             "-PrepareOnly",
         )
-        if args.node == "component_capacitor-polarized_ruggedized":
-            # The footprint contains mutually exclusive SMD and radial models.
-            # Match the SMD assembly shown in the component guide.
+        omit = {
+            "component_capacitor-polarized_ruggedized": "CP_Radial_D8.0mm_P5.00mm.step",
+            "component_diode_general_silicon": "D_SMB.step",
+            "component_diode_zener": "D_SMA.step",
+            "component_fuse-PolyFuse": "R_1206_3216Metric.step",
+        }.get(args.node)
+        if omit:
             board = pcb.read_text(encoding="utf-8")
-            radial = '/CP_Radial_D8.0mm_P5.00mm.step"'
-            if board.count(radial) != 1:
-                parser.error("Check the polarized capacitor assembly models")
-            pcb = out / "smd.kicad_pcb"
-            pcb.write_text(board.replace(radial, radial + " (hide yes)"), encoding="utf-8")
+            model = f'/{omit}"'
+            if board.count(model) != 1:
+                parser.error(f"Check the alternative model {omit}")
+            pcb = out / "assembly.kicad_pcb"
+            pcb.write_text(board.replace(model, model + " (hide yes)"), encoding="utf-8")
         glb = out / "board.glb"
         run(
             config["kicad"]["executable"],

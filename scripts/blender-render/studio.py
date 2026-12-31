@@ -529,7 +529,25 @@ else:
     if face == "TOP":
         import tht
 
-        tht.apply(sc, thickness / 2, solder)
+        if job.get("assembly") and board["name"].startswith("component_lamp-E10_"):
+            import lamps
+
+            lamps.assemble(board["name"].endswith("screw-socket"), mat)
+        if board["name"] == "component_fuse-PolyFuse":
+            for obj in sc.objects:
+                if obj.type == "MESH" and obj.data.name.startswith("FUSE-TH_"):
+                    inv = obj.matrix_world.inverted()
+                    for v in obj.data.vertices:
+                        p = obj.matrix_world @ v.co
+                        if p.z > thickness + 0.62:
+                            p.z = thickness + 0.62
+                            v.co = inv @ p
+        # These parts enter from TOP and are soldered on the opposite face.
+        if board["name"] not in (
+            "component_inductance_THT", "component_lamp-E10_THT",
+            "component_LED_replacable", "component_LED_replacable_precision",
+        ):
+            tht.apply(sc, thickness / 2, solder)
     connectors()
     milled_edges.apply()
     for o in sc.objects:

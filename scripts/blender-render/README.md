@@ -150,6 +150,17 @@ square and triangle generators use 1x2 bases. The fixed polarized
 capacitor uses the SMD assembly. Keep the plug-in capacitor and socket
 on the replaceable variant. The 1x1, 1x2 and 2x2 layouts use 4, 8 and 12 perimeter
 screws respectively. Larger bases use automatic framing.
+
+The diode and PolyFuse previews use the through-hole assembly only. Trim
+the PolyFuse model's factory leads in the scene. The inductor and both
+replaceable LEDs enter from above, so leave their top contacts unsoldered.
+Use the configured socket for each LED variant.
+
+The two E10 boards have no socket or bulb CAD models. For assembled TOP
+views, `lamps.py` adds illustrative holders based on the supplied reference
+photos and hole locations, with a clear, unlit miniature bulb. These are
+visual approximations. Include the bulb and coil in framing calculations.
+
 The MLCC uses the 1x1 open self-tapping 0.20 STEP with a 329 mm lens
 and the established camera angle. Use matte charcoal with isotropic
 sintered nylon grain, visibly rougher than the connector housings. Use

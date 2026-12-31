@@ -133,11 +133,23 @@ def assemble(path, size):
         world_to_camera_view(sc, cam, base.matrix_world @ v.co)
         for v in list(base.data.vertices)[::10]
     ]
-    if size != "1x1":
+    bulb = b.data.objects.get("Glass envelope")
+    if not bulb and any("component_inductance_THT" in o.data.name
+                        for o in sc.objects if o.type == "MESH"):
+        bulb = next(o for o in sc.objects if o.type == "MESH"
+                    and o.data.name.startswith("Open CASCADE"))
+    if bulb:
+        cam.data.dof.aperture_fstop = 0.24
+        pts.extend(world_to_camera_view(sc, cam, bulb.matrix_world @ v.co)
+                   for v in bulb.data.vertices)
+    if size != "1x1" or bulb:
         span = max(max(p[j] for p in pts) - min(p[j] for p in pts) for j in (0, 1))
         cam.data.lens *= 0.90 / span
         b.context.view_layer.update()
         pts = [world_to_camera_view(sc, cam, base.matrix_world @ v.co) for v in base.data.vertices]
+        if bulb:
+            pts.extend(world_to_camera_view(sc, cam, bulb.matrix_world @ v.co)
+                       for v in bulb.data.vertices)
     for i, attr in enumerate(["shift_x", "shift_y"]):
         lo = min(p[i] for p in pts)
         hi = max(p[i] for p in pts)
