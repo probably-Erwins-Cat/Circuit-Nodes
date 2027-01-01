@@ -16,6 +16,10 @@ OUTPUT = HERE / "output"
 STYLE = CAT / "style.json"
 MLCC = "component_capacitor-unpolarized-MLCC_SMT"
 BASES = {
+    "component_motor-with-propeller": "1x2",
+    "component_potentiometer_high-power": "1x2",
+    "component_potentiometer_slider_screw-mounted": "1x2",
+    "component_potentiometer_slider_THT": "1x2",
     **{name: "1x1" for name in (
         "component_charge-pump-inverter", "component_diode_general_silicon",
         "component_diode_zener", "component_fuse-PolyFuse", "component_inductance_THT",
@@ -106,6 +110,9 @@ def main():
             "component_diode_zener": "D_SMA.step",
             "component_fuse-PolyFuse": "R_1206_3216Metric.step",
         }.get(args.node)
+        # The assembled studio scene supplies the glass and metal lamp geometry.
+        if args.node.startswith("component_lamp-E10_") and args.face == "TOP" and not args.pcb_only:
+            omit = args.node.removeprefix("component_lamp-") + ".step"
         if omit:
             board = pcb.read_text(encoding="utf-8")
             model = f'/{omit}"'

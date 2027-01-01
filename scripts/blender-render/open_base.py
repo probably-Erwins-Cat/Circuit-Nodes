@@ -5,11 +5,17 @@ import math
 import bmesh
 import bpy as b
 from bpy_extras.object_utils import world_to_camera_view
+from mathutils import Vector
 
 
-def assemble(path, size):
+def assemble(path, size, node):
     sc = b.context.scene
     cam = sc.camera
+    motor = node == "component_motor-with-propeller"
+    tall = motor or node == "component_potentiometer_high-power"
+    if motor:
+        sc.render.resolution_x = 2400
+        sc.render.resolution_y = 2100
     floor = b.data.objects["Plane"]
 
     def shader(name, color, rough, metal):
@@ -104,14 +110,19 @@ def assemble(path, size):
     xs = (-16, 16) if size == "1x1" else (-36, -4, 4, 36)
     ys = xs if size == "2x2" else (-16, 16)
     holes = [(x, y) for y in ys for x in xs if max(abs(x), abs(y)) >= 16]
+    if node == "component_potentiometer_slider_screw-mounted":
+        holes.extend([(-28, 0), (28, 0)])
     for i, (x, y) in enumerate(holes):
         ob = head if not i else head.copy()
         if i:
             sc.collection.objects.link(ob)
         ob.location = (x, y, 0)
+        if y == 0:
+            ob.location.z = 0.5
         ob.rotation_euler.z = i * 0.75 + 0.29
         b.ops.mesh.primitive_cylinder_add(
-            vertices=32, radius=0.96, depth=7, location=(x, y, -1.82)
+            vertices=32, radius=0.96, depth=4 if y == 0 else 7,
+            location=(x, y, -0.3 if y == 0 else -1.82)
         )
         b.context.object.data.materials.append(screw)
 
@@ -133,6 +144,13 @@ def assemble(path, size):
         world_to_camera_view(sc, cam, base.matrix_world @ v.co)
         for v in list(base.data.vertices)[::10]
     ]
+    if tall:
+        # Include the shaft and propeller in the projected product bounds.
+        cam.data.dof.aperture_fstop = 0.32
+        tips = [o.matrix_world @ v.co for o in sc.objects if o.type == "MESH"
+                and max((o.matrix_world @ Vector(c)).z for c in o.bound_box) > 10
+                for v in o.data.vertices]
+        pts.extend(world_to_camera_view(sc, cam, p) for p in tips)
     bulb = b.data.objects.get("Glass envelope")
     if not bulb and any("component_inductance_THT" in o.data.name
                         for o in sc.objects if o.type == "MESH"):
@@ -144,9 +162,11 @@ def assemble(path, size):
                    for v in bulb.data.vertices)
     if size != "1x1" or bulb:
         span = max(max(p[j] for p in pts) - min(p[j] for p in pts) for j in (0, 1))
-        cam.data.lens *= 0.90 / span
+        cam.data.lens *= (0.965 if motor else 0.90) / span
         b.context.view_layer.update()
         pts = [world_to_camera_view(sc, cam, base.matrix_world @ v.co) for v in base.data.vertices]
+        if tall:
+            pts.extend(world_to_camera_view(sc, cam, p) for p in tips)
         if bulb:
             pts.extend(world_to_camera_view(sc, cam, bulb.matrix_world @ v.co)
                        for v in bulb.data.vertices)
@@ -155,4 +175,7 @@ def assemble(path, size):
         hi = max(p[i] for p in pts)
         ratio = sc.render.resolution_y / sc.render.resolution_x if i else 1
         setattr(cam.data, attr, (lo + hi - 1) * ratio / 2)
+    if motor:
+        # Leave space for the logo and keep the lower base tabs inside the frame.
+        cam.data.shift_y -= 0.042
     cam.data.dof.focus_distance = cam.location.length

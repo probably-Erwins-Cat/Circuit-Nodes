@@ -74,18 +74,35 @@ def joint(x,y,z,rx,ry,h,material):
     bpy.context.scene.collection.objects.link(obj)
 
 
-def apply(scene,middle,material):
+def apply(scene, middle, material, continuous_leads=False, node=None):
     pins = list(leads(scene,middle))
     count = 0
     for obj in list(scene.objects):
         if obj.type != "MESH" or "_pad" not in obj.data.name.lower():
             continue
         for x,y,z,rx,ry in sorted(pads(obj,middle)):
+            # The wired controls have solder pads but no wire models. The large
+            # central hole on the high-power board is for the shaft bushing.
+            if node == "component_potentiometer_high-power" and rx > 5:
+                continue
+            wired = {
+                "component_potentiometer_high-power": 0.7,
+                "component_potentiometer_slider_screw-mounted": 0.7,
+                "component_motor-with-propeller": 1.0,
+            }.get(node)
+            if wired and abs(rx - wired) < .02 and abs(ry - wired) < .02:
+                joint(x, y, z, rx + .015, ry + .015, .68, material)
+                count += 1
+                continue
             ends = [top for p,top,name in pins if ((p.x-x)/rx)**2+((p.y-y)/ry)**2 < .75**2]
             if not ends:
                 continue
             h = max(.65,min(max(ends)-z+.19,1.5*min(rx,ry)))
+            if continuous_leads:
+                # Wet the pad and climb the shank without covering the socket body.
+                h = min(1.35, 1.15 * min(rx, ry))
             print("THT joint",round(x,2),round(y,2),round(rx,2),round(ry,2),round(h,2))
             joint(x,y,z,rx+.015,ry+.015,h,material)
             count += 1
     print("THT joints:",count)
+    return count

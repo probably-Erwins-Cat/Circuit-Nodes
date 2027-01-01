@@ -19,6 +19,11 @@ copper layers independently of source fabrication plot settings, preserving
 their visibility through the translucent mask. Inspect this on both faces
 before publishing.
 
+The motor uses the project-local assembly STEP. The preview copy enables
+the hand-mounted footprint and makes its three solids opaque. The screw-
+mounted slider preview uses the THT slider's STEP with the knob raised
+1.7 mm to clear the board. Keep the external model library unchanged.
+
 From the repository root on Windows:
 
 ```powershell

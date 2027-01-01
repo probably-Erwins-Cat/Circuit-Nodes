@@ -108,6 +108,24 @@ try {
         $name = $example.name
         $renderBoard = Join-Path $workDir "$name-render-only.kicad_pcb"
         $board = [IO.File]::ReadAllText($source)
+        if ($name -eq 'component_motor-with-propeller') {
+            $board = $board.Replace('(attr exclude_from_pos_files)', '(attr through_hole)')
+            $motor = Join-Path (Split-Path $source -Parent) 'motor-with-propeller.step'
+            $solid = Join-Path $workDir 'motor-opaque.step'
+            $step = [IO.File]::ReadAllText($motor) -replace 'SURFACE_STYLE_TRANSPARENT\([\d.]+\)', 'SURFACE_STYLE_TRANSPARENT(0.)'
+            [IO.File]::WriteAllText($solid, $step, [Text.UTF8Encoding]::new($false))
+            $board = $board.Replace('${KIPRJMOD}/motor-with-propeller.step', $solid.Replace('\', '/'))
+        }
+        if ($name -eq 'component_potentiometer_slider_screw-mounted') {
+            # Raise only the green knob to clear the PCB above the recessed slider.
+            $slider = 'easyeda2kicad.3dshapes/RES-ADJ-TH_RS45111A900F'
+            $step = [IO.File]::ReadAllText((Join-Path $easyEdaLibrary "$slider.step"))
+            $placement = "CARTESIAN_POINT('',(22.5,0.,0.5))"
+            if (!$step.Contains($placement)) { throw 'Check slider knob placement in the STEP model.' }
+            $preview = Join-Path $workDir 'slider-screw-mounted.step'
+            [IO.File]::WriteAllText($preview, $step.Replace($placement, "CARTESIAN_POINT('',(22.5,0.,2.2))"), [Text.UTF8Encoding]::new($false))
+            $board = $board.Replace('${EASYEDA2KICAD}/' + $slider + '.wrl', $preview.Replace('\', '/'))
+        }
         # Hand-mounted banana jacks are excluded from assembly files but visible in previews.
         if ($example.banana_jacks) {
             $board = [regex]::Replace($board, '(?ms)^\t\(footprint "[^"]+:MountingHole_6mm_Node".*?^\t\)', [Text.RegularExpressions.MatchEvaluator]{
@@ -147,10 +165,6 @@ try {
                 param($match)
                 $match.Groups[1].Value + $maskThickness + $match.Groups[2].Value
             })
-        }
-        if ($name -eq 'component_lamp-E10_screw-socket') {
-            # The E10 socket uses two bare solder holes, not loose wire models.
-            $board = $board -replace '(?ms)^\t\t\(model "[^"]*/SolderWire-4sqmm_1x01_D3mm_OD6mm\.step".*?^\t\t\)\r?\n', ''
         }
         foreach ($version in @(8, 9, 10)) {
             $board = $board.Replace('${KICAD' + $version + '_3DMODEL_DIR}', $modelRoot)

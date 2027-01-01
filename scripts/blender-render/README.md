@@ -151,14 +151,23 @@ on the replaceable variant. The 1x1, 1x2 and 2x2 layouts use 4, 8 and 12 perimet
 screws respectively. Larger bases use automatic framing.
 
 The diode and PolyFuse previews use the through-hole assembly only. Trim
-the PolyFuse model's factory leads in the scene. The inductor and both
-replaceable LEDs enter from above, so leave their top contacts unsoldered.
+the PolyFuse model's factory leads in the scene. Show two satin solder
+fillets around the fixed leads of both the inductor and the E10 THT socket.
+Leave the removable LED leads unsoldered on both socket variants.
 Use the configured socket for each LED variant.
 
-The two E10 boards have no socket or bulb CAD models. For assembled TOP
-views, `lamps.py` adds illustrative holders based on the supplied reference
-photos and hole locations, with a clear, unlit miniature bulb. These are
-visual approximations. Include the bulb and coil in framing calculations.
+The motor and three potentiometer nodes use 1x2 bases. Frame the motor
+and high-power shaft with their full projected height. A slight crop of
+the propeller tip is intentional. Keep the motor mount and base visible.
+Both sliders use the green knob. The screw-mounted variant has two extra
+M2 screws at ±28 mm. The three wired controls show solder at the wire
+pads even when the STEP models omit wires. Keep the shaft hole clear.
+
+Both E10 projects include illustrative STEP assemblies on the outer
+lamp-symbol side. For assembled TOP views, `render.py` hides the STEP
+in the temporary board and `lamps.py` supplies the clear glass bulb and
+holder. Keep the lamp opposite the magnetic connectors. Include the bulb
+and coil in framing calculations.
 
 The MLCC uses the 1x1 open self-tapping 0.20 STEP with a 329 mm lens
 and the established camera angle. Use matte charcoal with isotropic

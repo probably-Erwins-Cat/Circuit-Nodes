@@ -26,7 +26,15 @@ def publish(run, root=ROOT):
         with Image.open(tmp) as check:
             check.load()
         tmp.replace(dest)
+        if dest.with_stem(dest.stem + "-preview").exists():
+            write_preview(dest)
     return dest
+
+
+def write_preview(dest):
+    with Image.open(dest) as image:
+        image.thumbnail((640, 640), Image.Resampling.LANCZOS)
+        image.save(dest.with_stem(dest.stem + "-preview"), quality=90, method=6)
 
 
 if __name__ == "__main__":

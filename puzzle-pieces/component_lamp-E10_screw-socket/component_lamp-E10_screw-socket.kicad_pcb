@@ -700,16 +700,10 @@
 			(uuid "84661438-f6b8-42b6-be49-bdeff124b617")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-4sqmm_1x01_D3mm_OD6mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(model "${KIPRJMOD}/E10_screw-socket.step"
+			(offset (xyz 5.5 9.5 -1.6))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 180 0))
 		)
 	)
 	(footprint "easyeda2kicad:MountingHole_3.0mm_M3_tight"
@@ -1494,17 +1488,6 @@
 			(uuid "d6e57cac-1084-49dd-9672-f70256ed3ee0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-4sqmm_1x01_D3mm_OD6mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(gr_line
 		(start 17 32.5)

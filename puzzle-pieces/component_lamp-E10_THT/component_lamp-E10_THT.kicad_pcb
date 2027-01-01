@@ -920,6 +920,11 @@
 			(uuid "f685cb82-39ed-4e99-a1cb-f136027ae69f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/E10_THT.step"
+			(offset (xyz 5 0 -1.6))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 180 0))
+		)
 	)
 	(footprint "easyeda2kicad:Magnetic_Connector_1x02_P2.5mm_Horizontal_round-ears"
 		(layer "F.Cu")

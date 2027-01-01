@@ -1947,7 +1947,7 @@
 			(uuid "4078946a-d862-44c1-ae0a-86856cc2d503")
 		)
 		(embedded_fonts no)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/motor-with-propeller.step"
+		(model "${KIPRJMOD}/motor-with-propeller.step"
 			(offset
 				(xyz 0 0 0)
 			)

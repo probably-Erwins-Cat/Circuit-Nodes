@@ -53,7 +53,9 @@ Check the generated guide with the component catalogue maintainer instructions.
   magnetic pin stubs on the symbol side. Keep exposed spring tips gold.
 - Inspect every populated through-hole lead on TOP. Check tht.py's joint
   log against the fitted parts, including switch pins and capacitor leads.
-  Leave unpopulated holes and vias clear. Rebuild from KiCad for changes.
+  Show two solder fillets on the inductor and the E10 THT socket, even
+  though their leads enter from above. Leave plug-in LED leads, empty
+  holes and vias clear. Rebuild from KiCad for changes.
 - Keep the housing grain, parting line, central gate scar and four pin-side
   ejector impressions on matching magnetic carriers. Omit red paint.
   Inspect close-ups for missing solder, clipped lettering and exposed pins.

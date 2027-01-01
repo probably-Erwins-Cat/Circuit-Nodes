@@ -1,6 +1,13 @@
 {%- assign photo_path = '/images/assembled/' | append: include.node | append: '_TOP.webp' -%}
 {%- if catalog_paths contains photo_path -%}
-<a class="assembled-view" href="{{ photo_path | relative_url }}"><img loading="lazy" decoding="async" src="{{ photo_path | relative_url }}" alt="{{ include.label | escape }} assembled on its base"/></a>
+{%- assign thumb_path = photo_path | replace: '_TOP.webp', '_TOP-preview.webp' -%}
+<a class="assembled-view" href="{{ photo_path | relative_url }}">
+  {%- if catalog_paths contains thumb_path -%}
+    <img width="640" height="640" src="{{ thumb_path | relative_url }}" alt="{{ include.label | escape }} assembled on its base"/>
+  {%- else -%}
+    <img loading="lazy" decoding="async" src="{{ photo_path | relative_url }}" alt="{{ include.label | escape }} assembled on its base"/>
+  {%- endif -%}
+</a>
 {%- else -%}
   {% include kicad.html path=include.path alt=include.alt %}
 {%- endif -%}

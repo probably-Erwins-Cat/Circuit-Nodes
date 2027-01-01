@@ -100,6 +100,9 @@
     },
     {
       "name": "component_lamp-E10_THT",
+      "top_fade_model": "E10_THT.step",
+      "zoom_multiplier": 0.96,
+      "bottom_zoom_multiplier": 0.94,
       "board_file": "puzzle-pieces/component_lamp-E10_THT/component_lamp-E10_THT.kicad_pcb",
       "board_width_mm": 40,
       "board_height_mm": 40
@@ -186,6 +189,9 @@
     },
     {
       "name": "component_lamp-E10_screw-socket",
+      "top_fade_model": "E10_screw-socket.step",
+      "zoom_multiplier": 0.88,
+      "bottom_zoom_multiplier": 0.93,
       "board_file": "puzzle-pieces/component_lamp-E10_screw-socket/component_lamp-E10_screw-socket.kicad_pcb",
       "board_width_mm": 40,
       "board_height_mm": 40
@@ -209,7 +215,7 @@
       "board_height_mm": 40,
       "canvas_width_px": 1600,
       "canvas_height_px": 1400,
-      "zoom_multiplier": 0.75
+      "zoom_multiplier": 1.15
     },
     {
       "name": "component_potentiometer_high-power",

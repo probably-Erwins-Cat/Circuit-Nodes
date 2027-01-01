@@ -542,12 +542,15 @@ else:
                         if p.z > thickness + 0.62:
                             p.z = thickness + 0.62
                             v.co = inv @ p
-        # These parts enter from TOP and are soldered on the opposite face.
+        # Plug-in LED leads must stay removable. Fixed leads wet both faces.
         if board["name"] not in (
-            "component_inductance_THT", "component_lamp-E10_THT",
             "component_LED_replacable", "component_LED_replacable_precision",
         ):
-            tht.apply(sc, thickness / 2, solder)
+            b.context.view_layer.update()
+            fixed = board["name"] in ("component_inductance_THT", "component_lamp-E10_THT")
+            joints = tht.apply(sc, thickness / 2, solder, fixed, board["name"])
+            if fixed and joints != 2:
+                raise ValueError(f"Expected two soldered leads on {board['name']}, found {joints}")
     connectors()
     milled_edges.apply()
     for o in sc.objects:
@@ -560,7 +563,7 @@ else:
     if job.get("assembly"):
         import open_base
 
-        open_base.assemble(w / "open.stl", job["base_size"])
+        open_base.assemble(w / "open.stl", job["base_size"], board["name"])
     b.ops.file.pack_all()
     sc.render.filepath = "//" + face + "-raw.png"
     b.ops.wm.save_as_mainfile(filepath=str(w / (face + ".blend")))
