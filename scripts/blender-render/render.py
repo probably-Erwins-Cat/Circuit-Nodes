@@ -16,6 +16,13 @@ OUTPUT = HERE / "output"
 STYLE = CAT / "style.json"
 MLCC = "component_capacitor-unpolarized-MLCC_SMT"
 BASES = {
+    "component_switch-micro-SPDT_THT": "1x1",
+    "component_switch-On-OFF_THT": "1x1",
+    "component_switch-On1-OFF-On2_THT": "1x1",
+    "component_switch-On1-On2_THT": "1x1",
+    "component_switch-tactile-Normally-Open_THT": "1x1",
+    "component_transistor_bjt_npn_TO-92_replacable": "1x1",
+    "component_transistor_mosfet_n-channel_ruggedized": "1x1",
     "component_resistor_SMT_top-mount": "1x1",
     "component_resistor_SMT_with-printed-value": "1x1",
     "component_resistor_THT_3W_with-printed-value": "1x1",

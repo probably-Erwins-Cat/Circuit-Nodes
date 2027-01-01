@@ -330,6 +330,8 @@ def set_relief(m):
 def connectors():
     pads = [o for o in sc.objects if o.type == "MESH" and "_pad" in o.data.name.lower()]
     points = [o.matrix_world @ v.co for o in pads for v in o.data.vertices]
+    # F.Cu and flipped B.Cu have different offsets in the KiCad GLB.
+    pad_surface = max(v.z for v in points)
     pins = [o for o in sc.objects if o.name.startswith("pogo-pin") and o.type == "MESH"]
     for o in pins:
         vs = [o.matrix_world @ v.co for v in o.data.vertices]
@@ -351,7 +353,7 @@ def connectors():
         ring = [
             v
             for v in points
-            if v.z > thickness + 0.14 and math.hypot(v.x - p.x, v.y - p.y) < 1.17
+            if v.z > pad_surface - 0.01 and math.hypot(v.x - p.x, v.y - p.y) < 1.17
         ]
         if not ring:
             raise ValueError("Cannot identify pad for " + o.name)
