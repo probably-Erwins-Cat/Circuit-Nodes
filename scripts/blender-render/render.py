@@ -16,6 +16,17 @@ OUTPUT = HERE / "output"
 STYLE = CAT / "style.json"
 MLCC = "component_capacitor-unpolarized-MLCC_SMT"
 BASES = {
+    "end-node-single_plus": "1x1",
+    "wire-angle_blank": "1x1",
+    "wire-angle_node-voltage": "1x1",
+    "wire-bridge_blank": "1x1",
+    "wire-straight_blank": "1x1",
+    "wire-straight_node-voltage": "1x1",
+    "wire-T-crossing_blank": "1x1",
+    "wire-T-crossing_node-voltage": "1x1",
+    "wire-two-angles_blank": "1x1",
+    "wire-X-crossing_blank": "1x1",
+    "wire-X-crossing_node-voltage": "1x1",
     "component_transistor_mosfet_n-channel_TO-92_replacable": "1x1",
     "end-node-double_AC": "1x2",
     "end-node-double_blank": "1x2",
