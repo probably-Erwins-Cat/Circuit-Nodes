@@ -77,8 +77,9 @@ Check the generated guide with the component catalogue maintainer instructions.
 3. Compare orientation and framing with the matching catalog views. Check
    all models, copper relief, ink, milled edges and individual solder joints.
    Confirm that connector stubs are covered and spring contacts remain gold.
-   Report missing models and package-specific details. Only the MLCC has
-   custom SMD fillets and resistor markings. Never copy them to another node.
+   Report missing models and package-specific details. Keep MLCC markings
+   specific to that board. Check both 2512 solder fillets on the top-mounted
+   resistor and fit only the 1206 option on the bottom-mounted resistor.
 4. Repeat without `--draft` for final output. Provide links to the branded
    PNGs and packed scenes. Confirm Git ignores these outputs. Document
    reusable refinements in the scripts and guide, keeping the separate

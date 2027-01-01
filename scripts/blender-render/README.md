@@ -81,8 +81,9 @@ It is not a list of validated photorealistic models. The MLCC profile adds
 specific to that layout. Review `mlcc_details()` if that circuit changes.
 Other nodes use their imported component shapes and colours with the shared
 board finishes, magnetic connector solder and detected through-hole joints.
-Only configurations listed in `BASES` include a printed base. Package-specific
-SMD joints and markings outside the MLCC profile are not generated.
+Only configurations listed in `BASES` include a printed base. The top-mounted
+2512 resistor uses two custom solder fillets. The bottom-mounted resistor
+uses only the 1206 footprint in assembled views.
 A missing STEP equivalent for a WRL model can leave a component absent.
 Compare previews against the board before using them.
 

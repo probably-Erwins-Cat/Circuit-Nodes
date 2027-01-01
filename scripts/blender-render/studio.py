@@ -75,6 +75,8 @@ def fillet(name, x, y, side, along, pin=False, turn=0):
     lip = 1.40 if tvs else 1.60
     end = (2.05 if tvs else 2.155) + random.uniform(-0.026, 0.026)
     phase = random.random() * 6.28
+    if name == "R2512":
+        width, inner, lip, end, height = 1.68, 2.64, 3.15, 3.75, 0.86
     verts = []
     faces = []
     for j, (h, f, span) in enumerate(
@@ -529,6 +531,10 @@ else:
     if face == "TOP":
         import tht
 
+        if board["name"] == "component_resistor_SMT_top-mount":
+            random.seed(2512)
+            for side in (-1, 1):
+                fillet("R2512", 0, 0, side, True)
         if job.get("assembly") and board["name"].startswith("component_lamp-E10_"):
             import lamps
 

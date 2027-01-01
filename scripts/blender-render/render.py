@@ -16,6 +16,11 @@ OUTPUT = HERE / "output"
 STYLE = CAT / "style.json"
 MLCC = "component_capacitor-unpolarized-MLCC_SMT"
 BASES = {
+    "component_resistor_SMT_top-mount": "1x1",
+    "component_resistor_SMT_with-printed-value": "1x1",
+    "component_resistor_THT_3W_with-printed-value": "1x1",
+    "component_switch-micro-Normally-Closed_THT": "1x1",
+    "component_switch-micro-Normally-Open_THT": "1x1",
     "component_motor-with-propeller": "1x2",
     "component_potentiometer_high-power": "1x2",
     "component_potentiometer_slider_screw-mounted": "1x2",
@@ -113,13 +118,21 @@ def main():
         # The assembled studio scene supplies the glass and metal lamp geometry.
         if args.node.startswith("component_lamp-E10_") and args.face == "TOP" and not args.pcb_only:
             omit = args.node.removeprefix("component_lamp-") + ".step"
-        if omit:
+        omitted = [omit] if omit else []
+        if args.node == "component_resistor_SMT_with-printed-value" and args.face == "TOP" and not args.pcb_only:
+            # Fit only the 1206 option in the assembled view.
+            omitted = [f"R_{part}Metric.step" for part in (
+                "0805_2012", "1210_3225", "2010_5025", "2512_6332"
+            )]
+        if omitted:
             board = pcb.read_text(encoding="utf-8")
-            model = f'/{omit}"'
-            if board.count(model) != 1:
-                parser.error(f"Check the alternative model {omit}")
+            for name in omitted:
+                model = f'/{name}"'
+                if board.count(model) != 1:
+                    parser.error(f"Check the alternative model {name}")
+                board = board.replace(model, model + " (hide yes)")
             pcb = out / "assembly.kicad_pcb"
-            pcb.write_text(board.replace(model, model + " (hide yes)"), encoding="utf-8")
+            pcb.write_text(board, encoding="utf-8")
         glb = out / "board.glb"
         run(
             config["kicad"]["executable"],
