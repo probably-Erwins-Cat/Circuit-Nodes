@@ -81,6 +81,9 @@ def apply(scene, middle, material, continuous_leads=False, node=None):
         if obj.type != "MESH" or "_pad" not in obj.data.name.lower():
             continue
         for x,y,z,rx,ry in sorted(pads(obj,middle)):
+            # Banana sockets are clamped to the board with a nut.
+            if node and node.startswith("end-node-") and min(rx, ry) >= 3:
+                continue
             # The wired controls have solder pads but no wire models. The large
             # central hole on the high-power board is for the shaft bushing.
             if node == "component_potentiometer_high-power" and rx > 5:

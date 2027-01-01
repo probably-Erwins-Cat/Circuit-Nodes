@@ -16,6 +16,16 @@ OUTPUT = HERE / "output"
 STYLE = CAT / "style.json"
 MLCC = "component_capacitor-unpolarized-MLCC_SMT"
 BASES = {
+    "component_transistor_mosfet_n-channel_TO-92_replacable": "1x1",
+    "end-node-double_AC": "1x2",
+    "end-node-double_blank": "1x2",
+    "end-node-double_current": "1x2",
+    "end-node-double_plus-minus": "1x2",
+    "end-node-double_plus-minus_with-protection": "1x2",
+    "end-node-double_plus-minus_with-USB-PD": "1x2",
+    "end-node-double_plus-minus_with-USB-PD_rotary": "1x2",
+    "end-node-single_blank": "1x1",
+    "end-node-single_minus": "1x1",
     "component_switch-micro-SPDT_THT": "1x1",
     "component_switch-On-OFF_THT": "1x1",
     "component_switch-On1-OFF-On2_THT": "1x1",
