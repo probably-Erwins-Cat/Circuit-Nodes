@@ -68,7 +68,7 @@ Additional modules introduce core circuit elements:
 Together, these parts let you build a wide range of beginner and intermediate analog circuit examples.
 
 
-For a slow AC experiment, connect a resistor and capacitor in series to a [square-wave generator](component-guide#ac-generators). At 0.1 Hz, the voltage changes polarity every five seconds.
+For a slow AC experiment, connect a resistor and capacitor in series to a [square-wave generator](ac-generators). At 0.1 Hz, the voltage changes polarity every five seconds.
 
 ## Getting Your First Kit
 
